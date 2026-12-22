@@ -386,3 +386,118 @@ button {
   font-size: 11px;
   font-weight: normal;
 }
+
+/* Hymn Reader Improvements */
+
+.hymn-title-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 15px;
+}
+
+.hymn-title-row h2 {
+  flex: 1;
+  min-width: 0;
+}
+
+.favourite-heart {
+  flex-shrink: 0;
+  width: 42px;
+  height: 42px;
+  border: 1px solid rgba(255, 255, 255, 0.5);
+  border-radius: 50%;
+  background: transparent;
+  color: white;
+  font-size: 27px;
+  cursor: pointer;
+}
+
+.favourite-heart.saved {
+  color: #ffb4c0;
+  border-color: #ffb4c0;
+}
+
+.font-controls {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin: 0 0 15px;
+  padding: 12px 15px;
+  background: white;
+  border: 1px solid #e5e9f2;
+  border-radius: 12px;
+}
+
+.font-controls > span {
+  color: #30364a;
+  font-size: 13px;
+  font-weight: bold;
+}
+
+.font-controls > div {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+}
+
+.font-controls button {
+  min-width: 34px;
+  height: 34px;
+  border: 1px solid #dce2ef;
+  border-radius: 8px;
+  background: #f5f7fc;
+  color: #172d65;
+  font-size: 20px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.font-controls button:disabled {
+  opacity: 0.4;
+  cursor: not-allowed;
+}
+
+.font-controls > div > span {
+  min-width: 22px;
+  text-align: center;
+  color: #30364a;
+  font-size: 13px;
+}
+
+.font-controls .font-reset {
+  padding: 0 9px;
+  font-size: 12px;
+}
+
+.hymn-stanza {
+  margin-bottom: 28px;
+}
+
+.hymn-stanza:last-child {
+  margin-bottom: 0;
+}
+
+.hymn-verse {
+  margin-bottom: 0;
+}
+
+.hymn-verse p,
+.hymn-chorus p {
+  font-size: var(--hymn-font-size, 16px);
+}
+
+.hymn-stanza .hymn-chorus {
+  margin-top: 15px;
+}
+
+@media (max-width: 400px) {
+  .font-controls {
+    padding: 10px;
+  }
+
+  .font-controls > div {
+    gap: 6px;
+  }
+}

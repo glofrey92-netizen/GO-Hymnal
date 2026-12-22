@@ -1,4 +1,21 @@
+import { useEffect, useState } from 'react'
+
+const MIN_FONT_SIZE = 12
+const MAX_FONT_SIZE = 28
+const DEFAULT_FONT_SIZE = 16
+
 function HymnDetails({ hymn, onBack, isFavourite, onToggleFavourite }) {
+  const [fontSize, setFontSize] = useState(() => {
+    const saved = Number(localStorage.getItem('go-hymnal-font-size'))
+    return saved >= MIN_FONT_SIZE && saved <= MAX_FONT_SIZE
+      ? saved
+      : DEFAULT_FONT_SIZE
+  })
+
+  useEffect(() => {
+    localStorage.setItem('go-hymnal-font-size', String(fontSize))
+  }, [fontSize])
+
   if (!hymn) {
     return (
       <div className="feature-card">
@@ -8,6 +25,12 @@ function HymnDetails({ hymn, onBack, isFavourite, onToggleFavourite }) {
     )
   }
 
+  const stanzas = hymn.stanzas || hymn.verses?.map((text, index) => ({
+    text,
+    chorus: hymn.choruses?.[index] ?? hymn.chorus ?? null,
+    refrain: hymn.refrains?.[index] ?? hymn.refrain ?? null
+  })) || []
+
   return (
     <div className="hymn-details">
       <button className="back-button" onClick={onBack}>
@@ -16,37 +39,75 @@ function HymnDetails({ hymn, onBack, isFavourite, onToggleFavourite }) {
 
       <div className="hymn-heading">
         <span>HYMN {hymn.number}</span>
-        <h2>{hymn.title}</h2>
+        <div className="hymn-title-row">
+          <h2>{hymn.title}</h2>
+          <button
+            className={`favourite-heart ${isFavourite ? 'saved' : ''}`}
+            onClick={onToggleFavourite}
+            aria-label={isFavourite ? 'Remove from favourites' : 'Add to favourites'}
+            title={isFavourite ? 'Remove from favourites' : 'Add to favourites'}
+          >
+            {isFavourite ? '♥' : '♡'}
+          </button>
+        </div>
       </div>
 
-      <button
-        className="favourite-button"
-        onClick={onToggleFavourite}
-      >
-        {isFavourite ? '♥ Remove from Favourites' : '♡ Add to Favourites'}
-      </button>
+      <div className="font-controls">
+        <span>Text size</span>
+        <div>
+          <button
+            onClick={() => setFontSize(size => Math.max(MIN_FONT_SIZE, size - 1))}
+            disabled={fontSize <= MIN_FONT_SIZE}
+            aria-label="Decrease font size"
+          >
+            −
+          </button>
+          <span>{fontSize}</span>
+          <button
+            onClick={() => setFontSize(size => Math.min(MAX_FONT_SIZE, size + 1))}
+            disabled={fontSize >= MAX_FONT_SIZE}
+            aria-label="Increase font size"
+          >
+            +
+          </button>
+          <button
+            className="font-reset"
+            onClick={() => setFontSize(DEFAULT_FONT_SIZE)}
+          >
+            Reset
+          </button>
+        </div>
+      </div>
 
-      <div className="hymn-content">
-        {hymn.verses?.map((verse, index) => (
-          <div className="hymn-verse" key={index}>
-            <h3>{index + 1}</h3>
-            <p>{verse}</p>
-          </div>
-        ))}
+      <div className="hymn-content" style={{ '--hymn-font-size': `${fontSize}px` }}>
+        {stanzas.map((stanza, index) => {
+          const text = typeof stanza === 'string' ? stanza : stanza.text
+          const chorus = typeof stanza === 'string' ? null : stanza.chorus
+          const refrain = typeof stanza === 'string' ? null : stanza.refrain
 
-        {hymn.chorus && (
-          <div className="hymn-chorus">
-            <h3>Chorus</h3>
-            <p>{hymn.chorus}</p>
-          </div>
-        )}
+          return (
+            <div className="hymn-stanza" key={index}>
+              <div className="hymn-verse">
+                <h3>{index + 1}</h3>
+                <p>{text}</p>
+              </div>
 
-        {hymn.refrain && (
-          <div className="hymn-chorus">
-            <h3>Refrain</h3>
-            <p>{hymn.refrain}</p>
-          </div>
-        )}
+              {chorus && (
+                <div className="hymn-chorus">
+                  <h3>Chorus</h3>
+                  <p>{chorus}</p>
+                </div>
+              )}
+
+              {refrain && (
+                <div className="hymn-chorus">
+                  <h3>Refrain</h3>
+                  <p>{refrain}</p>
+                </div>
+              )}
+            </div>
+          )
+        })}
       </div>
     </div>
   )
