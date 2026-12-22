@@ -1,4 +1,4 @@
-function HymnDetails({ hymn, onBack }) {
+function HymnDetails({ hymn, onBack, isFavourite, onToggleFavourite }) {
   if (!hymn) {
     return (
       <div className="feature-card">
@@ -18,6 +18,13 @@ function HymnDetails({ hymn, onBack }) {
         <span>HYMN {hymn.number}</span>
         <h2>{hymn.title}</h2>
       </div>
+
+      <button
+        className="favourite-button"
+        onClick={onToggleFavourite}
+      >
+        {isFavourite ? '♥ Remove from Favourites' : '♡ Add to Favourites'}
+      </button>
 
       <div className="hymn-content">
         {hymn.verses?.map((verse, index) => (

@@ -7,6 +7,36 @@ function App() {
   const [activeTab, setActiveTab] = useState('Home')
   const [search, setSearch] = useState('')
   const [selectedHymn, setSelectedHymn] = useState(null)
+  const [favourites, setFavourites] = useState(() => {
+    try {
+      return JSON.parse(localStorage.getItem('go-hymnal-favourites')) || []
+    } catch {
+      return []
+    }
+  })
+
+  const saveFavourites = (updated) => {
+    setFavourites(updated)
+    localStorage.setItem('go-hymnal-favourites', JSON.stringify(updated))
+  }
+
+  const isFavourite = (hymn) =>
+    favourites.some((item) =>
+      item.collection === hymn.collection &&
+      String(item.number) === String(hymn.number)
+    )
+
+  const toggleFavourite = (hymn) => {
+    const exists = isFavourite(hymn)
+    const updated = exists
+      ? favourites.filter((item) =>
+          !(item.collection === hymn.collection &&
+            String(item.number) === String(hymn.number))
+        )
+      : [...favourites, hymn]
+
+    saveFavourites(updated)
+  }
 
   const libraries = collections.map((collection) => ({
     name: collection.collection,
@@ -142,6 +172,8 @@ function App() {
               <HymnDetails
                 hymn={selectedHymn}
                 onBack={() => setSelectedHymn(null)}
+                isFavourite={isFavourite(selectedHymn)}
+                onToggleFavourite={() => toggleFavourite(selectedHymn)}
               />
             ) : (
               <>
@@ -166,7 +198,7 @@ function App() {
                       <button
                         className="hymn-list-item"
                         key={`${hymn.number}-${index}`}
-                        onClick={() => setSelectedHymn(hymn)}
+                        onClick={() => setSelectedHymn({ ...hymn, collection: activeCollection.abbreviation })}
                       >
                         <span className="hymn-number">
                           {hymn.number}
@@ -194,12 +226,39 @@ function App() {
         )}
 
         {activeTab === 'Favourites' && (
-          <div className="feature-card">
-            <h3>Your Favourite Hymns</h3>
-            <p>
-              Hymns you mark as favourites will appear here.
-            </p>
-          </div>
+          <>
+            <div className="section-heading">
+              <h2>Your Favourite Hymns</h2>
+              <span>{favourites.length} saved</span>
+            </div>
+
+            {favourites.length > 0 ? (
+              <div className="hymn-list">
+                {favourites.map((hymn, index) => (
+                  <button
+                    className="hymn-list-item"
+                    key={`${hymn.collection}-${hymn.number}-${index}`}
+                    onClick={() => {
+                      setActiveTab(hymn.collection)
+                      setSelectedHymn(hymn)
+                    }}
+                  >
+                    <span className="hymn-number">{hymn.number}</span>
+                    <span className="hymn-title">
+                      {hymn.title}
+                      <small>{hymn.collection}</small>
+                    </span>
+                    <span className="hymn-arrow">›</span>
+                  </button>
+                ))}
+              </div>
+            ) : (
+              <div className="feature-card">
+                <h3>No favourites yet</h3>
+                <p>Open a hymn and tap Add to Favourites to save it here.</p>
+              </div>
+            )}
+          </>
         )}
 
         {activeTab === 'Settings' && (

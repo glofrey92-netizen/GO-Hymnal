@@ -359,3 +359,30 @@ button {
   transform: scale(0.98);
 }
 
+
+/* Favourite Button */
+
+.favourite-button {
+  width: 100%;
+  padding: 13px;
+  margin-bottom: 18px;
+  border: 1px solid #172d65;
+  border-radius: 10px;
+  background: white;
+  color: #172d65;
+  font-size: 14px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.favourite-button:active {
+  background: #f5f7fc;
+}
+
+.hymn-title small {
+  display: block;
+  margin-top: 5px;
+  color: #7b8499;
+  font-size: 11px;
+  font-weight: normal;
+}
