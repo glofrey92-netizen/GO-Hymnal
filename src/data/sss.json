@@ -1,5 +1,27 @@
 {
   "collection": "Sacred Songs and Solos",
   "abbreviation": "SS&S",
-  "hymns": []
+  "hymns": [
+    {
+      "number": 1,
+      "title": "Praise, My Soul, the King of Heaven",
+      "verses": [
+        "Praise, my soul, the King of heaven; To His feet thy tribute bring; Ransomed, healed, restored, forgiven, Who like thee His praise shall sing?",
+        "Praise Him for His grace and favour To our fathers in distress; Praise Him, still the same as ever, Slow to chide, and swift to bless.",
+        "Father-like He tends and spares us, Well our feeble frame He knows; In His hands He gently bears us, Rescues us from all our foes.",
+        "Angels, help us to adore Him, Ye behold Him face to face; Sun and moon, bow down before Him; Dwellers all in time and space, Praise with us the God of grace!"
+      ],
+      "chorus": "Praise Him! praise Him! Praise the everlasting King! Praise Him! praise Him! Glorious in His faithfulness! Praise Him! praise Him! Widely as His mercy flows!"
+    },
+    {
+      "number": 2,
+      "title": "A Mighty Fortress Is Our God",
+      "verses": [
+        "A mighty fortress is our God, A bulwark never failing; Our Helper He, amid the flood Of mortal ills prevailing. For still our ancient foe Doth seek to work his woe; His craft and power are great, And armed with cruel hate, On earth is not his equal.",
+        "Did we in our own strength confide, Our striving would be losing, Were not the right Man on our side, The Man of God's own choosing. Dost ask who that may be? Christ Jesus, it is He! Lord Sabaoth is His name, From age to age the same, And He must win the battle.",
+        "And though this world, with devils filled, Should threaten to undo us: We will not fear; for God hath willed His truth to triumph through us. Let goods and kindred go, This mortal life also; The body they may kill: God's truth abideth still, His Kingdom is for ever."
+      ],
+      "chorus": null
+    }
+  ]
 }
