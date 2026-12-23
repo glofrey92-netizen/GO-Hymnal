@@ -80,34 +80,44 @@ function HymnDetails({ hymn, onBack, isFavourite, onToggleFavourite }) {
       </div>
 
       <div className="hymn-content" style={{ '--hymn-font-size': `${fontSize}px` }}>
-        {stanzas.map((stanza, index) => {
-          const text = typeof stanza === 'string' ? stanza : stanza.text
-          const chorus = typeof stanza === 'string' ? null : stanza.chorus
-          const refrain = typeof stanza === 'string' ? null : stanza.refrain
+        {stanzas.length > 0 ? (
+          stanzas.map((stanza, index) => {
+            const text = typeof stanza === 'string' ? stanza : stanza.text
+            const chorus = typeof stanza === 'string' ? null : stanza.chorus
+            const refrain = typeof stanza === 'string' ? null : stanza.refrain
 
-          return (
-            <div className="hymn-stanza" key={index}>
-              <div className="hymn-verse">
-                <h3>{index + 1}</h3>
-                <p>{text}</p>
+            return (
+              <div className="hymn-stanza" key={index}>
+                <div className="hymn-verse">
+                  <h3>{index + 1}</h3>
+                  <p>{text}</p>
+                </div>
+
+                {chorus && (
+                  <div className="hymn-chorus">
+                    <h3>Chorus</h3>
+                    <p>{chorus}</p>
+                  </div>
+                )}
+
+                {refrain && (
+                  <div className="hymn-chorus">
+                    <h3>Refrain</h3>
+                    <p>{refrain}</p>
+                  </div>
+                )}
               </div>
-
-              {chorus && (
-                <div className="hymn-chorus">
-                  <h3>Chorus</h3>
-                  <p>{chorus}</p>
-                </div>
-              )}
-
-              {refrain && (
-                <div className="hymn-chorus">
-                  <h3>Refrain</h3>
-                  <p>{refrain}</p>
-                </div>
-              )}
-            </div>
-          )
-        })}
+            )
+          })
+        ) : (
+          <div className="feature-card">
+            <h3>Lyrics coming soon</h3>
+            <p>
+              The hymn number and title are available in the catalogue.
+              The complete lyrics will be added in a future update.
+            </p>
+          </div>
+        )}
       </div>
     </div>
   )
