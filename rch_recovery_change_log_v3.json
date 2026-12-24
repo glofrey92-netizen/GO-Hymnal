@@ -1,0 +1,53 @@
+{
+  "version": 3,
+  "basedOn": 2,
+  "created": "2026-12-23T14:47:31.240Z",
+  "changes": [
+    {
+      "hymn": 167,
+      "stanza": 5,
+      "action": "restored-six-distinct-lines",
+      "previousText": "Let earth’s wide circle round,\nIn joyful notes resound,\nMay Jesus Christ be praised!\nLet air and sea and Sky,\nFrom depth to height, reply,\nMay Jesus Christ be praised!",
+      "newText": "Let earth’s wide circle round,\nIn joyful notes resound,\nMay Jesus Christ be praised!\nLet air and sea and Sky,\nFrom depth to height, reply,\nMay Jesus Christ be praised!",
+      "reason": "Original source preserves six distinct poetic groups."
+    }
+  ],
+  "unresolved": [
+    {
+      "hymn": 294,
+      "stanza": 3
+    },
+    {
+      "hymn": 393,
+      "stanza": 2
+    }
+  ],
+  "provisionalFormatting": [
+    {
+      "hymn": 1,
+      "stanza": 3
+    },
+    {
+      "hymn": 3,
+      "stanza": 1
+    },
+    {
+      "hymn": 3,
+      "stanza": 4
+    },
+    {
+      "hymn": 3,
+      "stanza": 5
+    },
+    {
+      "hymn": 443,
+      "stanza": 3
+    },
+    {
+      "hymn": 598,
+      "stanza": 2
+    }
+  ],
+  "mainCatalogueModified": false,
+  "sssModified": false
+}

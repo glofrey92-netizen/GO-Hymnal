@@ -37,7 +37,10 @@ button {
   min-height: 100vh;
   margin: auto;
   padding-bottom: 85px;
+  background: #f5f7fc;
 }
+
+/* SHARED HEADER */
 
 .header {
   background: #172d65;
@@ -100,7 +103,7 @@ button {
   gap: 10px;
 }
 
-.search-area span {
+.search-area > span {
   font-size: 20px;
   color: #172d65;
 }
@@ -109,10 +112,21 @@ button {
   border: none;
   outline: none;
   width: 100%;
+  min-width: 0;
   font-size: 14px;
   color: #20243a;
   background: transparent;
 }
+
+.clear-search {
+  border: none;
+  background: transparent;
+  color: #68738c;
+  font-size: 24px;
+  padding: 2px 4px;
+}
+
+/* GENERAL CONTENT */
 
 .content {
   padding: 25px 20px;
@@ -122,6 +136,7 @@ button {
   display: flex;
   align-items: center;
   justify-content: space-between;
+  gap: 10px;
   margin-bottom: 15px;
 }
 
@@ -130,10 +145,38 @@ button {
   color: #172d65;
 }
 
-.section-heading span {
+.section-heading > span {
   font-size: 12px;
   color: #777f94;
+  flex-shrink: 0;
 }
+
+.eyebrow {
+  display: block;
+  color: #7886a7;
+  font-size: 10px;
+  font-weight: bold;
+  letter-spacing: 1.5px;
+  margin-bottom: 8px;
+}
+
+.page-intro {
+  margin-bottom: 22px;
+}
+
+.page-intro h2 {
+  color: #172d65;
+  font-size: 24px;
+  margin-bottom: 9px;
+}
+
+.page-intro p {
+  color: #737b8e;
+  font-size: 13px;
+  line-height: 1.6;
+}
+
+/* HOME */
 
 .library-grid {
   display: grid;
@@ -147,11 +190,13 @@ button {
   border-radius: 15px;
   border: 1px solid #e5e9f2;
   text-align: left;
-  min-height: 135px;
+  min-height: 145px;
   box-shadow: 0 3px 12px #172d6509;
 }
 
-.library-card:active {
+.library-card:active,
+.library-row:active,
+.hymn-list-item:active {
   transform: scale(0.98);
 }
 
@@ -169,6 +214,15 @@ button {
 .library-card p {
   color: #81899b;
   font-size: 11px;
+  line-height: 1.4;
+}
+
+.collection-count {
+  display: block;
+  color: #536b9e;
+  font-size: 11px;
+  font-weight: bold;
+  margin-top: 12px;
 }
 
 .feature-card {
@@ -191,54 +245,103 @@ button {
   color: #737b8e;
 }
 
-.bottom-nav {
-  position: fixed;
-  bottom: 0;
-  left: 50%;
-  transform: translateX(-50%);
-  width: 100%;
-  max-width: 600px;
-  background: white;
-  border-top: 1px solid #e5e9f2;
-  display: flex;
-  justify-content: space-around;
-  padding: 13px 5px 18px;
+.home-feature {
+  background: #edf2fc;
+  border-color: #e1e8f7;
 }
 
-.nav-item {
-  border: none;
-  background: none;
-  color: #8991a4;
-  font-size: 11px;
+/* LIBRARY PAGE */
+
+.library-intro {
+  padding: 5px 0 0;
+}
+
+.library-summary {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+  margin-bottom: 24px;
+}
+
+.library-summary > div {
+  background: #172d65;
+  border-radius: 14px;
+  padding: 17px;
+  color: white;
   display: flex;
   flex-direction: column;
-  align-items: center;
   gap: 5px;
 }
 
-.nav-item span {
-  font-size: 21px;
+.library-summary strong {
+  font-size: 25px;
 }
 
-.nav-item.active {
+.library-summary span {
+  color: #d8e0f5;
+  font-size: 11px;
+}
+
+.library-collection-list {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.library-row {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  gap: 13px;
+  padding: 15px;
+  background: white;
+  border: 1px solid #e5e9f2;
+  border-radius: 14px;
+  text-align: left;
+}
+
+.library-row-icon {
+  width: 49px;
+  height: 49px;
+  flex-shrink: 0;
+  display: grid;
+  place-items: center;
+  border-radius: 12px;
+  background: #edf1fa;
+  font-size: 24px;
+}
+
+.library-icon-1 {
+  background: #f6f0e7;
+}
+
+.library-icon-2 {
+  background: #eaf4ed;
+}
+
+.library-icon-3 {
+  background: #f5edf5;
+}
+
+.library-row-info {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.library-row-info strong {
+  font-size: 13px;
   color: #172d65;
-  font-weight: bold;
 }
 
-@media (min-width: 600px) {
-  .header {
-    padding: 35px 28px;
-  }
-
-  .content {
-    padding: 30px 25px;
-  }
+.library-row-info small {
+  font-size: 11px;
+  color: #858da0;
 }
-/* Hymn Details */
 
-.hymn-details {
-  padding: 5px 0 25px;
-}
+/* COLLECTION PAGE */
 
 .back-button {
   border: none;
@@ -247,7 +350,313 @@ button {
   font-size: 14px;
   font-weight: bold;
   padding: 10px 0;
-  margin-bottom: 20px;
+  margin-bottom: 15px;
+}
+
+.collection-banner {
+  background: #172d65;
+  color: white;
+  padding: 23px 20px;
+  border-radius: 16px;
+  margin-bottom: 25px;
+}
+
+.collection-banner .eyebrow {
+  color: #c4d1f0;
+}
+
+.collection-banner h2 {
+  font-size: 21px;
+  line-height: 1.4;
+  margin-bottom: 9px;
+}
+
+.collection-banner p {
+  color: #d8e0f5;
+  font-size: 12px;
+}
+
+.collection-heading {
+  margin-bottom: 15px;
+}
+
+/* HYMN LIST */
+
+.hymn-list {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.hymn-list-item {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 16px;
+  background: white;
+  border: 1px solid #e5e9f2;
+  border-radius: 12px;
+  text-align: left;
+  transition: transform 0.15s;
+}
+
+.hymn-number {
+  min-width: 42px;
+  height: 42px;
+  display: grid;
+  place-items: center;
+  background: #edf1fa;
+  color: #172d65;
+  border-radius: 10px;
+  font-weight: bold;
+  font-size: 14px;
+}
+
+.hymn-title {
+  flex: 1;
+  min-width: 0;
+  color: #20243a;
+  font-size: 14px;
+  font-weight: bold;
+  line-height: 1.45;
+}
+
+.hymn-arrow {
+  color: #8991a4;
+  font-size: 25px;
+  flex-shrink: 0;
+}
+
+.hymn-title small {
+  display: block;
+  margin-top: 5px;
+  color: #7b8499;
+  font-size: 11px;
+  font-weight: normal;
+}
+
+.search-description {
+  font-size: 12px;
+  color: #7b8499;
+  margin: -5px 0 17px;
+}
+
+.search-result-item {
+  align-items: center;
+}
+
+/* SEARCH PAGE */
+
+.search-results-page .section-heading {
+  align-items: flex-end;
+}
+
+.search-results-page .eyebrow {
+  margin-bottom: 6px;
+}
+
+/* EMPTY STATES */
+
+.empty-state {
+  text-align: center;
+  padding: 38px 20px;
+  margin-top: 12px;
+  background: white;
+  border: 1px solid #e5e9f2;
+  border-radius: 16px;
+}
+
+.empty-icon {
+  font-size: 36px;
+  color: #8292b5;
+  margin-bottom: 13px;
+}
+
+.empty-state h3 {
+  font-size: 16px;
+  color: #172d65;
+  margin-bottom: 8px;
+}
+
+.empty-state p {
+  color: #81899b;
+  font-size: 12px;
+  line-height: 1.6;
+}
+
+.empty-action {
+  border: none;
+  background: #172d65;
+  color: white;
+  border-radius: 9px;
+  padding: 12px 17px;
+  margin-top: 18px;
+  font-size: 12px;
+  font-weight: bold;
+}
+
+/* FAVOURITES PAGE */
+
+.favourites-intro {
+  padding-top: 5px;
+}
+
+.favourite-summary {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 18px;
+  background: #f7edf1;
+  border: 1px solid #f0dfe6;
+  border-radius: 15px;
+  margin-bottom: 22px;
+}
+
+.favourite-summary-icon {
+  width: 47px;
+  height: 47px;
+  display: grid;
+  place-items: center;
+  background: white;
+  color: #bd5776;
+  border-radius: 12px;
+  font-size: 27px;
+}
+
+.favourite-summary > div {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.favourite-summary strong {
+  color: #873d58;
+  font-size: 23px;
+}
+
+.favourite-summary small {
+  color: #936e7c;
+  font-size: 11px;
+}
+
+.favourites-list .hymn-number {
+  background: #f7edf1;
+  color: #873d58;
+}
+
+/* SETTINGS PAGE */
+
+.settings-intro {
+  padding-top: 5px;
+}
+
+.settings-brand-card {
+  text-align: center;
+  padding: 25px 18px;
+  background: #172d65;
+  color: white;
+  border-radius: 17px;
+  margin-bottom: 25px;
+}
+
+.settings-brand-icon {
+  width: 58px;
+  height: 58px;
+  display: grid;
+  place-items: center;
+  margin: 0 auto 13px;
+  border-radius: 16px;
+  background: #ffffff20;
+  font-size: 30px;
+}
+
+.settings-brand-card h3 {
+  font-size: 18px;
+  letter-spacing: 1px;
+  margin-bottom: 7px;
+}
+
+.settings-brand-card p {
+  color: #d8e0f5;
+  font-size: 12px;
+  margin-bottom: 15px;
+}
+
+.settings-brand-card > span {
+  display: inline-block;
+  padding: 6px 12px;
+  border-radius: 20px;
+  background: #ffffff20;
+  color: white;
+  font-size: 11px;
+}
+
+.settings-group {
+  background: white;
+  border: 1px solid #e5e9f2;
+  border-radius: 15px;
+  padding: 17px;
+}
+
+.settings-group-title {
+  display: block;
+  color: #8991a4;
+  font-size: 10px;
+  font-weight: bold;
+  letter-spacing: 1px;
+  margin-bottom: 12px;
+}
+
+.settings-row {
+  display: flex;
+  align-items: center;
+  gap: 13px;
+  padding: 15px 0;
+  border-top: 1px solid #edf0f5;
+}
+
+.settings-row-icon {
+  width: 39px;
+  height: 39px;
+  display: grid;
+  place-items: center;
+  background: #edf1fa;
+  border-radius: 10px;
+  font-size: 18px;
+  flex-shrink: 0;
+}
+
+.settings-row > span:last-child {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  min-width: 0;
+}
+
+.settings-row strong {
+  color: #20243a;
+  font-size: 13px;
+}
+
+.settings-row small {
+  color: #81899b;
+  font-size: 11px;
+  overflow-wrap: anywhere;
+}
+
+.settings-footer {
+  text-align: center;
+  color: #9299a8;
+  font-size: 11px;
+  margin-top: 24px;
+  padding-bottom: 10px;
+}
+
+/* HYMN DETAILS - PRESERVED */
+
+.hymn-details {
+  padding: 5px 0 25px;
 }
 
 .hymn-heading {
@@ -291,7 +700,7 @@ button {
 .hymn-verse p,
 .hymn-chorus p {
   color: #30364a;
-  font-size: 16px;
+  font-size: var(--hymn-font-size, 16px);
   line-height: 1.9;
   white-space: pre-line;
 }
@@ -310,57 +719,17 @@ button {
   margin-bottom: 10px;
 }
 
-
-/* Hymn Collection List */
-
-.hymn-list {
-  display: flex;
-  flex-direction: column;
-  gap: 10px;
-}
-
-.hymn-list-item {
-  width: 100%;
+.hymn-title-row {
   display: flex;
   align-items: center;
-  gap: 14px;
-  padding: 16px;
-  background: white;
-  border: 1px solid #e5e9f2;
-  border-radius: 12px;
-  text-align: left;
+  justify-content: space-between;
+  gap: 15px;
 }
 
-.hymn-number {
-  min-width: 42px;
-  height: 42px;
-  display: grid;
-  place-items: center;
-  background: #edf1fa;
-  color: #172d65;
-  border-radius: 10px;
-  font-weight: bold;
-  font-size: 14px;
-}
-
-.hymn-title {
+.hymn-title-row h2 {
   flex: 1;
-  color: #20243a;
-  font-size: 14px;
-  font-weight: bold;
+  min-width: 0;
 }
-
-.hymn-arrow {
-  color: #8991a4;
-  font-size: 25px;
-}
-
-.hymn-list-item:active {
-  transform: scale(0.98);
-}
-
-
-/* Favourite Button */
 
 .favourite-button {
   width: 100%;
@@ -372,33 +741,10 @@ button {
   color: #172d65;
   font-size: 14px;
   font-weight: bold;
-  cursor: pointer;
 }
 
 .favourite-button:active {
   background: #f5f7fc;
-}
-
-.hymn-title small {
-  display: block;
-  margin-top: 5px;
-  color: #7b8499;
-  font-size: 11px;
-  font-weight: normal;
-}
-
-/* Hymn Reader Improvements */
-
-.hymn-title-row {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 15px;
-}
-
-.hymn-title-row h2 {
-  flex: 1;
-  min-width: 0;
 }
 
 .favourite-heart {
@@ -451,7 +797,6 @@ button {
   color: #172d65;
   font-size: 20px;
   font-weight: bold;
-  cursor: pointer;
 }
 
 .font-controls button:disabled {
@@ -483,13 +828,58 @@ button {
   margin-bottom: 0;
 }
 
-.hymn-verse p,
-.hymn-chorus p {
-  font-size: var(--hymn-font-size, 16px);
-}
-
 .hymn-stanza .hymn-chorus {
   margin-top: 15px;
+}
+
+/* BOTTOM NAVIGATION */
+
+.bottom-nav {
+  position: fixed;
+  bottom: 0;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 100%;
+  max-width: 600px;
+  background: white;
+  border-top: 1px solid #e5e9f2;
+  display: flex;
+  justify-content: space-around;
+  padding: 13px 5px 18px;
+  z-index: 20;
+}
+
+.nav-item {
+  border: none;
+  background: none;
+  color: #8991a4;
+  font-size: 11px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 5px;
+  min-width: 55px;
+}
+
+.nav-item span {
+  font-size: 21px;
+}
+
+.nav-item.active {
+  color: #172d65;
+  font-weight: bold;
+}
+
+/* RESPONSIVE */
+
+@media (min-width: 600px) {
+  .header {
+    padding: 35px 28px;
+  }
+
+  .content {
+    padding: 30px 25px;
+  }
 }
 
 @media (max-width: 400px) {
@@ -499,5 +889,10 @@ button {
 
   .font-controls > div {
     gap: 6px;
+  }
+
+  .hymn-list-item {
+    gap: 10px;
+    padding: 13px;
   }
 }

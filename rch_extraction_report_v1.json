@@ -1,0 +1,5731 @@
+{
+  "source": "https://pcnnewhavenenugu.org/hymn?id=N",
+  "totalCatalogueEntries": 713,
+  "fetched": 713,
+  "failed": [],
+  "missingLyrics": [],
+  "emptyStanzas": [],
+  "shortHymns": [],
+  "longHymns": [
+    {
+      "number": 521,
+      "title": "Believing fathers oft have told",
+      "characters": 3684
+    },
+    {
+      "number": 579,
+      "title": "FORWARD! be our watchword",
+      "characters": 3355
+    }
+  ],
+  "stanzaCounts": {
+    "1": 4,
+    "2": 3,
+    "3": 5,
+    "4": 8,
+    "5": 4,
+    "6": 3,
+    "7": 4,
+    "8": 6,
+    "9": 6,
+    "10": 3,
+    "11": 7,
+    "12": 4,
+    "13": 7,
+    "14": 15,
+    "15": 2,
+    "16": 4,
+    "17": 5,
+    "18": 6,
+    "19": 6,
+    "20": 6,
+    "21": 5,
+    "22": 4,
+    "23": 5,
+    "24": 5,
+    "25": 6,
+    "26": 7,
+    "27": 6,
+    "28": 5,
+    "29": 3,
+    "30": 4,
+    "31": 6,
+    "32": 7,
+    "33": 4,
+    "34": 4,
+    "35": 4,
+    "36": 5,
+    "37": 4,
+    "38": 6,
+    "39": 4,
+    "40": 7,
+    "41": 4,
+    "42": 3,
+    "43": 3,
+    "44": 3,
+    "45": 6,
+    "46": 3,
+    "47": 5,
+    "48": 4,
+    "49": 3,
+    "50": 4,
+    "51": 6,
+    "52": 3,
+    "53": 3,
+    "54": 5,
+    "55": 4,
+    "56": 8,
+    "57": 6,
+    "58": 3,
+    "59": 6,
+    "60": 5,
+    "61": 3,
+    "62": 5,
+    "63": 5,
+    "64": 4,
+    "65": 4,
+    "66": 5,
+    "67": 5,
+    "68": 4,
+    "69": 6,
+    "70": 4,
+    "71": 3,
+    "72": 5,
+    "73": 4,
+    "74": 4,
+    "75": 3,
+    "76": 5,
+    "77": 8,
+    "78": 5,
+    "79": 5,
+    "80": 8,
+    "81": 4,
+    "82": 3,
+    "83": 4,
+    "84": 3,
+    "85": 6,
+    "86": 3,
+    "87": 5,
+    "88": 4,
+    "89": 4,
+    "90": 6,
+    "91": 5,
+    "92": 5,
+    "93": 3,
+    "94": 5,
+    "95": 5,
+    "96": 6,
+    "97": 4,
+    "98": 6,
+    "99": 5,
+    "100": 4,
+    "101": 4,
+    "102": 7,
+    "103": 4,
+    "104": 4,
+    "105": 5,
+    "106": 4,
+    "107": 4,
+    "108": 5,
+    "109": 5,
+    "110": 5,
+    "111": 4,
+    "112": 4,
+    "113": 4,
+    "114": 5,
+    "115": 4,
+    "116": 6,
+    "117": 6,
+    "118": 3,
+    "119": 4,
+    "120": 4,
+    "121": 5,
+    "122": 5,
+    "123": 3,
+    "124": 9,
+    "125": 4,
+    "126": 3,
+    "127": 3,
+    "128": 3,
+    "129": 4,
+    "130": 5,
+    "131": 6,
+    "132": 3,
+    "133": 3,
+    "134": 4,
+    "135": 5,
+    "136": 4,
+    "137": 4,
+    "138": 4,
+    "139": 6,
+    "140": 6,
+    "141": 7,
+    "142": 7,
+    "143": 4,
+    "144": 5,
+    "145": 4,
+    "146": 4,
+    "147": 4,
+    "148": 4,
+    "149": 5,
+    "150": 4,
+    "151": 3,
+    "152": 6,
+    "153": 5,
+    "154": 5,
+    "155": 4,
+    "156": 5,
+    "157": 4,
+    "158": 3,
+    "159": 4,
+    "160": 4,
+    "161": 3,
+    "162": 3,
+    "163": 4,
+    "164": 5,
+    "165": 5,
+    "166": 6,
+    "167": 6,
+    "168": 5,
+    "169": 5,
+    "170": 5,
+    "171": 4,
+    "172": 4,
+    "173": 4,
+    "174": 4,
+    "175": 4,
+    "176": 3,
+    "177": 3,
+    "178": 5,
+    "179": 4,
+    "180": 6,
+    "181": 7,
+    "182": 4,
+    "183": 7,
+    "184": 4,
+    "185": 4,
+    "186": 10,
+    "187": 4,
+    "188": 4,
+    "189": 6,
+    "190": 6,
+    "191": 4,
+    "192": 3,
+    "193": 6,
+    "194": 4,
+    "195": 4,
+    "196": 4,
+    "197": 5,
+    "198": 4,
+    "199": 6,
+    "200": 6,
+    "201": 5,
+    "202": 2,
+    "203": 3,
+    "204": 4,
+    "205": 5,
+    "206": 4,
+    "207": 4,
+    "208": 8,
+    "209": 5,
+    "210": 6,
+    "211": 4,
+    "212": 4,
+    "213": 5,
+    "214": 6,
+    "215": 4,
+    "216": 4,
+    "217": 2,
+    "218": 7,
+    "219": 4,
+    "220": 8,
+    "221": 4,
+    "222": 5,
+    "223": 7,
+    "224": 5,
+    "225": 6,
+    "226": 3,
+    "227": 5,
+    "228": 2,
+    "229": 4,
+    "230": 5,
+    "231": 4,
+    "232": 4,
+    "233": 5,
+    "234": 3,
+    "235": 4,
+    "236": 5,
+    "237": 5,
+    "238": 5,
+    "239": 4,
+    "240": 6,
+    "241": 5,
+    "242": 6,
+    "243": 4,
+    "244": 5,
+    "245": 6,
+    "246": 4,
+    "247": 5,
+    "248": 3,
+    "249": 3,
+    "250": 3,
+    "251": 5,
+    "252": 4,
+    "253": 6,
+    "254": 4,
+    "255": 5,
+    "256": 6,
+    "257": 4,
+    "258": 4,
+    "259": 8,
+    "260": 4,
+    "261": 3,
+    "262": 5,
+    "263": 3,
+    "264": 5,
+    "265": 5,
+    "266": 4,
+    "267": 5,
+    "268": 4,
+    "269": 6,
+    "270": 6,
+    "271": 6,
+    "272": 7,
+    "273": 3,
+    "274": 3,
+    "275": 4,
+    "276": 5,
+    "277": 8,
+    "278": 2,
+    "279": 5,
+    "280": 5,
+    "281": 3,
+    "282": 4,
+    "283": 4,
+    "284": 4,
+    "285": 2,
+    "286": 5,
+    "287": 4,
+    "288": 8,
+    "289": 5,
+    "290": 6,
+    "291": 6,
+    "292": 6,
+    "293": 2,
+    "294": 7,
+    "295": 4,
+    "296": 6,
+    "297": 3,
+    "298": 1,
+    "299": 2,
+    "300": 3,
+    "301": 4,
+    "302": 6,
+    "303": 2,
+    "304": 3,
+    "305": 5,
+    "306": 3,
+    "307": 4,
+    "308": 4,
+    "309": 4,
+    "310": 4,
+    "311": 4,
+    "312": 6,
+    "313": 6,
+    "314": 6,
+    "315": 5,
+    "316": 4,
+    "317": 2,
+    "318": 1,
+    "319": 4,
+    "320": 4,
+    "321": 4,
+    "322": 5,
+    "323": 7,
+    "324": 4,
+    "325": 5,
+    "326": 4,
+    "327": 3,
+    "328": 3,
+    "329": 6,
+    "330": 5,
+    "331": 4,
+    "332": 4,
+    "333": 5,
+    "334": 6,
+    "335": 3,
+    "336": 4,
+    "337": 4,
+    "338": 7,
+    "339": 4,
+    "340": 5,
+    "341": 7,
+    "342": 8,
+    "343": 5,
+    "344": 4,
+    "345": 4,
+    "346": 6,
+    "347": 3,
+    "348": 4,
+    "349": 6,
+    "350": 2,
+    "351": 4,
+    "352": 4,
+    "353": 5,
+    "354": 4,
+    "355": 3,
+    "356": 5,
+    "357": 2,
+    "358": 3,
+    "359": 4,
+    "360": 5,
+    "361": 6,
+    "362": 4,
+    "363": 3,
+    "364": 4,
+    "365": 7,
+    "366": 4,
+    "367": 6,
+    "368": 3,
+    "369": 4,
+    "370": 4,
+    "371": 3,
+    "372": 5,
+    "373": 5,
+    "374": 4,
+    "375": 4,
+    "376": 4,
+    "377": 4,
+    "378": 3,
+    "379": 3,
+    "380": 2,
+    "381": 5,
+    "382": 3,
+    "383": 5,
+    "384": 4,
+    "385": 6,
+    "386": 5,
+    "387": 3,
+    "388": 5,
+    "389": 3,
+    "390": 4,
+    "391": 7,
+    "392": 4,
+    "393": 5,
+    "394": 4,
+    "395": 6,
+    "396": 3,
+    "397": 3,
+    "398": 3,
+    "399": 7,
+    "400": 6,
+    "401": 5,
+    "402": 4,
+    "403": 6,
+    "404": 6,
+    "405": 6,
+    "406": 7,
+    "407": 5,
+    "408": 4,
+    "409": 3,
+    "410": 3,
+    "411": 7,
+    "412": 3,
+    "413": 4,
+    "414": 4,
+    "415": 4,
+    "416": 5,
+    "417": 6,
+    "418": 5,
+    "419": 6,
+    "420": 5,
+    "421": 6,
+    "422": 5,
+    "423": 5,
+    "424": 4,
+    "425": 2,
+    "426": 4,
+    "427": 4,
+    "428": 4,
+    "429": 5,
+    "430": 4,
+    "431": 4,
+    "432": 4,
+    "433": 6,
+    "434": 3,
+    "435": 4,
+    "436": 4,
+    "437": 5,
+    "438": 6,
+    "439": 4,
+    "440": 5,
+    "441": 5,
+    "442": 3,
+    "443": 3,
+    "444": 7,
+    "445": 2,
+    "446": 3,
+    "447": 6,
+    "448": 5,
+    "449": 7,
+    "450": 5,
+    "451": 5,
+    "452": 6,
+    "453": 9,
+    "454": 6,
+    "455": 6,
+    "456": 4,
+    "457": 6,
+    "458": 5,
+    "459": 4,
+    "460": 2,
+    "461": 5,
+    "462": 5,
+    "463": 5,
+    "464": 4,
+    "465": 4,
+    "466": 5,
+    "467": 5,
+    "468": 9,
+    "469": 5,
+    "470": 3,
+    "471": 4,
+    "472": 4,
+    "473": 6,
+    "474": 5,
+    "475": 5,
+    "476": 5,
+    "477": 4,
+    "478": 4,
+    "479": 3,
+    "480": 4,
+    "481": 4,
+    "482": 6,
+    "483": 5,
+    "484": 6,
+    "485": 4,
+    "486": 3,
+    "487": 6,
+    "488": 5,
+    "489": 4,
+    "490": 5,
+    "491": 4,
+    "492": 3,
+    "493": 8,
+    "494": 6,
+    "495": 5,
+    "496": 5,
+    "497": 4,
+    "498": 5,
+    "499": 5,
+    "500": 5,
+    "501": 5,
+    "502": 4,
+    "503": 6,
+    "504": 5,
+    "505": 9,
+    "506": 6,
+    "507": 4,
+    "508": 4,
+    "509": 4,
+    "510": 3,
+    "511": 5,
+    "512": 6,
+    "513": 7,
+    "514": 5,
+    "515": 4,
+    "516": 6,
+    "517": 4,
+    "518": 4,
+    "519": 4,
+    "520": 6,
+    "521": 5,
+    "522": 5,
+    "523": 6,
+    "524": 6,
+    "525": 4,
+    "526": 4,
+    "527": 4,
+    "528": 3,
+    "529": 6,
+    "530": 4,
+    "531": 6,
+    "532": 4,
+    "533": 6,
+    "534": 6,
+    "535": 5,
+    "536": 4,
+    "537": 4,
+    "538": 4,
+    "539": 7,
+    "540": 4,
+    "541": 4,
+    "542": 5,
+    "543": 4,
+    "544": 4,
+    "545": 2,
+    "546": 5,
+    "547": 6,
+    "548": 5,
+    "549": 5,
+    "550": 5,
+    "551": 5,
+    "552": 4,
+    "553": 7,
+    "554": 4,
+    "555": 4,
+    "556": 4,
+    "557": 3,
+    "558": 7,
+    "559": 4,
+    "560": 2,
+    "561": 7,
+    "562": 4,
+    "563": 3,
+    "564": 3,
+    "565": 5,
+    "566": 4,
+    "567": 4,
+    "568": 3,
+    "569": 6,
+    "570": 3,
+    "571": 5,
+    "572": 4,
+    "573": 6,
+    "574": 5,
+    "575": 4,
+    "576": 3,
+    "577": 8,
+    "578": 4,
+    "579": 4,
+    "580": 5,
+    "581": 4,
+    "582": 4,
+    "583": 4,
+    "584": 6,
+    "585": 6,
+    "586": 5,
+    "587": 3,
+    "588": 2,
+    "589": 7,
+    "590": 5,
+    "591": 5,
+    "592": 6,
+    "593": 4,
+    "594": 4,
+    "595": 8,
+    "596": 2,
+    "597": 10,
+    "598": 4,
+    "599": 4,
+    "600": 4,
+    "601": 6,
+    "602": 4,
+    "603": 4,
+    "604": 5,
+    "605": 3,
+    "606": 4,
+    "607": 5,
+    "608": 5,
+    "609": 3,
+    "610": 7,
+    "611": 5,
+    "612": 2,
+    "613": 4,
+    "614": 7,
+    "615": 3,
+    "616": 4,
+    "617": 6,
+    "618": 3,
+    "619": 4,
+    "620": 8,
+    "621": 6,
+    "622": 6,
+    "623": 4,
+    "624": 4,
+    "625": 7,
+    "626": 4,
+    "627": 4,
+    "628": 5,
+    "629": 6,
+    "630": 5,
+    "631": 2,
+    "632": 4,
+    "633": 5,
+    "634": 5,
+    "635": 6,
+    "636": 3,
+    "637": 5,
+    "638": 3,
+    "639": 6,
+    "640": 2,
+    "641": 5,
+    "642": 6,
+    "643": 3,
+    "644": 4,
+    "645": 5,
+    "646": 4,
+    "647": 8,
+    "648": 6,
+    "649": 5,
+    "650": 4,
+    "651": 5,
+    "652": 5,
+    "653": 3,
+    "654": 3,
+    "655": 5,
+    "656": 1,
+    "657": 3,
+    "658": 3,
+    "659": 4,
+    "660": 3,
+    "661": 2,
+    "662": 5,
+    "663": 5,
+    "664": 3,
+    "665": 6,
+    "666": 5,
+    "667": 3,
+    "668": 4,
+    "669": 4,
+    "670": 4,
+    "671": 3,
+    "672": 4,
+    "673": 3,
+    "674": 5,
+    "675": 6,
+    "676": 4,
+    "677": 4,
+    "678": 4,
+    "679": 5,
+    "680": 3,
+    "681": 4,
+    "682": 8,
+    "683": 5,
+    "684": 3,
+    "685": 5,
+    "686": 3,
+    "687": 5,
+    "688": 3,
+    "689": 4,
+    "690": 6,
+    "691": 4,
+    "692": 7,
+    "693": 5,
+    "694": 4,
+    "695": 5,
+    "696": 4,
+    "697": 4,
+    "698": 6,
+    "699": 5,
+    "700": 4,
+    "701": 3,
+    "702": 3,
+    "703": 3,
+    "704": 3,
+    "705": 4,
+    "706": 3,
+    "707": 3,
+    "708": 1,
+    "709": 1,
+    "710": 1,
+    "711": 1,
+    "712": 1,
+    "713": 1
+  },
+  "totalStanzas": 3258,
+  "totalCharacters": 560861,
+  "pages": [
+    {
+      "number": 1,
+      "title": "Holy, holy, holy, Lord God Almighty!",
+      "stanzaCount": 4,
+      "characterCount": 720,
+      "lineBreaks": 5
+    },
+    {
+      "number": 2,
+      "title": "Round the Lord in glory seated",
+      "stanzaCount": 3,
+      "characterCount": 497,
+      "lineBreaks": 13
+    },
+    {
+      "number": 3,
+      "title": "We praise, we worship Thee, O God;",
+      "stanzaCount": 5,
+      "characterCount": 671,
+      "lineBreaks": 3
+    },
+    {
+      "number": 4,
+      "title": "O TRINITY, O blesséd Light...",
+      "stanzaCount": 8,
+      "characterCount": 871,
+      "lineBreaks": 24
+    },
+    {
+      "number": 5,
+      "title": "FATHER of heaven, whose love profound...",
+      "stanzaCount": 4,
+      "characterCount": 545,
+      "lineBreaks": 12
+    },
+    {
+      "number": 6,
+      "title": "O King of kings, before whose throne",
+      "stanzaCount": 3,
+      "characterCount": 660,
+      "lineBreaks": 15
+    },
+    {
+      "number": 7,
+      "title": "Glory be to God the Father,",
+      "stanzaCount": 4,
+      "characterCount": 663,
+      "lineBreaks": 12
+    },
+    {
+      "number": 8,
+      "title": "There is a book, who runs may read",
+      "stanzaCount": 6,
+      "characterCount": 751,
+      "lineBreaks": 18
+    },
+    {
+      "number": 9,
+      "title": "O Worship The Lord In The Beauty Of Holiness",
+      "stanzaCount": 6,
+      "characterCount": 1073,
+      "lineBreaks": 18
+    },
+    {
+      "number": 10,
+      "title": "The spacious firmament on high",
+      "stanzaCount": 3,
+      "characterCount": 832,
+      "lineBreaks": 21
+    },
+    {
+      "number": 11,
+      "title": "Let us with a gladsome mind",
+      "stanzaCount": 7,
+      "characterCount": 801,
+      "lineBreaks": 21
+    },
+    {
+      "number": 12,
+      "title": "Immortal, invisible, God only wise",
+      "stanzaCount": 4,
+      "characterCount": 747,
+      "lineBreaks": 12
+    },
+    {
+      "number": 13,
+      "title": "All creatures of our God and King",
+      "stanzaCount": 7,
+      "characterCount": 1211,
+      "lineBreaks": 30
+    },
+    {
+      "number": 14,
+      "title": "The strain upraise of joy and praise",
+      "stanzaCount": 15,
+      "characterCount": 1724,
+      "lineBreaks": 24
+    },
+    {
+      "number": 15,
+      "title": "Let all the world in every corner sing",
+      "stanzaCount": 2,
+      "characterCount": 468,
+      "lineBreaks": 14
+    },
+    {
+      "number": 16,
+      "title": "Praise the Lord, His glories show",
+      "stanzaCount": 4,
+      "characterCount": 597,
+      "lineBreaks": 15
+    },
+    {
+      "number": 17,
+      "title": "For the beauty of the earth",
+      "stanzaCount": 5,
+      "characterCount": 924,
+      "lineBreaks": 25
+    },
+    {
+      "number": 18,
+      "title": "All things bright and beautiful",
+      "stanzaCount": 6,
+      "characterCount": 672,
+      "lineBreaks": 18
+    },
+    {
+      "number": 19,
+      "title": "O Lord of heaven and earth and sea",
+      "stanzaCount": 6,
+      "characterCount": 751,
+      "lineBreaks": 18
+    },
+    {
+      "number": 20,
+      "title": "God, who made the earth",
+      "stanzaCount": 6,
+      "characterCount": 576,
+      "lineBreaks": 18
+    },
+    {
+      "number": 21,
+      "title": "Praise my soul, the King of heaven",
+      "stanzaCount": 5,
+      "characterCount": 1046,
+      "lineBreaks": 30
+    },
+    {
+      "number": 22,
+      "title": "Praise to the Lord, the Almighty the King of creation",
+      "stanzaCount": 4,
+      "characterCount": 773,
+      "lineBreaks": 16
+    },
+    {
+      "number": 23,
+      "title": "Sing to the Lord a joyful song",
+      "stanzaCount": 5,
+      "characterCount": 702,
+      "lineBreaks": 15
+    },
+    {
+      "number": 24,
+      "title": "Lord of all being, throned afar",
+      "stanzaCount": 5,
+      "characterCount": 709,
+      "lineBreaks": 15
+    },
+    {
+      "number": 25,
+      "title": "The Lord is King! Lift up thy voice",
+      "stanzaCount": 6,
+      "characterCount": 862,
+      "lineBreaks": 18
+    },
+    {
+      "number": 26,
+      "title": "When all Thy mercies, O my God",
+      "stanzaCount": 7,
+      "characterCount": 873,
+      "lineBreaks": 21
+    },
+    {
+      "number": 27,
+      "title": "My God how wonderful Thou art",
+      "stanzaCount": 6,
+      "characterCount": 697,
+      "lineBreaks": 18
+    },
+    {
+      "number": 28,
+      "title": "A Gladsome hymn of praise we sing",
+      "stanzaCount": 5,
+      "characterCount": 623,
+      "lineBreaks": 15
+    },
+    {
+      "number": 29,
+      "title": "Now thank we all our God",
+      "stanzaCount": 3,
+      "characterCount": 658,
+      "lineBreaks": 21
+    },
+    {
+      "number": 30,
+      "title": "Though troubles assail and dangers affright",
+      "stanzaCount": 4,
+      "characterCount": 750,
+      "lineBreaks": 12
+    },
+    {
+      "number": 31,
+      "title": "God moves in a mysterious way",
+      "stanzaCount": 6,
+      "characterCount": 707,
+      "lineBreaks": 18
+    },
+    {
+      "number": 32,
+      "title": "Praise to the Holist in the height",
+      "stanzaCount": 7,
+      "characterCount": 836,
+      "lineBreaks": 21
+    },
+    {
+      "number": 33,
+      "title": "God is love; His mercy brightens",
+      "stanzaCount": 4,
+      "characterCount": 502,
+      "lineBreaks": 12
+    },
+    {
+      "number": 34,
+      "title": "Praise ye Jehovah, praise the Lord most holy",
+      "stanzaCount": 4,
+      "characterCount": 741,
+      "lineBreaks": 12
+    },
+    {
+      "number": 35,
+      "title": "Praise the Lord! ye heavens, adore Him;",
+      "stanzaCount": 4,
+      "characterCount": 548,
+      "lineBreaks": 12
+    },
+    {
+      "number": 36,
+      "title": "Eternal Light! Eternal Light",
+      "stanzaCount": 5,
+      "characterCount": 743,
+      "lineBreaks": 20
+    },
+    {
+      "number": 37,
+      "title": "Above the clear blue sky",
+      "stanzaCount": 4,
+      "characterCount": 664,
+      "lineBreaks": 28
+    },
+    {
+      "number": 38,
+      "title": "Songs of praise the angels sang",
+      "stanzaCount": 6,
+      "characterCount": 789,
+      "lineBreaks": 18
+    },
+    {
+      "number": 39,
+      "title": "Ye holy angels bright",
+      "stanzaCount": 4,
+      "characterCount": 726,
+      "lineBreaks": 28
+    },
+    {
+      "number": 40,
+      "title": "Hark, the glad sound! The Saviour comes",
+      "stanzaCount": 7,
+      "characterCount": 865,
+      "lineBreaks": 20
+    },
+    {
+      "number": 41,
+      "title": "All my heart this night rejoices",
+      "stanzaCount": 4,
+      "characterCount": 715,
+      "lineBreaks": 20
+    },
+    {
+      "number": 42,
+      "title": "While humble shepherds watched their flocks",
+      "stanzaCount": 3,
+      "characterCount": 774,
+      "lineBreaks": 20
+    },
+    {
+      "number": 43,
+      "title": "In the field with their flocks abiding",
+      "stanzaCount": 3,
+      "characterCount": 1156,
+      "lineBreaks": 33
+    },
+    {
+      "number": 44,
+      "title": "Little children, wake and listen!",
+      "stanzaCount": 3,
+      "characterCount": 782,
+      "lineBreaks": 20
+    },
+    {
+      "number": 45,
+      "title": "The first Nowell the angel did say",
+      "stanzaCount": 6,
+      "characterCount": 975,
+      "lineBreaks": 20
+    },
+    {
+      "number": 46,
+      "title": "Hark! the herald angels sing,",
+      "stanzaCount": 3,
+      "characterCount": 797,
+      "lineBreaks": 23
+    },
+    {
+      "number": 47,
+      "title": "It came upon the midnight clear",
+      "stanzaCount": 5,
+      "characterCount": 1272,
+      "lineBreaks": 35
+    },
+    {
+      "number": 48,
+      "title": "O little town of Bethlehem",
+      "stanzaCount": 4,
+      "characterCount": 913,
+      "lineBreaks": 28
+    },
+    {
+      "number": 49,
+      "title": "Still the night, holy the night",
+      "stanzaCount": 3,
+      "characterCount": 479,
+      "lineBreaks": 12
+    },
+    {
+      "number": 50,
+      "title": "In the bleak mid-winter",
+      "stanzaCount": 4,
+      "characterCount": 688,
+      "lineBreaks": 28
+    },
+    {
+      "number": 51,
+      "title": "See! in yonder manger low,",
+      "stanzaCount": 6,
+      "characterCount": 820,
+      "lineBreaks": 22
+    },
+    {
+      "number": 52,
+      "title": "Love came down at Christmas",
+      "stanzaCount": 3,
+      "characterCount": 337,
+      "lineBreaks": 9
+    },
+    {
+      "number": 53,
+      "title": "Child in the manger",
+      "stanzaCount": 3,
+      "characterCount": 427,
+      "lineBreaks": 21
+    },
+    {
+      "number": 54,
+      "title": "Christians, awake, salute the happy morn",
+      "stanzaCount": 5,
+      "characterCount": 1536,
+      "lineBreaks": 32
+    },
+    {
+      "number": 55,
+      "title": "O come, all ye faithful,",
+      "stanzaCount": 4,
+      "characterCount": 630,
+      "lineBreaks": 20
+    },
+    {
+      "number": 56,
+      "title": "‘From heaven above to earth come",
+      "stanzaCount": 8,
+      "characterCount": 1097,
+      "lineBreaks": 24
+    },
+    {
+      "number": 57,
+      "title": "The race that long in darkness pined",
+      "stanzaCount": 6,
+      "characterCount": 752,
+      "lineBreaks": 18
+    },
+    {
+      "number": 58,
+      "title": "Good Christian men, rejoice",
+      "stanzaCount": 3,
+      "characterCount": 655,
+      "lineBreaks": 21
+    },
+    {
+      "number": 59,
+      "title": "God and Father, we adore Thee",
+      "stanzaCount": 6,
+      "characterCount": 756,
+      "lineBreaks": 18
+    },
+    {
+      "number": 60,
+      "title": "Of the Father’s love begotten",
+      "stanzaCount": 5,
+      "characterCount": 1055,
+      "lineBreaks": 27
+    },
+    {
+      "number": 61,
+      "title": "Ring out ye crystal spheres",
+      "stanzaCount": 3,
+      "characterCount": 822,
+      "lineBreaks": 21
+    },
+    {
+      "number": 62,
+      "title": "‘Jesus!’ Name of wondrous love",
+      "stanzaCount": 5,
+      "characterCount": 578,
+      "lineBreaks": 15
+    },
+    {
+      "number": 63,
+      "title": "As with gladness men of old",
+      "stanzaCount": 5,
+      "characterCount": 909,
+      "lineBreaks": 25
+    },
+    {
+      "number": 64,
+      "title": "Brightest and best of the sons of the morning",
+      "stanzaCount": 4,
+      "characterCount": 729,
+      "lineBreaks": 18
+    },
+    {
+      "number": 65,
+      "title": "Angels from the realms of glory",
+      "stanzaCount": 4,
+      "characterCount": 712,
+      "lineBreaks": 20
+    },
+    {
+      "number": 66,
+      "title": "From the eastern mountains",
+      "stanzaCount": 5,
+      "characterCount": 949,
+      "lineBreaks": 35
+    },
+    {
+      "number": 67,
+      "title": "Thou didst leave Thy throne",
+      "stanzaCount": 5,
+      "characterCount": 1119,
+      "lineBreaks": 36
+    },
+    {
+      "number": 68,
+      "title": "There came a little Child to earth Long ago",
+      "stanzaCount": 4,
+      "characterCount": 974,
+      "lineBreaks": 29
+    },
+    {
+      "number": 69,
+      "title": "Once in royal David’s city",
+      "stanzaCount": 6,
+      "characterCount": 1114,
+      "lineBreaks": 30
+    },
+    {
+      "number": 70,
+      "title": "Come, praise your Lord and Saviour",
+      "stanzaCount": 4,
+      "characterCount": 903,
+      "lineBreaks": 29
+    },
+    {
+      "number": 71,
+      "title": "I love to hear the story",
+      "stanzaCount": 3,
+      "characterCount": 627,
+      "lineBreaks": 21
+    },
+    {
+      "number": 72,
+      "title": "We say Thee not when Thou didst come",
+      "stanzaCount": 5,
+      "characterCount": 1043,
+      "lineBreaks": 25
+    },
+    {
+      "number": 73,
+      "title": "Who is this, so weak and helpless",
+      "stanzaCount": 4,
+      "characterCount": 991,
+      "lineBreaks": 28
+    },
+    {
+      "number": 74,
+      "title": "O Sing a song of Bethlehem",
+      "stanzaCount": 4,
+      "characterCount": 928,
+      "lineBreaks": 28
+    },
+    {
+      "number": 75,
+      "title": "Ye fair green hills of Galilee",
+      "stanzaCount": 3,
+      "characterCount": 618,
+      "lineBreaks": 15
+    },
+    {
+      "number": 76,
+      "title": "Behold a little Child",
+      "stanzaCount": 5,
+      "characterCount": 866,
+      "lineBreaks": 25
+    },
+    {
+      "number": 77,
+      "title": "Who is He, in yonder stall",
+      "stanzaCount": 8,
+      "characterCount": 614,
+      "lineBreaks": 12
+    },
+    {
+      "number": 78,
+      "title": "On Jordan’s bank the Baptist’s cry",
+      "stanzaCount": 5,
+      "characterCount": 713,
+      "lineBreaks": 15
+    },
+    {
+      "number": 79,
+      "title": "Forty days and forty nights",
+      "stanzaCount": 5,
+      "characterCount": 607,
+      "lineBreaks": 15
+    },
+    {
+      "number": 80,
+      "title": "It fell upon a summer day",
+      "stanzaCount": 8,
+      "characterCount": 1040,
+      "lineBreaks": 24
+    },
+    {
+      "number": 81,
+      "title": "God, who hath made the daisies",
+      "stanzaCount": 4,
+      "characterCount": 896,
+      "lineBreaks": 28
+    },
+    {
+      "number": 82,
+      "title": "I think, when I read that sweet story of old",
+      "stanzaCount": 3,
+      "characterCount": 1011,
+      "lineBreaks": 20
+    },
+    {
+      "number": 83,
+      "title": "Fierce raged the tempest o’er the deep",
+      "stanzaCount": 4,
+      "characterCount": 505,
+      "lineBreaks": 12
+    },
+    {
+      "number": 84,
+      "title": "Fierce was the wild billow",
+      "stanzaCount": 3,
+      "characterCount": 517,
+      "lineBreaks": 21
+    },
+    {
+      "number": 85,
+      "title": "When the Lord of Love was here",
+      "stanzaCount": 6,
+      "characterCount": 1000,
+      "lineBreaks": 30
+    },
+    {
+      "number": 86,
+      "title": "Thine arm, O Lore, in days of old",
+      "stanzaCount": 3,
+      "characterCount": 791,
+      "lineBreaks": 21
+    },
+    {
+      "number": 87,
+      "title": "What grace, O Lord, and beauty shone",
+      "stanzaCount": 5,
+      "characterCount": 615,
+      "lineBreaks": 15
+    },
+    {
+      "number": 88,
+      "title": "O Master, it is good to be",
+      "stanzaCount": 4,
+      "characterCount": 1149,
+      "lineBreaks": 28
+    },
+    {
+      "number": 89,
+      "title": "O wondrous type, O vision fair",
+      "stanzaCount": 4,
+      "characterCount": 557,
+      "lineBreaks": 12
+    },
+    {
+      "number": 90,
+      "title": "Lord, as to Thy dear Cross we flee",
+      "stanzaCount": 6,
+      "characterCount": 752,
+      "lineBreaks": 18
+    },
+    {
+      "number": 91,
+      "title": "All glory, laud, and honour",
+      "stanzaCount": 5,
+      "characterCount": 729,
+      "lineBreaks": 24
+    },
+    {
+      "number": 92,
+      "title": "Ride on! Ride on in majesty",
+      "stanzaCount": 5,
+      "characterCount": 665,
+      "lineBreaks": 15
+    },
+    {
+      "number": 93,
+      "title": "Hosanna, loud hosanna",
+      "stanzaCount": 3,
+      "characterCount": 888,
+      "lineBreaks": 30
+    },
+    {
+      "number": 94,
+      "title": "Weep not for Him who onward bears",
+      "stanzaCount": 5,
+      "characterCount": 588,
+      "lineBreaks": 15
+    },
+    {
+      "number": 95,
+      "title": "My Lord, my Master, at Thy feet adoring",
+      "stanzaCount": 5,
+      "characterCount": 908,
+      "lineBreaks": 15
+    },
+    {
+      "number": 96,
+      "title": "O come and mourn with me awhile",
+      "stanzaCount": 6,
+      "characterCount": 800,
+      "lineBreaks": 18
+    },
+    {
+      "number": 97,
+      "title": "O word of pity, for our pardon pleading",
+      "stanzaCount": 4,
+      "characterCount": 690,
+      "lineBreaks": 12
+    },
+    {
+      "number": 98,
+      "title": "Lord, when Thy Kingdom comes, remember me",
+      "stanzaCount": 6,
+      "characterCount": 1040,
+      "lineBreaks": 18
+    },
+    {
+      "number": 99,
+      "title": "At the Cross, her station keeping",
+      "stanzaCount": 5,
+      "characterCount": 997,
+      "lineBreaks": 24
+    },
+    {
+      "number": 100,
+      "title": "Throned upon the awful Tree",
+      "stanzaCount": 4,
+      "characterCount": 758,
+      "lineBreaks": 20
+    },
+    {
+      "number": 101,
+      "title": "His are the thousand sparkling rills",
+      "stanzaCount": 4,
+      "characterCount": 548,
+      "lineBreaks": 12
+    },
+    {
+      "number": 102,
+      "title": "O PERFECT life of love",
+      "stanzaCount": 7,
+      "characterCount": 788,
+      "lineBreaks": 21
+    },
+    {
+      "number": 103,
+      "title": "And now, beloved Lord, Thy soul resigning",
+      "stanzaCount": 4,
+      "characterCount": 736,
+      "lineBreaks": 12
+    },
+    {
+      "number": 104,
+      "title": "By the Cross of Jesus standing",
+      "stanzaCount": 4,
+      "characterCount": 796,
+      "lineBreaks": 20
+    },
+    {
+      "number": 105,
+      "title": "There is a green hill far away",
+      "stanzaCount": 5,
+      "characterCount": 582,
+      "lineBreaks": 15
+    },
+    {
+      "number": 106,
+      "title": "When I survey the wondrous Cross",
+      "stanzaCount": 4,
+      "characterCount": 562,
+      "lineBreaks": 12
+    },
+    {
+      "number": 107,
+      "title": "O sacred Head, sore wounded",
+      "stanzaCount": 4,
+      "characterCount": 906,
+      "lineBreaks": 28
+    },
+    {
+      "number": 108,
+      "title": "Sing, my tongue, how glorious battle",
+      "stanzaCount": 5,
+      "characterCount": 924,
+      "lineBreaks": 25
+    },
+    {
+      "number": 109,
+      "title": "We sing the praise of Him who died",
+      "stanzaCount": 5,
+      "characterCount": 686,
+      "lineBreaks": 15
+    },
+    {
+      "number": 110,
+      "title": "And can it be, that I should gain",
+      "stanzaCount": 5,
+      "characterCount": 1040,
+      "lineBreaks": 25
+    },
+    {
+      "number": 111,
+      "title": "O Saviour, where shall guilt man",
+      "stanzaCount": 4,
+      "characterCount": 607,
+      "lineBreaks": 16
+    },
+    {
+      "number": 112,
+      "title": "Dark the day on Calvary’s Cross",
+      "stanzaCount": 4,
+      "characterCount": 740,
+      "lineBreaks": 23
+    },
+    {
+      "number": 113,
+      "title": "In the Cross of Christ I glory",
+      "stanzaCount": 4,
+      "characterCount": 524,
+      "lineBreaks": 12
+    },
+    {
+      "number": 114,
+      "title": "By Jesus’ grave on either hand",
+      "stanzaCount": 5,
+      "characterCount": 534,
+      "lineBreaks": 10
+    },
+    {
+      "number": 115,
+      "title": "Welcome, happy morning!’ age to age shall say",
+      "stanzaCount": 4,
+      "characterCount": 827,
+      "lineBreaks": 13
+    },
+    {
+      "number": 116,
+      "title": "Blest morning, whose first dawning rays",
+      "stanzaCount": 6,
+      "characterCount": 712,
+      "lineBreaks": 18
+    },
+    {
+      "number": 117,
+      "title": "On wings of living light",
+      "stanzaCount": 6,
+      "characterCount": 713,
+      "lineBreaks": 22
+    },
+    {
+      "number": 118,
+      "title": "Christ the Lord is risen today",
+      "stanzaCount": 3,
+      "characterCount": 778,
+      "lineBreaks": 21
+    },
+    {
+      "number": 119,
+      "title": "JESUS CHRIST is risen today",
+      "stanzaCount": 4,
+      "characterCount": 638,
+      "lineBreaks": 28
+    },
+    {
+      "number": 120,
+      "title": "The Lord is risen indeed",
+      "stanzaCount": 4,
+      "characterCount": 488,
+      "lineBreaks": 12
+    },
+    {
+      "number": 121,
+      "title": "Jesus lives! Thy terrors now",
+      "stanzaCount": 5,
+      "characterCount": 655,
+      "lineBreaks": 16
+    },
+    {
+      "number": 122,
+      "title": "ALLELUIA! ALLELUIA! ALLELUIA!",
+      "stanzaCount": 5,
+      "characterCount": 637,
+      "lineBreaks": 16
+    },
+    {
+      "number": 123,
+      "title": "The day of resurrection!",
+      "stanzaCount": 3,
+      "characterCount": 665,
+      "lineBreaks": 21
+    },
+    {
+      "number": 124,
+      "title": "O sons and daughters let us sing",
+      "stanzaCount": 9,
+      "characterCount": 954,
+      "lineBreaks": 19
+    },
+    {
+      "number": 125,
+      "title": "Our Lord Christ hath risen!",
+      "stanzaCount": 4,
+      "characterCount": 907,
+      "lineBreaks": 24
+    },
+    {
+      "number": 126,
+      "title": "HALLELUIA! Halleluiah!",
+      "stanzaCount": 3,
+      "characterCount": 670,
+      "lineBreaks": 20
+    },
+    {
+      "number": 127,
+      "title": "Jesus, Lord, Redeemer",
+      "stanzaCount": 3,
+      "characterCount": 576,
+      "lineBreaks": 21
+    },
+    {
+      "number": 128,
+      "title": "Our Lord is risen from the dead",
+      "stanzaCount": 3,
+      "characterCount": 832,
+      "lineBreaks": 21
+    },
+    {
+      "number": 129,
+      "title": "He is gone beyond the skies!",
+      "stanzaCount": 4,
+      "characterCount": 985,
+      "lineBreaks": 28
+    },
+    {
+      "number": 130,
+      "title": "The golden gates are lifted up",
+      "stanzaCount": 5,
+      "characterCount": 607,
+      "lineBreaks": 15
+    },
+    {
+      "number": 131,
+      "title": "The Head that once was crowned with thorns",
+      "stanzaCount": 6,
+      "characterCount": 745,
+      "lineBreaks": 18
+    },
+    {
+      "number": 132,
+      "title": "The Lord ascendeth up on high",
+      "stanzaCount": 3,
+      "characterCount": 572,
+      "lineBreaks": 15
+    },
+    {
+      "number": 133,
+      "title": "Golden harps are sounding",
+      "stanzaCount": 3,
+      "characterCount": 627,
+      "lineBreaks": 25
+    },
+    {
+      "number": 134,
+      "title": "Look, ye saints! The sight is glorious",
+      "stanzaCount": 4,
+      "characterCount": 760,
+      "lineBreaks": 20
+    },
+    {
+      "number": 135,
+      "title": "Rejoice, the Lord is king! Your Lord and king adore",
+      "stanzaCount": 5,
+      "characterCount": 892,
+      "lineBreaks": 15
+    },
+    {
+      "number": 136,
+      "title": "Crown Him with many crowns",
+      "stanzaCount": 4,
+      "characterCount": 1316,
+      "lineBreaks": 24
+    },
+    {
+      "number": 137,
+      "title": "Blest be the everlasting God",
+      "stanzaCount": 4,
+      "characterCount": 465,
+      "lineBreaks": 12
+    },
+    {
+      "number": 138,
+      "title": "ALLELUIA! sing to Jesus!",
+      "stanzaCount": 4,
+      "characterCount": 944,
+      "lineBreaks": 28
+    },
+    {
+      "number": 139,
+      "title": "All hail, the power of Jesus Name!",
+      "stanzaCount": 6,
+      "characterCount": 719,
+      "lineBreaks": 18
+    },
+    {
+      "number": 140,
+      "title": "Where high the heavenly temple stands",
+      "stanzaCount": 6,
+      "characterCount": 826,
+      "lineBreaks": 18
+    },
+    {
+      "number": 141,
+      "title": "Immortal Love, for ever full",
+      "stanzaCount": 7,
+      "characterCount": 820,
+      "lineBreaks": 21
+    },
+    {
+      "number": 142,
+      "title": "Strong Son of God, immortal Love",
+      "stanzaCount": 7,
+      "characterCount": 999,
+      "lineBreaks": 21
+    },
+    {
+      "number": 143,
+      "title": "O Love Divine! That stooped to share",
+      "stanzaCount": 4,
+      "characterCount": 597,
+      "lineBreaks": 12
+    },
+    {
+      "number": 144,
+      "title": "And didst Thou love the race that loved not Thee?",
+      "stanzaCount": 5,
+      "characterCount": 804,
+      "lineBreaks": 15
+    },
+    {
+      "number": 145,
+      "title": "One there is, above all others",
+      "stanzaCount": 4,
+      "characterCount": 764,
+      "lineBreaks": 20
+    },
+    {
+      "number": 146,
+      "title": "O Son of Man, our Hero strong and tender",
+      "stanzaCount": 4,
+      "characterCount": 706,
+      "lineBreaks": 13
+    },
+    {
+      "number": 147,
+      "title": "Thou who didst stoop below",
+      "stanzaCount": 4,
+      "characterCount": 1009,
+      "lineBreaks": 21
+    },
+    {
+      "number": 148,
+      "title": "There is no sorrow, Lord, too light",
+      "stanzaCount": 4,
+      "characterCount": 515,
+      "lineBreaks": 12
+    },
+    {
+      "number": 149,
+      "title": "O come, o come, Immanuel",
+      "stanzaCount": 5,
+      "characterCount": 733,
+      "lineBreaks": 17
+    },
+    {
+      "number": 150,
+      "title": "Come, Thou long-expected Jesus",
+      "stanzaCount": 4,
+      "characterCount": 488,
+      "lineBreaks": 12
+    },
+    {
+      "number": 151,
+      "title": "The Lord will come and not be slow",
+      "stanzaCount": 3,
+      "characterCount": 729,
+      "lineBreaks": 21
+    },
+    {
+      "number": 152,
+      "title": "Thy Kingdom come, O God",
+      "stanzaCount": 6,
+      "characterCount": 634,
+      "lineBreaks": 18
+    },
+    {
+      "number": 153,
+      "title": "Thy Kingdom come! On bended knee",
+      "stanzaCount": 5,
+      "characterCount": 625,
+      "lineBreaks": 15
+    },
+    {
+      "number": 154,
+      "title": "Hail to the Lord’s Anointed",
+      "stanzaCount": 5,
+      "characterCount": 1131,
+      "lineBreaks": 35
+    },
+    {
+      "number": 155,
+      "title": "Mine eyes have seen the glory of the coming of the Lord;",
+      "stanzaCount": 4,
+      "characterCount": 935,
+      "lineBreaks": 17
+    },
+    {
+      "number": 156,
+      "title": "Ye servants of the Lord",
+      "stanzaCount": 5,
+      "characterCount": 570,
+      "lineBreaks": 15
+    },
+    {
+      "number": 157,
+      "title": "Thou art coming, O my Saviour",
+      "stanzaCount": 4,
+      "characterCount": 1116,
+      "lineBreaks": 32
+    },
+    {
+      "number": 158,
+      "title": "When He cometh, when He cometh",
+      "stanzaCount": 3,
+      "characterCount": 460,
+      "lineBreaks": 13
+    },
+    {
+      "number": 159,
+      "title": "Lord of mercy and of might",
+      "stanzaCount": 4,
+      "characterCount": 438,
+      "lineBreaks": 12
+    },
+    {
+      "number": 160,
+      "title": "Lo! He come, with clouds descending",
+      "stanzaCount": 4,
+      "characterCount": 692,
+      "lineBreaks": 20
+    },
+    {
+      "number": 161,
+      "title": "That day of wrath, that dreadful day",
+      "stanzaCount": 3,
+      "characterCount": 460,
+      "lineBreaks": 9
+    },
+    {
+      "number": 162,
+      "title": "Wake, awake! For night is flying",
+      "stanzaCount": 3,
+      "characterCount": 1068,
+      "lineBreaks": 30
+    },
+    {
+      "number": 163,
+      "title": "Christ is coming! Let creation",
+      "stanzaCount": 4,
+      "characterCount": 724,
+      "lineBreaks": 20
+    },
+    {
+      "number": 164,
+      "title": "To the Name of our Salvation",
+      "stanzaCount": 5,
+      "characterCount": 919,
+      "lineBreaks": 25
+    },
+    {
+      "number": 165,
+      "title": "Join all the glorious names",
+      "stanzaCount": 5,
+      "characterCount": 863,
+      "lineBreaks": 24
+    },
+    {
+      "number": 166,
+      "title": "O for a thousand tongues to sing",
+      "stanzaCount": 6,
+      "characterCount": 751,
+      "lineBreaks": 18
+    },
+    {
+      "number": 167,
+      "title": "When morning gilds the skies",
+      "stanzaCount": 6,
+      "characterCount": 1326,
+      "lineBreaks": 23
+    },
+    {
+      "number": 168,
+      "title": "Ye servants of God, your master proclaim",
+      "stanzaCount": 5,
+      "characterCount": 682,
+      "lineBreaks": 12
+    },
+    {
+      "number": 169,
+      "title": "Blessing and honor and glory and power",
+      "stanzaCount": 5,
+      "characterCount": 1056,
+      "lineBreaks": 12
+    },
+    {
+      "number": 170,
+      "title": "Sweeter sounds than music knows",
+      "stanzaCount": 5,
+      "characterCount": 629,
+      "lineBreaks": 15
+    },
+    {
+      "number": 171,
+      "title": "Light of the world! forever, ever shining",
+      "stanzaCount": 4,
+      "characterCount": 586,
+      "lineBreaks": 12
+    },
+    {
+      "number": 172,
+      "title": "O Light whose beams illumine all",
+      "stanzaCount": 4,
+      "characterCount": 874,
+      "lineBreaks": 20
+    },
+    {
+      "number": 173,
+      "title": "Thou art the Way; to Thee alone",
+      "stanzaCount": 4,
+      "characterCount": 500,
+      "lineBreaks": 12
+    },
+    {
+      "number": 174,
+      "title": "Best of the weary",
+      "stanzaCount": 4,
+      "characterCount": 614,
+      "lineBreaks": 28
+    },
+    {
+      "number": 175,
+      "title": "Come, let us join our cheerful songs",
+      "stanzaCount": 4,
+      "characterCount": 488,
+      "lineBreaks": 12
+    },
+    {
+      "number": 176,
+      "title": "O Jesus, ever present",
+      "stanzaCount": 3,
+      "characterCount": 649,
+      "lineBreaks": 21
+    },
+    {
+      "number": 177,
+      "title": "Come, children, join to sing",
+      "stanzaCount": 3,
+      "characterCount": 580,
+      "lineBreaks": 21
+    },
+    {
+      "number": 178,
+      "title": "In the Name of Jesus",
+      "stanzaCount": 5,
+      "characterCount": 932,
+      "lineBreaks": 35
+    },
+    {
+      "number": 179,
+      "title": "Christ is the world’s Redeemer",
+      "stanzaCount": 4,
+      "characterCount": 853,
+      "lineBreaks": 28
+    },
+    {
+      "number": 180,
+      "title": "Our blest Redeemer, ere he breathed",
+      "stanzaCount": 6,
+      "characterCount": 682,
+      "lineBreaks": 18
+    },
+    {
+      "number": 181,
+      "title": "When God of old came down from heaven",
+      "stanzaCount": 7,
+      "characterCount": 879,
+      "lineBreaks": 21
+    },
+    {
+      "number": 182,
+      "title": "Come, Holy Ghost, our souls inspire",
+      "stanzaCount": 4,
+      "characterCount": 857,
+      "lineBreaks": 12
+    },
+    {
+      "number": 183,
+      "title": "Spirit Divine, attend our prayers",
+      "stanzaCount": 7,
+      "characterCount": 853,
+      "lineBreaks": 21
+    },
+    {
+      "number": 184,
+      "title": "Creator Spirit, by whose aid",
+      "stanzaCount": 4,
+      "characterCount": 813,
+      "lineBreaks": 20
+    },
+    {
+      "number": 185,
+      "title": "SPIRIT of God, that moved of old",
+      "stanzaCount": 4,
+      "characterCount": 578,
+      "lineBreaks": 12
+    },
+    {
+      "number": 186,
+      "title": "Come, Thou Holy Paraclete",
+      "stanzaCount": 10,
+      "characterCount": 892,
+      "lineBreaks": 20
+    },
+    {
+      "number": 187,
+      "title": "Gracious Spirit, dwell with me",
+      "stanzaCount": 4,
+      "characterCount": 709,
+      "lineBreaks": 20
+    },
+    {
+      "number": 188,
+      "title": "Come, gracious Spirit, heavenly Dove",
+      "stanzaCount": 4,
+      "characterCount": 557,
+      "lineBreaks": 12
+    },
+    {
+      "number": 189,
+      "title": "Holy Spirit, hear us",
+      "stanzaCount": 6,
+      "characterCount": 542,
+      "lineBreaks": 18
+    },
+    {
+      "number": 190,
+      "title": "Come, Holy Spirit, come",
+      "stanzaCount": 6,
+      "characterCount": 687,
+      "lineBreaks": 18
+    },
+    {
+      "number": 191,
+      "title": "Come down, O Love Divine",
+      "stanzaCount": 4,
+      "characterCount": 770,
+      "lineBreaks": 20
+    },
+    {
+      "number": 192,
+      "title": "Spirit of Grace, Thou Light of Life",
+      "stanzaCount": 3,
+      "characterCount": 633,
+      "lineBreaks": 15
+    },
+    {
+      "number": 193,
+      "title": "Holy Spirit, Truth Divine",
+      "stanzaCount": 6,
+      "characterCount": 710,
+      "lineBreaks": 18
+    },
+    {
+      "number": 194,
+      "title": "Breathe on me, Breath of God",
+      "stanzaCount": 4,
+      "characterCount": 447,
+      "lineBreaks": 11
+    },
+    {
+      "number": 195,
+      "title": "Spirit of God, who dwells within my heart",
+      "stanzaCount": 4,
+      "characterCount": 685,
+      "lineBreaks": 12
+    },
+    {
+      "number": 196,
+      "title": "Come, Holy Ghost, our hearts inspire",
+      "stanzaCount": 4,
+      "characterCount": 506,
+      "lineBreaks": 12
+    },
+    {
+      "number": 197,
+      "title": "The Spirit breathes upon the Word",
+      "stanzaCount": 5,
+      "characterCount": 664,
+      "lineBreaks": 14
+    },
+    {
+      "number": 198,
+      "title": "O Word of God incarnate",
+      "stanzaCount": 4,
+      "characterCount": 918,
+      "lineBreaks": 28
+    },
+    {
+      "number": 199,
+      "title": "Lord, Thy word abideth",
+      "stanzaCount": 6,
+      "characterCount": 591,
+      "lineBreaks": 18
+    },
+    {
+      "number": 200,
+      "title": "To thee, O God, we render thanks",
+      "stanzaCount": 6,
+      "characterCount": 708,
+      "lineBreaks": 18
+    },
+    {
+      "number": 201,
+      "title": "LAMP of our feet, whereby we trace",
+      "stanzaCount": 5,
+      "characterCount": 631,
+      "lineBreaks": 15
+    },
+    {
+      "number": 202,
+      "title": "Break Thou the bread of life",
+      "stanzaCount": 2,
+      "characterCount": 355,
+      "lineBreaks": 14
+    },
+    {
+      "number": 203,
+      "title": "Look upon us, blessed Lord",
+      "stanzaCount": 3,
+      "characterCount": 622,
+      "lineBreaks": 15
+    },
+    {
+      "number": 204,
+      "title": "Holy Father, Thou hast given",
+      "stanzaCount": 4,
+      "characterCount": 756,
+      "lineBreaks": 20
+    },
+    {
+      "number": 205,
+      "title": "The Church’s one foundation",
+      "stanzaCount": 5,
+      "characterCount": 1099,
+      "lineBreaks": 35
+    },
+    {
+      "number": 206,
+      "title": "Glorious things of thee are spoken",
+      "stanzaCount": 4,
+      "characterCount": 1010,
+      "lineBreaks": 28
+    },
+    {
+      "number": 207,
+      "title": "Christ is made the sure foundation",
+      "stanzaCount": 4,
+      "characterCount": 734,
+      "lineBreaks": 19
+    },
+    {
+      "number": 208,
+      "title": "Jesus, with Thy Church abide",
+      "stanzaCount": 8,
+      "characterCount": 950,
+      "lineBreaks": 24
+    },
+    {
+      "number": 209,
+      "title": "City of God, how broad and far",
+      "stanzaCount": 5,
+      "characterCount": 618,
+      "lineBreaks": 15
+    },
+    {
+      "number": 210,
+      "title": "I love thy kingdom, Lord",
+      "stanzaCount": 6,
+      "characterCount": 702,
+      "lineBreaks": 18
+    },
+    {
+      "number": 211,
+      "title": "We come unto our fathers’ God",
+      "stanzaCount": 4,
+      "characterCount": 888,
+      "lineBreaks": 23
+    },
+    {
+      "number": 212,
+      "title": "For the might of Thine arm we bless Thee",
+      "stanzaCount": 4,
+      "characterCount": 1017,
+      "lineBreaks": 28
+    },
+    {
+      "number": 213,
+      "title": "Father of all, from land and sea",
+      "stanzaCount": 5,
+      "characterCount": 832,
+      "lineBreaks": 12
+    },
+    {
+      "number": 214,
+      "title": "Through the night of doubt and sorrow",
+      "stanzaCount": 6,
+      "characterCount": 788,
+      "lineBreaks": 18
+    },
+    {
+      "number": 215,
+      "title": "Thy hand, O God, has guided",
+      "stanzaCount": 4,
+      "characterCount": 1510,
+      "lineBreaks": 22
+    },
+    {
+      "number": 216,
+      "title": "Lord of our life, and God of our salvation",
+      "stanzaCount": 4,
+      "characterCount": 664,
+      "lineBreaks": 12
+    },
+    {
+      "number": 217,
+      "title": "Fear not, thou faithful Christian flock",
+      "stanzaCount": 2,
+      "characterCount": 817,
+      "lineBreaks": 12
+    },
+    {
+      "number": 218,
+      "title": "For those we love within the veil",
+      "stanzaCount": 7,
+      "characterCount": 883,
+      "lineBreaks": 21
+    },
+    {
+      "number": 219,
+      "title": "The saints of God! their conflict past",
+      "stanzaCount": 4,
+      "characterCount": 866,
+      "lineBreaks": 20
+    },
+    {
+      "number": 220,
+      "title": "For all the saints who from their labors rest",
+      "stanzaCount": 8,
+      "characterCount": 1283,
+      "lineBreaks": 24
+    },
+    {
+      "number": 221,
+      "title": "Ten thousand times ten thousand",
+      "stanzaCount": 4,
+      "characterCount": 956,
+      "lineBreaks": 28
+    },
+    {
+      "number": 222,
+      "title": "Who are these like stars appearing",
+      "stanzaCount": 5,
+      "characterCount": 1028,
+      "lineBreaks": 25
+    },
+    {
+      "number": 223,
+      "title": "How bright these glorious spirits shine",
+      "stanzaCount": 7,
+      "characterCount": 912,
+      "lineBreaks": 21
+    },
+    {
+      "number": 224,
+      "title": "O what their joy and their glory must be",
+      "stanzaCount": 5,
+      "characterCount": 884,
+      "lineBreaks": 15
+    },
+    {
+      "number": 225,
+      "title": "He wants not friends that hath Thy love",
+      "stanzaCount": 6,
+      "characterCount": 820,
+      "lineBreaks": 18
+    },
+    {
+      "number": 226,
+      "title": "O Blest communion with the saints at rest",
+      "stanzaCount": 3,
+      "characterCount": 572,
+      "lineBreaks": 19
+    },
+    {
+      "number": 227,
+      "title": "Let saints on earth in concert sing",
+      "stanzaCount": 5,
+      "characterCount": 618,
+      "lineBreaks": 15
+    },
+    {
+      "number": 228,
+      "title": "From all that dwell below the skies",
+      "stanzaCount": 2,
+      "characterCount": 328,
+      "lineBreaks": 10
+    },
+    {
+      "number": 229,
+      "title": "All people that on earth do dwell",
+      "stanzaCount": 4,
+      "characterCount": 554,
+      "lineBreaks": 12
+    },
+    {
+      "number": 230,
+      "title": "Before Jehovah’s awful throne",
+      "stanzaCount": 5,
+      "characterCount": 715,
+      "lineBreaks": 15
+    },
+    {
+      "number": 231,
+      "title": "All Lands and peoples, all the earth",
+      "stanzaCount": 4,
+      "characterCount": 1005,
+      "lineBreaks": 32
+    },
+    {
+      "number": 232,
+      "title": "Worship the Lord in the beauty of holiness",
+      "stanzaCount": 4,
+      "characterCount": 713,
+      "lineBreaks": 12
+    },
+    {
+      "number": 233,
+      "title": "Stand up, and bless the Lord",
+      "stanzaCount": 5,
+      "characterCount": 597,
+      "lineBreaks": 15
+    },
+    {
+      "number": 234,
+      "title": "God reveals His presence",
+      "stanzaCount": 3,
+      "characterCount": 694,
+      "lineBreaks": 27
+    },
+    {
+      "number": 235,
+      "title": "Pleasant are Thy courts above",
+      "stanzaCount": 4,
+      "characterCount": 985,
+      "lineBreaks": 28
+    },
+    {
+      "number": 236,
+      "title": "We love the place, O God",
+      "stanzaCount": 5,
+      "characterCount": 527,
+      "lineBreaks": 15
+    },
+    {
+      "number": 237,
+      "title": "Again the morn of gladness",
+      "stanzaCount": 5,
+      "characterCount": 1393,
+      "lineBreaks": 44
+    },
+    {
+      "number": 238,
+      "title": "Lord, This Day Thy Children Meet",
+      "stanzaCount": 5,
+      "characterCount": 619,
+      "lineBreaks": 15
+    },
+    {
+      "number": 239,
+      "title": "Sweet is the solemn voice that calls",
+      "stanzaCount": 4,
+      "characterCount": 572,
+      "lineBreaks": 12
+    },
+    {
+      "number": 240,
+      "title": "God of pity, God of grace",
+      "stanzaCount": 6,
+      "characterCount": 702,
+      "lineBreaks": 18
+    },
+    {
+      "number": 241,
+      "title": "Command thy blessing from above",
+      "stanzaCount": 5,
+      "characterCount": 711,
+      "lineBreaks": 15
+    },
+    {
+      "number": 242,
+      "title": "Behold us, Lord, a little space",
+      "stanzaCount": 6,
+      "characterCount": 758,
+      "lineBreaks": 18
+    },
+    {
+      "number": 243,
+      "title": "Father, again in Jesus’ Name we meet",
+      "stanzaCount": 4,
+      "characterCount": 657,
+      "lineBreaks": 12
+    },
+    {
+      "number": 244,
+      "title": "O be with us, gracious father",
+      "stanzaCount": 5,
+      "characterCount": 629,
+      "lineBreaks": 15
+    },
+    {
+      "number": 245,
+      "title": "Dear Lord and Father of mankind",
+      "stanzaCount": 6,
+      "characterCount": 1256,
+      "lineBreaks": 20
+    },
+    {
+      "number": 246,
+      "title": "Dear Shepherd of Thy people, hear",
+      "stanzaCount": 4,
+      "characterCount": 489,
+      "lineBreaks": 12
+    },
+    {
+      "number": 247,
+      "title": "Jesus, where'er thy people meet",
+      "stanzaCount": 5,
+      "characterCount": 721,
+      "lineBreaks": 15
+    },
+    {
+      "number": 248,
+      "title": "Jesus, stand among us",
+      "stanzaCount": 3,
+      "characterCount": 267,
+      "lineBreaks": 9
+    },
+    {
+      "number": 249,
+      "title": "Light of anxious heart",
+      "stanzaCount": 3,
+      "characterCount": 314,
+      "lineBreaks": 9
+    },
+    {
+      "number": 250,
+      "title": "O enter in",
+      "stanzaCount": 3,
+      "characterCount": 665,
+      "lineBreaks": 22
+    },
+    {
+      "number": 251,
+      "title": "Hushed was the evening hymn",
+      "stanzaCount": 5,
+      "characterCount": 870,
+      "lineBreaks": 25
+    },
+    {
+      "number": 252,
+      "title": "Angel voices ever singing",
+      "stanzaCount": 4,
+      "characterCount": 681,
+      "lineBreaks": 20
+    },
+    {
+      "number": 253,
+      "title": "This stone to Thee in faith we lay",
+      "stanzaCount": 6,
+      "characterCount": 838,
+      "lineBreaks": 18
+    },
+    {
+      "number": 254,
+      "title": "All things are thine; no gift have we",
+      "stanzaCount": 4,
+      "characterCount": 567,
+      "lineBreaks": 12
+    },
+    {
+      "number": 255,
+      "title": "When the weary, seeking rest",
+      "stanzaCount": 5,
+      "characterCount": 1196,
+      "lineBreaks": 48
+    },
+    {
+      "number": 256,
+      "title": "Awake, my soul, and with the sun",
+      "stanzaCount": 6,
+      "characterCount": 1113,
+      "lineBreaks": 15
+    },
+    {
+      "number": 257,
+      "title": "All praise to Thee who safe hast kept",
+      "stanzaCount": 4,
+      "characterCount": 576,
+      "lineBreaks": 12
+    },
+    {
+      "number": 258,
+      "title": "Now that the daylight fills the sky",
+      "stanzaCount": 4,
+      "characterCount": 771,
+      "lineBreaks": 9
+    },
+    {
+      "number": 259,
+      "title": "Oh, timely happy, timely wise",
+      "stanzaCount": 8,
+      "characterCount": 1111,
+      "lineBreaks": 24
+    },
+    {
+      "number": 260,
+      "title": "Now that the daystar glimmers bright",
+      "stanzaCount": 4,
+      "characterCount": 475,
+      "lineBreaks": 12
+    },
+    {
+      "number": 261,
+      "title": "Christ, whose glory fills the skies",
+      "stanzaCount": 3,
+      "characterCount": 548,
+      "lineBreaks": 15
+    },
+    {
+      "number": 262,
+      "title": "Jesus, Sun of righteousness",
+      "stanzaCount": 5,
+      "characterCount": 832,
+      "lineBreaks": 25
+    },
+    {
+      "number": 263,
+      "title": "Father, we praise thee, now the night is over",
+      "stanzaCount": 3,
+      "characterCount": 461,
+      "lineBreaks": 9
+    },
+    {
+      "number": 264,
+      "title": "O Lord of life, Thy quickening voice",
+      "stanzaCount": 5,
+      "characterCount": 872,
+      "lineBreaks": 12
+    },
+    {
+      "number": 265,
+      "title": "At thy feet, O Christ, we lay",
+      "stanzaCount": 5,
+      "characterCount": 950,
+      "lineBreaks": 25
+    },
+    {
+      "number": 266,
+      "title": "Hail, thou bright and sacred morn",
+      "stanzaCount": 4,
+      "characterCount": 766,
+      "lineBreaks": 20
+    },
+    {
+      "number": 267,
+      "title": "This is the day of light",
+      "stanzaCount": 5,
+      "characterCount": 598,
+      "lineBreaks": 15
+    },
+    {
+      "number": 268,
+      "title": "O day of rest and gladness",
+      "stanzaCount": 4,
+      "characterCount": 874,
+      "lineBreaks": 28
+    },
+    {
+      "number": 269,
+      "title": "Hail! sacred day of earthly rest",
+      "stanzaCount": 6,
+      "characterCount": 703,
+      "lineBreaks": 18
+    },
+    {
+      "number": 270,
+      "title": "The darkness now is over",
+      "stanzaCount": 6,
+      "characterCount": 672,
+      "lineBreaks": 18
+    },
+    {
+      "number": 271,
+      "title": "Before the day draws near its ending",
+      "stanzaCount": 6,
+      "characterCount": 905,
+      "lineBreaks": 18
+    },
+    {
+      "number": 272,
+      "title": "The sun is sinking fast",
+      "stanzaCount": 7,
+      "characterCount": 627,
+      "lineBreaks": 21
+    },
+    {
+      "number": 273,
+      "title": "The sun declines; o’er land and sea",
+      "stanzaCount": 3,
+      "characterCount": 1268,
+      "lineBreaks": 14
+    },
+    {
+      "number": 274,
+      "title": "As now the sun's declining rays",
+      "stanzaCount": 3,
+      "characterCount": 360,
+      "lineBreaks": 9
+    },
+    {
+      "number": 275,
+      "title": "Again, as evening's shadow falls",
+      "stanzaCount": 4,
+      "characterCount": 569,
+      "lineBreaks": 12
+    },
+    {
+      "number": 276,
+      "title": "As darker, darker, fall around",
+      "stanzaCount": 5,
+      "characterCount": 616,
+      "lineBreaks": 15
+    },
+    {
+      "number": 277,
+      "title": "At even, ere the sun was set",
+      "stanzaCount": 8,
+      "characterCount": 1392,
+      "lineBreaks": 21
+    },
+    {
+      "number": 278,
+      "title": "Now cheer our hearts this eventide",
+      "stanzaCount": 2,
+      "characterCount": 285,
+      "lineBreaks": 6
+    },
+    {
+      "number": 279,
+      "title": "The radiant morn hath passed away",
+      "stanzaCount": 5,
+      "characterCount": 618,
+      "lineBreaks": 15
+    },
+    {
+      "number": 280,
+      "title": "Now, God, be with us, for the night is closing",
+      "stanzaCount": 5,
+      "characterCount": 818,
+      "lineBreaks": 15
+    },
+    {
+      "number": 281,
+      "title": "Hail, gladdening Light, of his pure glory poured",
+      "stanzaCount": 3,
+      "characterCount": 425,
+      "lineBreaks": 6
+    },
+    {
+      "number": 282,
+      "title": "Holy Father, cheer our way",
+      "stanzaCount": 4,
+      "characterCount": 439,
+      "lineBreaks": 12
+    },
+    {
+      "number": 283,
+      "title": "Father, in high heaven dwelling",
+      "stanzaCount": 4,
+      "characterCount": 732,
+      "lineBreaks": 20
+    },
+    {
+      "number": 284,
+      "title": "The duteous day now closeth",
+      "stanzaCount": 4,
+      "characterCount": 727,
+      "lineBreaks": 20
+    },
+    {
+      "number": 285,
+      "title": "Savior, breath an evening blessing",
+      "stanzaCount": 2,
+      "characterCount": 688,
+      "lineBreaks": 12
+    },
+    {
+      "number": 286,
+      "title": "Abide with me fast falls the eventide",
+      "stanzaCount": 5,
+      "characterCount": 884,
+      "lineBreaks": 16
+    },
+    {
+      "number": 287,
+      "title": "The day is past and over",
+      "stanzaCount": 4,
+      "characterCount": 726,
+      "lineBreaks": 20
+    },
+    {
+      "number": 288,
+      "title": "Now the day is over",
+      "stanzaCount": 8,
+      "characterCount": 759,
+      "lineBreaks": 24
+    },
+    {
+      "number": 289,
+      "title": "The day thou gavest, Lord, is ended",
+      "stanzaCount": 5,
+      "characterCount": 741,
+      "lineBreaks": 15
+    },
+    {
+      "number": 290,
+      "title": "Our day of praise is done",
+      "stanzaCount": 6,
+      "characterCount": 695,
+      "lineBreaks": 18
+    },
+    {
+      "number": 291,
+      "title": "All praise to thee, my God the night",
+      "stanzaCount": 6,
+      "characterCount": 779,
+      "lineBreaks": 17
+    },
+    {
+      "number": 292,
+      "title": "Sun of my soul, Thou Savior dear",
+      "stanzaCount": 6,
+      "characterCount": 1108,
+      "lineBreaks": 15
+    },
+    {
+      "number": 293,
+      "title": "God, that madest earth and heaven",
+      "stanzaCount": 2,
+      "characterCount": 450,
+      "lineBreaks": 14
+    },
+    {
+      "number": 294,
+      "title": "Ere I sleep, for every favor",
+      "stanzaCount": 7,
+      "characterCount": 1081,
+      "lineBreaks": 6
+    },
+    {
+      "number": 295,
+      "title": "Almighty God, Thy word is cast",
+      "stanzaCount": 4,
+      "characterCount": 489,
+      "lineBreaks": 12
+    },
+    {
+      "number": 296,
+      "title": "And now the wants are told, that brought",
+      "stanzaCount": 6,
+      "characterCount": 729,
+      "lineBreaks": 18
+    },
+    {
+      "number": 297,
+      "title": "Come, dearest Lord, descend and dwell",
+      "stanzaCount": 3,
+      "characterCount": 455,
+      "lineBreaks": 9
+    },
+    {
+      "number": 298,
+      "title": "Of thy love some gracious token",
+      "stanzaCount": 1,
+      "characterCount": 285,
+      "lineBreaks": 9
+    },
+    {
+      "number": 299,
+      "title": "Lord dismiss us with Thy blessing",
+      "stanzaCount": 2,
+      "characterCount": 346,
+      "lineBreaks": 10
+    },
+    {
+      "number": 300,
+      "title": "Now may He who from the dead",
+      "stanzaCount": 3,
+      "characterCount": 374,
+      "lineBreaks": 9
+    },
+    {
+      "number": 301,
+      "title": "Savior, again to thy dear name we raise",
+      "stanzaCount": 4,
+      "characterCount": 726,
+      "lineBreaks": 12
+    },
+    {
+      "number": 302,
+      "title": "O Saviour, bless us ere we go",
+      "stanzaCount": 6,
+      "characterCount": 894,
+      "lineBreaks": 20
+    },
+    {
+      "number": 303,
+      "title": "Part in peace; Christ’s life was peace",
+      "stanzaCount": 2,
+      "characterCount": 264,
+      "lineBreaks": 6
+    },
+    {
+      "number": 304,
+      "title": "Lord Jesus Christ, our Lord most dear",
+      "stanzaCount": 3,
+      "characterCount": 516,
+      "lineBreaks": 12
+    },
+    {
+      "number": 305,
+      "title": "A little child the Saviour came",
+      "stanzaCount": 5,
+      "characterCount": 704,
+      "lineBreaks": 15
+    },
+    {
+      "number": 306,
+      "title": "Our children, Lord, in faith and prayer",
+      "stanzaCount": 3,
+      "characterCount": 364,
+      "lineBreaks": 9
+    },
+    {
+      "number": 307,
+      "title": "Blessed Jesus, here we stand",
+      "stanzaCount": 4,
+      "characterCount": 759,
+      "lineBreaks": 20
+    },
+    {
+      "number": 308,
+      "title": "O Father, Thou who hast created all",
+      "stanzaCount": 4,
+      "characterCount": 859,
+      "lineBreaks": 24
+    },
+    {
+      "number": 309,
+      "title": "By cool Siloam’s shady rill",
+      "stanzaCount": 4,
+      "characterCount": 502,
+      "lineBreaks": 12
+    },
+    {
+      "number": 310,
+      "title": "Gracious Saviour, gentle Shepherd",
+      "stanzaCount": 4,
+      "characterCount": 777,
+      "lineBreaks": 20
+    },
+    {
+      "number": 311,
+      "title": "My God, and is Thy table spread",
+      "stanzaCount": 4,
+      "characterCount": 575,
+      "lineBreaks": 12
+    },
+    {
+      "number": 312,
+      "title": "Twas on that night when doomed to know",
+      "stanzaCount": 6,
+      "characterCount": 854,
+      "lineBreaks": 18
+    },
+    {
+      "number": 313,
+      "title": "According to Thy gracious word",
+      "stanzaCount": 6,
+      "characterCount": 667,
+      "lineBreaks": 18
+    },
+    {
+      "number": 314,
+      "title": "Jesus, to Thy table led",
+      "stanzaCount": 6,
+      "characterCount": 565,
+      "lineBreaks": 12
+    },
+    {
+      "number": 315,
+      "title": "Thou standest at the altar",
+      "stanzaCount": 5,
+      "characterCount": 530,
+      "lineBreaks": 15
+    },
+    {
+      "number": 316,
+      "title": "I am not worthy, holy Lord",
+      "stanzaCount": 4,
+      "characterCount": 492,
+      "lineBreaks": 12
+    },
+    {
+      "number": 317,
+      "title": "Author of life divine",
+      "stanzaCount": 2,
+      "characterCount": 350,
+      "lineBreaks": 10
+    },
+    {
+      "number": 318,
+      "title": "Bread of the world in mercy broken",
+      "stanzaCount": 1,
+      "characterCount": 286,
+      "lineBreaks": 7
+    },
+    {
+      "number": 319,
+      "title": "Thee we adore, O hidden Savior, Thee,",
+      "stanzaCount": 4,
+      "characterCount": 745,
+      "lineBreaks": 11
+    },
+    {
+      "number": 320,
+      "title": "And now, O Father, mindful of the love",
+      "stanzaCount": 4,
+      "characterCount": 1022,
+      "lineBreaks": 20
+    },
+    {
+      "number": 321,
+      "title": "Till he come! O let the words",
+      "stanzaCount": 4,
+      "characterCount": 749,
+      "lineBreaks": 20
+    },
+    {
+      "number": 322,
+      "title": "By Christ redeemed, in Christ restored",
+      "stanzaCount": 5,
+      "characterCount": 571,
+      "lineBreaks": 16
+    },
+    {
+      "number": 323,
+      "title": "Here O my Lord, I see Thee face to face",
+      "stanzaCount": 7,
+      "characterCount": 1226,
+      "lineBreaks": 21
+    },
+    {
+      "number": 324,
+      "title": "Deck thyself, my soul, with gladness",
+      "stanzaCount": 4,
+      "characterCount": 1678,
+      "lineBreaks": 21
+    },
+    {
+      "number": 325,
+      "title": "O God of love, to Thee we bow",
+      "stanzaCount": 5,
+      "characterCount": 811,
+      "lineBreaks": 12
+    },
+    {
+      "number": 326,
+      "title": "O Father, all creating",
+      "stanzaCount": 4,
+      "characterCount": 1292,
+      "lineBreaks": 21
+    },
+    {
+      "number": 327,
+      "title": "O Perfect Love, all human thought transcending",
+      "stanzaCount": 3,
+      "characterCount": 553,
+      "lineBreaks": 9
+    },
+    {
+      "number": 328,
+      "title": "Safely, safely gathered in",
+      "stanzaCount": 3,
+      "characterCount": 744,
+      "lineBreaks": 21
+    },
+    {
+      "number": 329,
+      "title": "When our heads are bowed with woe",
+      "stanzaCount": 6,
+      "characterCount": 756,
+      "lineBreaks": 18
+    },
+    {
+      "number": 330,
+      "title": "Now the laborer's task is o'er",
+      "stanzaCount": 5,
+      "characterCount": 1387,
+      "lineBreaks": 23
+    },
+    {
+      "number": 331,
+      "title": "O Lord of life, where’er they be",
+      "stanzaCount": 4,
+      "characterCount": 467,
+      "lineBreaks": 12
+    },
+    {
+      "number": 332,
+      "title": "God of the living, in whose eyes",
+      "stanzaCount": 4,
+      "characterCount": 844,
+      "lineBreaks": 20
+    },
+    {
+      "number": 333,
+      "title": "Pour out thy Spirit from on high",
+      "stanzaCount": 5,
+      "characterCount": 734,
+      "lineBreaks": 15
+    },
+    {
+      "number": 334,
+      "title": "O Thou who makest souls to shine",
+      "stanzaCount": 6,
+      "characterCount": 1072,
+      "lineBreaks": 15
+    },
+    {
+      "number": 335,
+      "title": "Lord of the living harvest",
+      "stanzaCount": 3,
+      "characterCount": 667,
+      "lineBreaks": 21
+    },
+    {
+      "number": 336,
+      "title": "Shine Thou upon us, Lord",
+      "stanzaCount": 4,
+      "characterCount": 883,
+      "lineBreaks": 28
+    },
+    {
+      "number": 337,
+      "title": "Lord of light, whose name outshineth",
+      "stanzaCount": 4,
+      "characterCount": 1002,
+      "lineBreaks": 28
+    },
+    {
+      "number": 338,
+      "title": "Lord, speak to me, that I may speak",
+      "stanzaCount": 7,
+      "characterCount": 974,
+      "lineBreaks": 21
+    },
+    {
+      "number": 339,
+      "title": "O Master, let me walk with Thee",
+      "stanzaCount": 4,
+      "characterCount": 562,
+      "lineBreaks": 12
+    },
+    {
+      "number": 340,
+      "title": "Look from Thy sphere of endless day",
+      "stanzaCount": 5,
+      "characterCount": 707,
+      "lineBreaks": 15
+    },
+    {
+      "number": 341,
+      "title": "Soldiers of the Cross, arise",
+      "stanzaCount": 7,
+      "characterCount": 860,
+      "lineBreaks": 21
+    },
+    {
+      "number": 342,
+      "title": "Bowed low in supplication",
+      "stanzaCount": 8,
+      "characterCount": 1191,
+      "lineBreaks": 21
+    },
+    {
+      "number": 343,
+      "title": "Christian, work for Jesus",
+      "stanzaCount": 5,
+      "characterCount": 513,
+      "lineBreaks": 15
+    },
+    {
+      "number": 344,
+      "title": "Rise up, O men of God",
+      "stanzaCount": 4,
+      "characterCount": 462,
+      "lineBreaks": 12
+    },
+    {
+      "number": 345,
+      "title": "Fountain of good, to own Thy Love",
+      "stanzaCount": 4,
+      "characterCount": 499,
+      "lineBreaks": 12
+    },
+    {
+      "number": 346,
+      "title": "We give thee but thine own",
+      "stanzaCount": 6,
+      "characterCount": 917,
+      "lineBreaks": 15
+    },
+    {
+      "number": 347,
+      "title": "Here, Lord, we offer Thee all that is fairest,",
+      "stanzaCount": 3,
+      "characterCount": 568,
+      "lineBreaks": 9
+    },
+    {
+      "number": 348,
+      "title": "O Thou before Whose presence",
+      "stanzaCount": 4,
+      "characterCount": 900,
+      "lineBreaks": 28
+    },
+    {
+      "number": 349,
+      "title": "FATHER, who on man doth shower",
+      "stanzaCount": 6,
+      "characterCount": 747,
+      "lineBreaks": 18
+    },
+    {
+      "number": 350,
+      "title": "Maker of earth and sea and sky",
+      "stanzaCount": 2,
+      "characterCount": 446,
+      "lineBreaks": 10
+    },
+    {
+      "number": 351,
+      "title": "From Thee all skill and science flow",
+      "stanzaCount": 4,
+      "characterCount": 511,
+      "lineBreaks": 12
+    },
+    {
+      "number": 352,
+      "title": "Thou to whom the sick and dying",
+      "stanzaCount": 4,
+      "characterCount": 738,
+      "lineBreaks": 20
+    },
+    {
+      "number": 353,
+      "title": "Father, whose will is life and good",
+      "stanzaCount": 5,
+      "characterCount": 632,
+      "lineBreaks": 15
+    },
+    {
+      "number": 354,
+      "title": "Dismiss me not, Thy service, Lord",
+      "stanzaCount": 4,
+      "characterCount": 703,
+      "lineBreaks": 20
+    },
+    {
+      "number": 355,
+      "title": "O Lord of life, and love, and power",
+      "stanzaCount": 3,
+      "characterCount": 752,
+      "lineBreaks": 21
+    },
+    {
+      "number": 356,
+      "title": "Go, labour on; spend and be spent",
+      "stanzaCount": 5,
+      "characterCount": 721,
+      "lineBreaks": 15
+    },
+    {
+      "number": 357,
+      "title": "Work, for the night is coming!",
+      "stanzaCount": 2,
+      "characterCount": 704,
+      "lineBreaks": 23
+    },
+    {
+      "number": 358,
+      "title": "O ye who taste that love is sweet",
+      "stanzaCount": 3,
+      "characterCount": 315,
+      "lineBreaks": 6
+    },
+    {
+      "number": 359,
+      "title": "Son of God, eternal Saviour",
+      "stanzaCount": 4,
+      "characterCount": 1828,
+      "lineBreaks": 18
+    },
+    {
+      "number": 360,
+      "title": "O Son of God, our Captain of salvation",
+      "stanzaCount": 5,
+      "characterCount": 932,
+      "lineBreaks": 15
+    },
+    {
+      "number": 361,
+      "title": "Dear Master, what can children do",
+      "stanzaCount": 6,
+      "characterCount": 818,
+      "lineBreaks": 17
+    },
+    {
+      "number": 362,
+      "title": "The fields are all white",
+      "stanzaCount": 4,
+      "characterCount": 537,
+      "lineBreaks": 16
+    },
+    {
+      "number": 363,
+      "title": "The wise may bring their learning",
+      "stanzaCount": 3,
+      "characterCount": 725,
+      "lineBreaks": 21
+    },
+    {
+      "number": 364,
+      "title": "Thou whose almighty word",
+      "stanzaCount": 4,
+      "characterCount": 682,
+      "lineBreaks": 24
+    },
+    {
+      "number": 365,
+      "title": "Behold! the mountain of the Lord",
+      "stanzaCount": 7,
+      "characterCount": 909,
+      "lineBreaks": 21
+    },
+    {
+      "number": 366,
+      "title": "Great God of Abraham! hear our prayer",
+      "stanzaCount": 4,
+      "characterCount": 581,
+      "lineBreaks": 12
+    },
+    {
+      "number": 367,
+      "title": "WHEN Israel, of the Lord beloved",
+      "stanzaCount": 6,
+      "characterCount": 860,
+      "lineBreaks": 18
+    },
+    {
+      "number": 368,
+      "title": "O that the Lord's salvation",
+      "stanzaCount": 3,
+      "characterCount": 324,
+      "lineBreaks": 9
+    },
+    {
+      "number": 369,
+      "title": "Arm of the Lord, awake, awake!",
+      "stanzaCount": 4,
+      "characterCount": 543,
+      "lineBreaks": 12
+    },
+    {
+      "number": 370,
+      "title": "For My sake, and the Gospel’s, go",
+      "stanzaCount": 4,
+      "characterCount": 1032,
+      "lineBreaks": 28
+    },
+    {
+      "number": 371,
+      "title": "From Greenland's icy mountains",
+      "stanzaCount": 3,
+      "characterCount": 1457,
+      "lineBreaks": 14
+    },
+    {
+      "number": 372,
+      "title": "Hills of the North, rejoice",
+      "stanzaCount": 5,
+      "characterCount": 907,
+      "lineBreaks": 25
+    },
+    {
+      "number": 373,
+      "title": "Far round the world thy children sing their song",
+      "stanzaCount": 5,
+      "characterCount": 948,
+      "lineBreaks": 15
+    },
+    {
+      "number": 374,
+      "title": "Once again, dear Lord, we pray",
+      "stanzaCount": 4,
+      "characterCount": 508,
+      "lineBreaks": 12
+    },
+    {
+      "number": 375,
+      "title": "God in heaven, hear our singing",
+      "stanzaCount": 4,
+      "characterCount": 498,
+      "lineBreaks": 12
+    },
+    {
+      "number": 376,
+      "title": "O LORD our God, arise",
+      "stanzaCount": 4,
+      "characterCount": 471,
+      "lineBreaks": 12
+    },
+    {
+      "number": 377,
+      "title": "Wake, Spirit, who in times now olden",
+      "stanzaCount": 4,
+      "characterCount": 1016,
+      "lineBreaks": 20
+    },
+    {
+      "number": 378,
+      "title": "Lord, her watch Thy Church is keeping",
+      "stanzaCount": 3,
+      "characterCount": 799,
+      "lineBreaks": 21
+    },
+    {
+      "number": 379,
+      "title": "God of mercy, God of grace",
+      "stanzaCount": 3,
+      "characterCount": 509,
+      "lineBreaks": 14
+    },
+    {
+      "number": 380,
+      "title": "God is working His purpose out",
+      "stanzaCount": 2,
+      "characterCount": 2214,
+      "lineBreaks": 25
+    },
+    {
+      "number": 381,
+      "title": "LIGHT of the lonely pilgrim’s heart",
+      "stanzaCount": 5,
+      "characterCount": 628,
+      "lineBreaks": 15
+    },
+    {
+      "number": 382,
+      "title": "Savior, sprinkle many nations",
+      "stanzaCount": 3,
+      "characterCount": 777,
+      "lineBreaks": 21
+    },
+    {
+      "number": 383,
+      "title": "Fling out the banner! let it float",
+      "stanzaCount": 5,
+      "characterCount": 690,
+      "lineBreaks": 15
+    },
+    {
+      "number": 384,
+      "title": "ONWARD MARCH, ALL-CONQUERING JESUS",
+      "stanzaCount": 4,
+      "characterCount": 1058,
+      "lineBreaks": 28
+    },
+    {
+      "number": 385,
+      "title": "Lift up your heads, ye gates of brass",
+      "stanzaCount": 6,
+      "characterCount": 972,
+      "lineBreaks": 15
+    },
+    {
+      "number": 386,
+      "title": "O Spirit of the living God",
+      "stanzaCount": 5,
+      "characterCount": 847,
+      "lineBreaks": 13
+    },
+    {
+      "number": 387,
+      "title": "O'er the gloomy hills of darkness",
+      "stanzaCount": 3,
+      "characterCount": 970,
+      "lineBreaks": 10
+    },
+    {
+      "number": 388,
+      "title": "Jesus shall reign where’er the sun",
+      "stanzaCount": 5,
+      "characterCount": 702,
+      "lineBreaks": 15
+    },
+    {
+      "number": 389,
+      "title": "Hark, the song of jubilee",
+      "stanzaCount": 3,
+      "characterCount": 715,
+      "lineBreaks": 21
+    },
+    {
+      "number": 390,
+      "title": "\"Come unto me, ye weary",
+      "stanzaCount": 4,
+      "characterCount": 991,
+      "lineBreaks": 27
+    },
+    {
+      "number": 391,
+      "title": "Are you weary, are you languid",
+      "stanzaCount": 7,
+      "characterCount": 718,
+      "lineBreaks": 21
+    },
+    {
+      "number": 392,
+      "title": "Come, ye souls by sin afflicted",
+      "stanzaCount": 4,
+      "characterCount": 725,
+      "lineBreaks": 20
+    },
+    {
+      "number": 393,
+      "title": "Come, ye sinners, poor and needy",
+      "stanzaCount": 5,
+      "characterCount": 1176,
+      "lineBreaks": 20
+    },
+    {
+      "number": 394,
+      "title": "Sinners Jesus will receive",
+      "stanzaCount": 4,
+      "characterCount": 725,
+      "lineBreaks": 20
+    },
+    {
+      "number": 395,
+      "title": "Souls of men! why will ye scatter",
+      "stanzaCount": 6,
+      "characterCount": 776,
+      "lineBreaks": 18
+    },
+    {
+      "number": 396,
+      "title": "The King of Glory standeth",
+      "stanzaCount": 3,
+      "characterCount": 660,
+      "lineBreaks": 21
+    },
+    {
+      "number": 397,
+      "title": "O Jesus, thou art standing",
+      "stanzaCount": 3,
+      "characterCount": 665,
+      "lineBreaks": 21
+    },
+    {
+      "number": 398,
+      "title": "The Lord is rich and merciful",
+      "stanzaCount": 3,
+      "characterCount": 693,
+      "lineBreaks": 21
+    },
+    {
+      "number": 399,
+      "title": "Jesus, we are far away",
+      "stanzaCount": 7,
+      "characterCount": 792,
+      "lineBreaks": 21
+    },
+    {
+      "number": 400,
+      "title": "Come, let us to the Lord our God",
+      "stanzaCount": 6,
+      "characterCount": 762,
+      "lineBreaks": 18
+    },
+    {
+      "number": 401,
+      "title": "O Lord, turn not away Thy face",
+      "stanzaCount": 5,
+      "characterCount": 577,
+      "lineBreaks": 15
+    },
+    {
+      "number": 402,
+      "title": "O Thou, my judge and king",
+      "stanzaCount": 4,
+      "characterCount": 622,
+      "lineBreaks": 16
+    },
+    {
+      "number": 403,
+      "title": "Lord Jesus, think on me",
+      "stanzaCount": 6,
+      "characterCount": 654,
+      "lineBreaks": 18
+    },
+    {
+      "number": 404,
+      "title": "Lord, Thy mercy now entreating",
+      "stanzaCount": 6,
+      "characterCount": 1037,
+      "lineBreaks": 15
+    },
+    {
+      "number": 405,
+      "title": "LORD, in this thy mercy's day",
+      "stanzaCount": 6,
+      "characterCount": 829,
+      "lineBreaks": 8
+    },
+    {
+      "number": 406,
+      "title": "One who is all unfit to count",
+      "stanzaCount": 7,
+      "characterCount": 813,
+      "lineBreaks": 21
+    },
+    {
+      "number": 407,
+      "title": "From depths of woe I raise to Thee",
+      "stanzaCount": 5,
+      "characterCount": 1588,
+      "lineBreaks": 24
+    },
+    {
+      "number": 408,
+      "title": "There is a holy sacrifice",
+      "stanzaCount": 4,
+      "characterCount": 593,
+      "lineBreaks": 17
+    },
+    {
+      "number": 409,
+      "title": "O Jesus, full of pardoning grace",
+      "stanzaCount": 3,
+      "characterCount": 607,
+      "lineBreaks": 15
+    },
+    {
+      "number": 410,
+      "title": "I heard the voice of Jesus say",
+      "stanzaCount": 3,
+      "characterCount": 711,
+      "lineBreaks": 21
+    },
+    {
+      "number": 411,
+      "title": "Just as I am, without one plea",
+      "stanzaCount": 7,
+      "characterCount": 898,
+      "lineBreaks": 21
+    },
+    {
+      "number": 412,
+      "title": "None other Lamb, none other name",
+      "stanzaCount": 3,
+      "characterCount": 423,
+      "lineBreaks": 9
+    },
+    {
+      "number": 413,
+      "title": "Rock of Ages, cleft for me",
+      "stanzaCount": 4,
+      "characterCount": 732,
+      "lineBreaks": 20
+    },
+    {
+      "number": 414,
+      "title": "Jesus, Lover of my soul",
+      "stanzaCount": 4,
+      "characterCount": 948,
+      "lineBreaks": 28
+    },
+    {
+      "number": 415,
+      "title": "My faith looks up to Thee",
+      "stanzaCount": 4,
+      "characterCount": 675,
+      "lineBreaks": 24
+    },
+    {
+      "number": 416,
+      "title": "Come, O thou Traveller unknown",
+      "stanzaCount": 5,
+      "characterCount": 1420,
+      "lineBreaks": 20
+    },
+    {
+      "number": 417,
+      "title": "Hark, my soul! It is the Lord",
+      "stanzaCount": 6,
+      "characterCount": 764,
+      "lineBreaks": 18
+    },
+    {
+      "number": 418,
+      "title": "Jesus, these eyes have never seen",
+      "stanzaCount": 5,
+      "characterCount": 858,
+      "lineBreaks": 12
+    },
+    {
+      "number": 419,
+      "title": "How sweet the Name of Jesus sounds",
+      "stanzaCount": 6,
+      "characterCount": 751,
+      "lineBreaks": 18
+    },
+    {
+      "number": 420,
+      "title": "Jesus, Thou Joy of loving hearts",
+      "stanzaCount": 5,
+      "characterCount": 724,
+      "lineBreaks": 15
+    },
+    {
+      "number": 421,
+      "title": "Jesus! The very thought is sweet",
+      "stanzaCount": 6,
+      "characterCount": 836,
+      "lineBreaks": 18
+    },
+    {
+      "number": 422,
+      "title": "Jesus, the very thought of Thee",
+      "stanzaCount": 5,
+      "characterCount": 601,
+      "lineBreaks": 15
+    },
+    {
+      "number": 423,
+      "title": "O Jesus, King most wonderful",
+      "stanzaCount": 5,
+      "characterCount": 577,
+      "lineBreaks": 15
+    },
+    {
+      "number": 424,
+      "title": "O Love that wilt not let me go",
+      "stanzaCount": 4,
+      "characterCount": 657,
+      "lineBreaks": 16
+    },
+    {
+      "number": 425,
+      "title": "O Saviour, I have naught to plead",
+      "stanzaCount": 2,
+      "characterCount": 251,
+      "lineBreaks": 6
+    },
+    {
+      "number": 426,
+      "title": "O Thou, whose mercy found me",
+      "stanzaCount": 4,
+      "characterCount": 448,
+      "lineBreaks": 12
+    },
+    {
+      "number": 427,
+      "title": "I lift my heart to Thee, Savior divine",
+      "stanzaCount": 4,
+      "characterCount": 1157,
+      "lineBreaks": 6
+    },
+    {
+      "number": 428,
+      "title": "O love divine, how sweet thou art!",
+      "stanzaCount": 4,
+      "characterCount": 751,
+      "lineBreaks": 20
+    },
+    {
+      "number": 429,
+      "title": "Not what I am, O Lord, but what Thou art",
+      "stanzaCount": 5,
+      "characterCount": 1146,
+      "lineBreaks": 12
+    },
+    {
+      "number": 430,
+      "title": "Jesus, my Lord, my God, my All",
+      "stanzaCount": 4,
+      "characterCount": 623,
+      "lineBreaks": 14
+    },
+    {
+      "number": 431,
+      "title": "Thee will I love, my strength, my tower",
+      "stanzaCount": 4,
+      "characterCount": 1023,
+      "lineBreaks": 18
+    },
+    {
+      "number": 432,
+      "title": "Jesus, Thy boundless love to me",
+      "stanzaCount": 4,
+      "characterCount": 1284,
+      "lineBreaks": 15
+    },
+    {
+      "number": 433,
+      "title": "My God, I love Thee; not because",
+      "stanzaCount": 6,
+      "characterCount": 687,
+      "lineBreaks": 18
+    },
+    {
+      "number": 434,
+      "title": "Loved with everlasting love",
+      "stanzaCount": 3,
+      "characterCount": 734,
+      "lineBreaks": 21
+    },
+    {
+      "number": 435,
+      "title": "Come, thou Fount of every blessing",
+      "stanzaCount": 4,
+      "characterCount": 524,
+      "lineBreaks": 12
+    },
+    {
+      "number": 436,
+      "title": "It is a thing most wonderful",
+      "stanzaCount": 4,
+      "characterCount": 541,
+      "lineBreaks": 12
+    },
+    {
+      "number": 437,
+      "title": "Saviour teach me, day by day",
+      "stanzaCount": 5,
+      "characterCount": 597,
+      "lineBreaks": 15
+    },
+    {
+      "number": 438,
+      "title": "The King of Love my Shepherd is",
+      "stanzaCount": 6,
+      "characterCount": 765,
+      "lineBreaks": 18
+    },
+    {
+      "number": 439,
+      "title": "Sometimes a light surprises",
+      "stanzaCount": 4,
+      "characterCount": 897,
+      "lineBreaks": 27
+    },
+    {
+      "number": 440,
+      "title": "Happy are they, they that love God",
+      "stanzaCount": 5,
+      "characterCount": 649,
+      "lineBreaks": 15
+    },
+    {
+      "number": 441,
+      "title": "My God, I thank thee, who hast made",
+      "stanzaCount": 5,
+      "characterCount": 1150,
+      "lineBreaks": 20
+    },
+    {
+      "number": 442,
+      "title": "In heavenly love abiding",
+      "stanzaCount": 3,
+      "characterCount": 652,
+      "lineBreaks": 21
+    },
+    {
+      "number": 443,
+      "title": "Like a river glorious is God's perfect peace",
+      "stanzaCount": 3,
+      "characterCount": 847,
+      "lineBreaks": 10
+    },
+    {
+      "number": 444,
+      "title": "Peace, perfect peace, in this dark world of sin",
+      "stanzaCount": 7,
+      "characterCount": 646,
+      "lineBreaks": 8
+    },
+    {
+      "number": 445,
+      "title": "Speak, I pray Thee, gentle Jesus!",
+      "stanzaCount": 2,
+      "characterCount": 506,
+      "lineBreaks": 14
+    },
+    {
+      "number": 446,
+      "title": "My heart is resting, O my God",
+      "stanzaCount": 3,
+      "characterCount": 700,
+      "lineBreaks": 21
+    },
+    {
+      "number": 447,
+      "title": "Come, we that love the Lord",
+      "stanzaCount": 6,
+      "characterCount": 1196,
+      "lineBreaks": 12
+    },
+    {
+      "number": 448,
+      "title": "All my hope on God is founded",
+      "stanzaCount": 5,
+      "characterCount": 933,
+      "lineBreaks": 30
+    },
+    {
+      "number": 449,
+      "title": "My God, is any hour so sweet",
+      "stanzaCount": 7,
+      "characterCount": 1337,
+      "lineBreaks": 15
+    },
+    {
+      "number": 450,
+      "title": "Come, my soul, thy suit prepare",
+      "stanzaCount": 5,
+      "characterCount": 615,
+      "lineBreaks": 15
+    },
+    {
+      "number": 451,
+      "title": "Approach, my soul, the mercy-seat",
+      "stanzaCount": 5,
+      "characterCount": 610,
+      "lineBreaks": 15
+    },
+    {
+      "number": 452,
+      "title": "Present with the two or three",
+      "stanzaCount": 6,
+      "characterCount": 629,
+      "lineBreaks": 11
+    },
+    {
+      "number": 453,
+      "title": "O king of mercy, from Thy throne on high",
+      "stanzaCount": 9,
+      "characterCount": 789,
+      "lineBreaks": 9
+    },
+    {
+      "number": 454,
+      "title": "O God, thou art the Father",
+      "stanzaCount": 6,
+      "characterCount": 636,
+      "lineBreaks": 18
+    },
+    {
+      "number": 455,
+      "title": "O help us, Lord! each hour of need",
+      "stanzaCount": 6,
+      "characterCount": 1297,
+      "lineBreaks": 12
+    },
+    {
+      "number": 456,
+      "title": "My spirit longs for thee",
+      "stanzaCount": 4,
+      "characterCount": 381,
+      "lineBreaks": 12
+    },
+    {
+      "number": 457,
+      "title": "O for a closer walk with God",
+      "stanzaCount": 6,
+      "characterCount": 713,
+      "lineBreaks": 18
+    },
+    {
+      "number": 458,
+      "title": "O Light that knew no dawn",
+      "stanzaCount": 5,
+      "characterCount": 867,
+      "lineBreaks": 25
+    },
+    {
+      "number": 459,
+      "title": "Thou hidden Love of God, whose height",
+      "stanzaCount": 4,
+      "characterCount": 1298,
+      "lineBreaks": 15
+    },
+    {
+      "number": 460,
+      "title": "Dear Jesus, in whose life I see",
+      "stanzaCount": 2,
+      "characterCount": 281,
+      "lineBreaks": 6
+    },
+    {
+      "number": 461,
+      "title": "One thing I of the Lord desire",
+      "stanzaCount": 5,
+      "characterCount": 659,
+      "lineBreaks": 15
+    },
+    {
+      "number": 462,
+      "title": "Jesus, meek and gentle",
+      "stanzaCount": 5,
+      "characterCount": 770,
+      "lineBreaks": 12
+    },
+    {
+      "number": 463,
+      "title": "My soul, there is a country",
+      "stanzaCount": 5,
+      "characterCount": 564,
+      "lineBreaks": 15
+    },
+    {
+      "number": 464,
+      "title": "Make me a captive, Lord",
+      "stanzaCount": 4,
+      "characterCount": 914,
+      "lineBreaks": 28
+    },
+    {
+      "number": 465,
+      "title": "Blessed Jesus, high in glory",
+      "stanzaCount": 4,
+      "characterCount": 511,
+      "lineBreaks": 12
+    },
+    {
+      "number": 466,
+      "title": "O grant us light, that we may know",
+      "stanzaCount": 5,
+      "characterCount": 690,
+      "lineBreaks": 15
+    },
+    {
+      "number": 467,
+      "title": "O for a heart to praise my God",
+      "stanzaCount": 5,
+      "characterCount": 613,
+      "lineBreaks": 15
+    },
+    {
+      "number": 468,
+      "title": "Jesus, Saviour ever mild",
+      "stanzaCount": 9,
+      "characterCount": 967,
+      "lineBreaks": 27
+    },
+    {
+      "number": 469,
+      "title": "Jesus, from Thy throne on high",
+      "stanzaCount": 5,
+      "characterCount": 555,
+      "lineBreaks": 15
+    },
+    {
+      "number": 470,
+      "title": "O Lamb of God, still keep me",
+      "stanzaCount": 3,
+      "characterCount": 653,
+      "lineBreaks": 21
+    },
+    {
+      "number": 471,
+      "title": "O thou who camest from above",
+      "stanzaCount": 4,
+      "characterCount": 529,
+      "lineBreaks": 12
+    },
+    {
+      "number": 472,
+      "title": "For Thee, my God, for Thee alone",
+      "stanzaCount": 4,
+      "characterCount": 568,
+      "lineBreaks": 12
+    },
+    {
+      "number": 473,
+      "title": "O God, thou art my God alone",
+      "stanzaCount": 6,
+      "characterCount": 1061,
+      "lineBreaks": 15
+    },
+    {
+      "number": 474,
+      "title": "O for a faith that will not shrink",
+      "stanzaCount": 5,
+      "characterCount": 613,
+      "lineBreaks": 15
+    },
+    {
+      "number": 475,
+      "title": "Nearer, my God, to Thee",
+      "stanzaCount": 5,
+      "characterCount": 758,
+      "lineBreaks": 30
+    },
+    {
+      "number": 476,
+      "title": "Saviour, blessed Saviour",
+      "stanzaCount": 5,
+      "characterCount": 938,
+      "lineBreaks": 35
+    },
+    {
+      "number": 477,
+      "title": "Be thou my vision, O Lord of my heart",
+      "stanzaCount": 4,
+      "characterCount": 671,
+      "lineBreaks": 12
+    },
+    {
+      "number": 478,
+      "title": "Blest are the pure in heart",
+      "stanzaCount": 4,
+      "characterCount": 465,
+      "lineBreaks": 12
+    },
+    {
+      "number": 479,
+      "title": "Love Divine, all love excelling",
+      "stanzaCount": 3,
+      "characterCount": 750,
+      "lineBreaks": 21
+    },
+    {
+      "number": 480,
+      "title": "There is a city bright",
+      "stanzaCount": 4,
+      "characterCount": 480,
+      "lineBreaks": 16
+    },
+    {
+      "number": 481,
+      "title": "Father of peace, and God of love",
+      "stanzaCount": 4,
+      "characterCount": 499,
+      "lineBreaks": 12
+    },
+    {
+      "number": 482,
+      "title": "Walk in the light; so shalt thou know",
+      "stanzaCount": 6,
+      "characterCount": 768,
+      "lineBreaks": 18
+    },
+    {
+      "number": 483,
+      "title": "Behold the amazing gift of love",
+      "stanzaCount": 5,
+      "characterCount": 598,
+      "lineBreaks": 15
+    },
+    {
+      "number": 484,
+      "title": "Gracious Spirit, Holy Ghost",
+      "stanzaCount": 6,
+      "characterCount": 694,
+      "lineBreaks": 18
+    },
+    {
+      "number": 485,
+      "title": "O brother man, fold to thy heart thy brother",
+      "stanzaCount": 4,
+      "characterCount": 711,
+      "lineBreaks": 12
+    },
+    {
+      "number": 486,
+      "title": "Our Father! Thy dear Name doth show",
+      "stanzaCount": 3,
+      "characterCount": 724,
+      "lineBreaks": 21
+    },
+    {
+      "number": 487,
+      "title": "O God of mercy, God of might,",
+      "stanzaCount": 6,
+      "characterCount": 801,
+      "lineBreaks": 18
+    },
+    {
+      "number": 488,
+      "title": "Beloved, let us love; love is of God",
+      "stanzaCount": 5,
+      "characterCount": 393,
+      "lineBreaks": 5
+    },
+    {
+      "number": 489,
+      "title": "Eternal Ruler of the ceaseless round",
+      "stanzaCount": 4,
+      "characterCount": 997,
+      "lineBreaks": 20
+    },
+    {
+      "number": 490,
+      "title": "Blest be the tie that binds",
+      "stanzaCount": 5,
+      "characterCount": 1321,
+      "lineBreaks": 6
+    },
+    {
+      "number": 491,
+      "title": "Almighty Father, who dost give",
+      "stanzaCount": 4,
+      "characterCount": 557,
+      "lineBreaks": 12
+    },
+    {
+      "number": 492,
+      "title": "O God our father, throned on high",
+      "stanzaCount": 3,
+      "characterCount": 728,
+      "lineBreaks": 21
+    },
+    {
+      "number": 493,
+      "title": "Father of men, in whom are one",
+      "stanzaCount": 8,
+      "characterCount": 830,
+      "lineBreaks": 16
+    },
+    {
+      "number": 494,
+      "title": "Fair waved the golden corn",
+      "stanzaCount": 6,
+      "characterCount": 951,
+      "lineBreaks": 15
+    },
+    {
+      "number": 495,
+      "title": "Saviour, while my heart is tender",
+      "stanzaCount": 5,
+      "characterCount": 636,
+      "lineBreaks": 15
+    },
+    {
+      "number": 496,
+      "title": "O Love, who formedest me to wear",
+      "stanzaCount": 5,
+      "characterCount": 1013,
+      "lineBreaks": 25
+    },
+    {
+      "number": 497,
+      "title": "Just as I am Thine own to be",
+      "stanzaCount": 4,
+      "characterCount": 496,
+      "lineBreaks": 12
+    },
+    {
+      "number": 498,
+      "title": "Lord in the fullness of my might",
+      "stanzaCount": 5,
+      "characterCount": 600,
+      "lineBreaks": 15
+    },
+    {
+      "number": 499,
+      "title": "O happy day that fixed my choice",
+      "stanzaCount": 5,
+      "characterCount": 919,
+      "lineBreaks": 12
+    },
+    {
+      "number": 500,
+      "title": "Jesus calls us! O’er the tumult",
+      "stanzaCount": 5,
+      "characterCount": 666,
+      "lineBreaks": 15
+    },
+    {
+      "number": 501,
+      "title": "‘Take us thy cross,’ the Saviour said",
+      "stanzaCount": 5,
+      "characterCount": 726,
+      "lineBreaks": 16
+    },
+    {
+      "number": 502,
+      "title": "Jesus, I my cross have taken",
+      "stanzaCount": 4,
+      "characterCount": 1073,
+      "lineBreaks": 28
+    },
+    {
+      "number": 503,
+      "title": "Almighty Father of all things that be",
+      "stanzaCount": 6,
+      "characterCount": 1063,
+      "lineBreaks": 18
+    },
+    {
+      "number": 504,
+      "title": "Thine for ever! God of Love",
+      "stanzaCount": 5,
+      "characterCount": 622,
+      "lineBreaks": 14
+    },
+    {
+      "number": 505,
+      "title": "To-day I arise",
+      "stanzaCount": 9,
+      "characterCount": 1205,
+      "lineBreaks": 26
+    },
+    {
+      "number": 506,
+      "title": "I bind unto myself today",
+      "stanzaCount": 6,
+      "characterCount": 1481,
+      "lineBreaks": 38
+    },
+    {
+      "number": 507,
+      "title": "I’m not ashamed to own my Lord",
+      "stanzaCount": 4,
+      "characterCount": 460,
+      "lineBreaks": 12
+    },
+    {
+      "number": 508,
+      "title": "O Jesus, I have promised",
+      "stanzaCount": 4,
+      "characterCount": 850,
+      "lineBreaks": 28
+    },
+    {
+      "number": 509,
+      "title": "Jesus, Master, whose I am",
+      "stanzaCount": 4,
+      "characterCount": 1172,
+      "lineBreaks": 15
+    },
+    {
+      "number": 510,
+      "title": "Teach me, O Lord, to follow Him who trod",
+      "stanzaCount": 3,
+      "characterCount": 501,
+      "lineBreaks": 9
+    },
+    {
+      "number": 511,
+      "title": "Teach me, my God and King",
+      "stanzaCount": 5,
+      "characterCount": 671,
+      "lineBreaks": 15
+    },
+    {
+      "number": 512,
+      "title": "Take my life, and let it be",
+      "stanzaCount": 6,
+      "characterCount": 710,
+      "lineBreaks": 18
+    },
+    {
+      "number": 513,
+      "title": "O Lord and Master of us all",
+      "stanzaCount": 7,
+      "characterCount": 1373,
+      "lineBreaks": 15
+    },
+    {
+      "number": 514,
+      "title": "Through good report and evil, Lord",
+      "stanzaCount": 5,
+      "characterCount": 809,
+      "lineBreaks": 13
+    },
+    {
+      "number": 515,
+      "title": "Though lowly here our lot may be",
+      "stanzaCount": 4,
+      "characterCount": 485,
+      "lineBreaks": 12
+    },
+    {
+      "number": 516,
+      "title": "We are but little children weak",
+      "stanzaCount": 6,
+      "characterCount": 824,
+      "lineBreaks": 18
+    },
+    {
+      "number": 517,
+      "title": "Fight the good fight",
+      "stanzaCount": 4,
+      "characterCount": 604,
+      "lineBreaks": 16
+    },
+    {
+      "number": 518,
+      "title": "A charge to keep I have",
+      "stanzaCount": 4,
+      "characterCount": 418,
+      "lineBreaks": 12
+    },
+    {
+      "number": 519,
+      "title": "Who is on the Lord’s side",
+      "stanzaCount": 4,
+      "characterCount": 1134,
+      "lineBreaks": 43
+    },
+    {
+      "number": 520,
+      "title": "Workman of God! O lose not heart",
+      "stanzaCount": 6,
+      "characterCount": 1439,
+      "lineBreaks": 9
+    },
+    {
+      "number": 521,
+      "title": "Believing fathers oft have told",
+      "stanzaCount": 5,
+      "characterCount": 3684,
+      "lineBreaks": 20
+    },
+    {
+      "number": 522,
+      "title": "He liveth long who liveth well",
+      "stanzaCount": 5,
+      "characterCount": 959,
+      "lineBreaks": 12
+    },
+    {
+      "number": 523,
+      "title": "Christian, seek not yet repose",
+      "stanzaCount": 6,
+      "characterCount": 644,
+      "lineBreaks": 18
+    },
+    {
+      "number": 524,
+      "title": "Jesus, Lord of life and glory",
+      "stanzaCount": 6,
+      "characterCount": 883,
+      "lineBreaks": 21
+    },
+    {
+      "number": 525,
+      "title": "In The Hour Of Trial, Jesus, Pray For Me",
+      "stanzaCount": 4,
+      "characterCount": 737,
+      "lineBreaks": 27
+    },
+    {
+      "number": 526,
+      "title": "A safe stronghold our God is still",
+      "stanzaCount": 4,
+      "characterCount": 1070,
+      "lineBreaks": 32
+    },
+    {
+      "number": 527,
+      "title": "God is my strong salvation",
+      "stanzaCount": 4,
+      "characterCount": 459,
+      "lineBreaks": 12
+    },
+    {
+      "number": 528,
+      "title": "I feel the winds of God today",
+      "stanzaCount": 3,
+      "characterCount": 717,
+      "lineBreaks": 21
+    },
+    {
+      "number": 529,
+      "title": "Courage, brother! do not stumble",
+      "stanzaCount": 6,
+      "characterCount": 796,
+      "lineBreaks": 18
+    },
+    {
+      "number": 530,
+      "title": "The Son of God goes forth to war",
+      "stanzaCount": 4,
+      "characterCount": 994,
+      "lineBreaks": 28
+    },
+    {
+      "number": 531,
+      "title": "O God of truth, whose living word",
+      "stanzaCount": 6,
+      "characterCount": 1022,
+      "lineBreaks": 15
+    },
+    {
+      "number": 532,
+      "title": "Stand up! Stand up for Jesus",
+      "stanzaCount": 4,
+      "characterCount": 877,
+      "lineBreaks": 28
+    },
+    {
+      "number": 533,
+      "title": "Much in Sorrow, oft in woe",
+      "stanzaCount": 6,
+      "characterCount": 864,
+      "lineBreaks": 17
+    },
+    {
+      "number": 534,
+      "title": "Soldiers of Christ, arise",
+      "stanzaCount": 6,
+      "characterCount": 993,
+      "lineBreaks": 15
+    },
+    {
+      "number": 535,
+      "title": "Onward! Christian soldiers",
+      "stanzaCount": 5,
+      "characterCount": 1033,
+      "lineBreaks": 39
+    },
+    {
+      "number": 536,
+      "title": "Say not, The struggle nought availeth",
+      "stanzaCount": 4,
+      "characterCount": 612,
+      "lineBreaks": 12
+    },
+    {
+      "number": 537,
+      "title": "March on, my soul, with strength",
+      "stanzaCount": 4,
+      "characterCount": 774,
+      "lineBreaks": 20
+    },
+    {
+      "number": 538,
+      "title": "Brightly gleams our banner",
+      "stanzaCount": 4,
+      "characterCount": 1510,
+      "lineBreaks": 27
+    },
+    {
+      "number": 539,
+      "title": "My God and Father, while I stray",
+      "stanzaCount": 7,
+      "characterCount": 877,
+      "lineBreaks": 20
+    },
+    {
+      "number": 540,
+      "title": "Whatever my God ordains is right",
+      "stanzaCount": 4,
+      "characterCount": 906,
+      "lineBreaks": 24
+    },
+    {
+      "number": 541,
+      "title": "If thou but suffer God to guide thee",
+      "stanzaCount": 4,
+      "characterCount": 883,
+      "lineBreaks": 20
+    },
+    {
+      "number": 542,
+      "title": "O let him, whose sorrow",
+      "stanzaCount": 5,
+      "characterCount": 889,
+      "lineBreaks": 17
+    },
+    {
+      "number": 543,
+      "title": "O LORD! how happy should we be",
+      "stanzaCount": 4,
+      "characterCount": 798,
+      "lineBreaks": 20
+    },
+    {
+      "number": 544,
+      "title": "Long did I toil, and knew no earthly rest",
+      "stanzaCount": 4,
+      "characterCount": 1031,
+      "lineBreaks": 20
+    },
+    {
+      "number": 545,
+      "title": "O Christ, my God, who seest the unseen",
+      "stanzaCount": 2,
+      "characterCount": 318,
+      "lineBreaks": 6
+    },
+    {
+      "number": 546,
+      "title": "Commit thou all your griefs",
+      "stanzaCount": 5,
+      "characterCount": 1496,
+      "lineBreaks": 11
+    },
+    {
+      "number": 547,
+      "title": "Put thou thy trust in God",
+      "stanzaCount": 6,
+      "characterCount": 732,
+      "lineBreaks": 18
+    },
+    {
+      "number": 548,
+      "title": "FATHER, I know that all my life",
+      "stanzaCount": 5,
+      "characterCount": 889,
+      "lineBreaks": 25
+    },
+    {
+      "number": 549,
+      "title": "Lord, it belongs not to my care",
+      "stanzaCount": 5,
+      "characterCount": 875,
+      "lineBreaks": 12
+    },
+    {
+      "number": 550,
+      "title": "Great God, and wilt Thou condescend",
+      "stanzaCount": 5,
+      "characterCount": 673,
+      "lineBreaks": 15
+    },
+    {
+      "number": 551,
+      "title": "My times are in Thy hand",
+      "stanzaCount": 5,
+      "characterCount": 562,
+      "lineBreaks": 15
+    },
+    {
+      "number": 552,
+      "title": "Jesus is our Shepherd",
+      "stanzaCount": 4,
+      "characterCount": 738,
+      "lineBreaks": 28
+    },
+    {
+      "number": 553,
+      "title": "Thy way, not mine, O Lord",
+      "stanzaCount": 7,
+      "characterCount": 738,
+      "lineBreaks": 21
+    },
+    {
+      "number": 554,
+      "title": "Savior, like a shepherd lead us",
+      "stanzaCount": 4,
+      "characterCount": 748,
+      "lineBreaks": 20
+    },
+    {
+      "number": 555,
+      "title": "Hold Thou my hands!",
+      "stanzaCount": 4,
+      "characterCount": 447,
+      "lineBreaks": 12
+    },
+    {
+      "number": 556,
+      "title": "Be still, my soul: the Lord is on your side",
+      "stanzaCount": 4,
+      "characterCount": 1069,
+      "lineBreaks": 20
+    },
+    {
+      "number": 557,
+      "title": "He that is down needs fear no fall",
+      "stanzaCount": 3,
+      "characterCount": 344,
+      "lineBreaks": 9
+    },
+    {
+      "number": 558,
+      "title": "Who fathoms the eternal thought?",
+      "stanzaCount": 7,
+      "characterCount": 848,
+      "lineBreaks": 21
+    },
+    {
+      "number": 559,
+      "title": "’Twixt gleams of joy and clouds of doubt",
+      "stanzaCount": 4,
+      "characterCount": 1525,
+      "lineBreaks": 21
+    },
+    {
+      "number": 560,
+      "title": "A sovereign Protector I have",
+      "stanzaCount": 2,
+      "characterCount": 693,
+      "lineBreaks": 12
+    },
+    {
+      "number": 561,
+      "title": "Your harps, ye trembling saints",
+      "stanzaCount": 7,
+      "characterCount": 1064,
+      "lineBreaks": 18
+    },
+    {
+      "number": 562,
+      "title": "O God of Bethel, by whose hand",
+      "stanzaCount": 4,
+      "characterCount": 491,
+      "lineBreaks": 12
+    },
+    {
+      "number": 563,
+      "title": "Lead us, heavenly Father, lead us",
+      "stanzaCount": 3,
+      "characterCount": 597,
+      "lineBreaks": 15
+    },
+    {
+      "number": 564,
+      "title": "Guide me, O Thou great Jehovah",
+      "stanzaCount": 3,
+      "characterCount": 541,
+      "lineBreaks": 15
+    },
+    {
+      "number": 565,
+      "title": "Father, lead me, day by day",
+      "stanzaCount": 5,
+      "characterCount": 585,
+      "lineBreaks": 15
+    },
+    {
+      "number": 566,
+      "title": "Lead us, O Father, in the paths of peace",
+      "stanzaCount": 4,
+      "characterCount": 678,
+      "lineBreaks": 12
+    },
+    {
+      "number": 567,
+      "title": "Jesus, still lead on",
+      "stanzaCount": 4,
+      "characterCount": 631,
+      "lineBreaks": 19
+    },
+    {
+      "number": 568,
+      "title": "Lead, kindly light, amid the encircling gloom",
+      "stanzaCount": 3,
+      "characterCount": 640,
+      "lineBreaks": 15
+    },
+    {
+      "number": 569,
+      "title": "Lead, holy Shepherd, lead us",
+      "stanzaCount": 6,
+      "characterCount": 668,
+      "lineBreaks": 18
+    },
+    {
+      "number": 570,
+      "title": "O Lord, I sing Thy praises",
+      "stanzaCount": 3,
+      "characterCount": 980,
+      "lineBreaks": 16
+    },
+    {
+      "number": 571,
+      "title": "The God of Abraham praise",
+      "stanzaCount": 5,
+      "characterCount": 2803,
+      "lineBreaks": 14
+    },
+    {
+      "number": 572,
+      "title": "Far off I see the goal",
+      "stanzaCount": 4,
+      "characterCount": 2252,
+      "lineBreaks": 12
+    },
+    {
+      "number": 573,
+      "title": "When from Egypt’s house of bondage",
+      "stanzaCount": 6,
+      "characterCount": 1077,
+      "lineBreaks": 30
+    },
+    {
+      "number": 574,
+      "title": "Children of the heavenly King",
+      "stanzaCount": 5,
+      "characterCount": 598,
+      "lineBreaks": 15
+    },
+    {
+      "number": 575,
+      "title": "The world looks very beautiful",
+      "stanzaCount": 4,
+      "characterCount": 842,
+      "lineBreaks": 28
+    },
+    {
+      "number": 576,
+      "title": "Who would true Valour see",
+      "stanzaCount": 3,
+      "characterCount": 596,
+      "lineBreaks": 21
+    },
+    {
+      "number": 577,
+      "title": "O HAPPY band of pilgrims",
+      "stanzaCount": 8,
+      "characterCount": 848,
+      "lineBreaks": 24
+    },
+    {
+      "number": 578,
+      "title": "Whither, pilgrims, are you going",
+      "stanzaCount": 4,
+      "characterCount": 895,
+      "lineBreaks": 24
+    },
+    {
+      "number": 579,
+      "title": "FORWARD! be our watchword",
+      "stanzaCount": 4,
+      "characterCount": 3355,
+      "lineBreaks": 22
+    },
+    {
+      "number": 580,
+      "title": "Hark! hark, my soul! Angelic songs are swelling",
+      "stanzaCount": 5,
+      "characterCount": 1045,
+      "lineBreaks": 18
+    },
+    {
+      "number": 581,
+      "title": "The sands of time are sinking",
+      "stanzaCount": 4,
+      "characterCount": 2369,
+      "lineBreaks": 14
+    },
+    {
+      "number": 582,
+      "title": "When this passing world is done",
+      "stanzaCount": 4,
+      "characterCount": 1161,
+      "lineBreaks": 15
+    },
+    {
+      "number": 583,
+      "title": "Forever with the Lord",
+      "stanzaCount": 4,
+      "characterCount": 1228,
+      "lineBreaks": 24
+    },
+    {
+      "number": 584,
+      "title": "WHEN the day of toil is done",
+      "stanzaCount": 6,
+      "characterCount": 694,
+      "lineBreaks": 18
+    },
+    {
+      "number": 585,
+      "title": "Days and moments quickly flying",
+      "stanzaCount": 6,
+      "characterCount": 1472,
+      "lineBreaks": 9
+    },
+    {
+      "number": 586,
+      "title": "Sooner or later: yet at last",
+      "stanzaCount": 5,
+      "characterCount": 273,
+      "lineBreaks": 5
+    },
+    {
+      "number": 587,
+      "title": "THERE is a happy land",
+      "stanzaCount": 3,
+      "characterCount": 570,
+      "lineBreaks": 21
+    },
+    {
+      "number": 588,
+      "title": "Sunset and evening star",
+      "stanzaCount": 2,
+      "characterCount": 688,
+      "lineBreaks": 11
+    },
+    {
+      "number": 589,
+      "title": "When on my day of life the night is falling",
+      "stanzaCount": 7,
+      "characterCount": 1122,
+      "lineBreaks": 21
+    },
+    {
+      "number": 590,
+      "title": "There is no night in heaven",
+      "stanzaCount": 5,
+      "characterCount": 566,
+      "lineBreaks": 15
+    },
+    {
+      "number": 591,
+      "title": "Every morning the red sun",
+      "stanzaCount": 5,
+      "characterCount": 844,
+      "lineBreaks": 25
+    },
+    {
+      "number": 592,
+      "title": "There is a land of pure delight",
+      "stanzaCount": 6,
+      "characterCount": 777,
+      "lineBreaks": 18
+    },
+    {
+      "number": 593,
+      "title": "There's a Friend for little children",
+      "stanzaCount": 4,
+      "characterCount": 1495,
+      "lineBreaks": 21
+    },
+    {
+      "number": 594,
+      "title": "There is a blessed home beyond this land of woe",
+      "stanzaCount": 4,
+      "characterCount": 851,
+      "lineBreaks": 12
+    },
+    {
+      "number": 595,
+      "title": "Jerusalem my happy home",
+      "stanzaCount": 8,
+      "characterCount": 980,
+      "lineBreaks": 24
+    },
+    {
+      "number": 596,
+      "title": "From heavenly Jerusalem's towers",
+      "stanzaCount": 2,
+      "characterCount": 594,
+      "lineBreaks": 14
+    },
+    {
+      "number": 597,
+      "title": "BRIEF life is here our portion",
+      "stanzaCount": 10,
+      "characterCount": 2644,
+      "lineBreaks": 12
+    },
+    {
+      "number": 598,
+      "title": "For thee, O dear, dear country",
+      "stanzaCount": 4,
+      "characterCount": 1601,
+      "lineBreaks": 18
+    },
+    {
+      "number": 599,
+      "title": "Jerusalem the golden",
+      "stanzaCount": 4,
+      "characterCount": 878,
+      "lineBreaks": 28
+    },
+    {
+      "number": 600,
+      "title": "Around the throne of God in heaven",
+      "stanzaCount": 4,
+      "characterCount": 610,
+      "lineBreaks": 15
+    },
+    {
+      "number": 601,
+      "title": "O God, our help in ages past",
+      "stanzaCount": 6,
+      "characterCount": 703,
+      "lineBreaks": 18
+    },
+    {
+      "number": 602,
+      "title": "Still on the homeward journey",
+      "stanzaCount": 4,
+      "characterCount": 861,
+      "lineBreaks": 27
+    },
+    {
+      "number": 603,
+      "title": "HEAVENLY Father, thou hast brought us",
+      "stanzaCount": 4,
+      "characterCount": 1065,
+      "lineBreaks": 28
+    },
+    {
+      "number": 604,
+      "title": "For thy mercy and thy grace",
+      "stanzaCount": 5,
+      "characterCount": 1097,
+      "lineBreaks": 9
+    },
+    {
+      "number": 605,
+      "title": "At your feet, our God and Father",
+      "stanzaCount": 3,
+      "characterCount": 779,
+      "lineBreaks": 21
+    },
+    {
+      "number": 606,
+      "title": "Father, let me dedicate",
+      "stanzaCount": 4,
+      "characterCount": 820,
+      "lineBreaks": 28
+    },
+    {
+      "number": 607,
+      "title": "Great God, we sing that mighty hand",
+      "stanzaCount": 5,
+      "characterCount": 701,
+      "lineBreaks": 15
+    },
+    {
+      "number": 608,
+      "title": "The glory of the spring how sweet",
+      "stanzaCount": 5,
+      "characterCount": 596,
+      "lineBreaks": 15
+    },
+    {
+      "number": 609,
+      "title": "All is bright and cheerful round us",
+      "stanzaCount": 3,
+      "characterCount": 796,
+      "lineBreaks": 21
+    },
+    {
+      "number": 610,
+      "title": "For all Thy love and goodness",
+      "stanzaCount": 7,
+      "characterCount": 1261,
+      "lineBreaks": 36
+    },
+    {
+      "number": 611,
+      "title": "LORD, in thy name thy servants plead",
+      "stanzaCount": 5,
+      "characterCount": 652,
+      "lineBreaks": 15
+    },
+    {
+      "number": 612,
+      "title": "The summer days are come again",
+      "stanzaCount": 2,
+      "characterCount": 497,
+      "lineBreaks": 14
+    },
+    {
+      "number": 613,
+      "title": "Summer suns are glowing",
+      "stanzaCount": 4,
+      "characterCount": 765,
+      "lineBreaks": 28
+    },
+    {
+      "number": 614,
+      "title": "Now sing we a song for the harvest",
+      "stanzaCount": 7,
+      "characterCount": 1214,
+      "lineBreaks": 18
+    },
+    {
+      "number": 615,
+      "title": "Lord of harvest, once again",
+      "stanzaCount": 3,
+      "characterCount": 636,
+      "lineBreaks": 15
+    },
+    {
+      "number": 616,
+      "title": "To thee, O Lord, our hearts we raise",
+      "stanzaCount": 4,
+      "characterCount": 1019,
+      "lineBreaks": 28
+    },
+    {
+      "number": 617,
+      "title": "Fountain of mercy, God of love",
+      "stanzaCount": 6,
+      "characterCount": 1239,
+      "lineBreaks": 12
+    },
+    {
+      "number": 618,
+      "title": "We plough the fields and scatter",
+      "stanzaCount": 3,
+      "characterCount": 824,
+      "lineBreaks": 31
+    },
+    {
+      "number": 619,
+      "title": "Come, ye thankful people, come",
+      "stanzaCount": 4,
+      "characterCount": 974,
+      "lineBreaks": 28
+    },
+    {
+      "number": 620,
+      "title": "Praise, o praise our God and King",
+      "stanzaCount": 8,
+      "characterCount": 942,
+      "lineBreaks": 24
+    },
+    {
+      "number": 621,
+      "title": "The year is swiftly waning",
+      "stanzaCount": 6,
+      "characterCount": 681,
+      "lineBreaks": 18
+    },
+    {
+      "number": 622,
+      "title": "Winter reigneth o'er the land",
+      "stanzaCount": 6,
+      "characterCount": 777,
+      "lineBreaks": 18
+    },
+    {
+      "number": 623,
+      "title": "'Tis winter now; the fallen snow",
+      "stanzaCount": 4,
+      "characterCount": 608,
+      "lineBreaks": 12
+    },
+    {
+      "number": 624,
+      "title": "God be with you till we meet again",
+      "stanzaCount": 4,
+      "characterCount": 580,
+      "lineBreaks": 9
+    },
+    {
+      "number": 625,
+      "title": "O Lord, be with us when we sail",
+      "stanzaCount": 7,
+      "characterCount": 1190,
+      "lineBreaks": 15
+    },
+    {
+      "number": 626,
+      "title": "Eternal Father, strong to save",
+      "stanzaCount": 4,
+      "characterCount": 813,
+      "lineBreaks": 20
+    },
+    {
+      "number": 627,
+      "title": "Star of peace to wanderers weary",
+      "stanzaCount": 4,
+      "characterCount": 481,
+      "lineBreaks": 12
+    },
+    {
+      "number": 628,
+      "title": "Whom oceans part, O Lord, unite",
+      "stanzaCount": 5,
+      "characterCount": 955,
+      "lineBreaks": 12
+    },
+    {
+      "number": 629,
+      "title": "Holy Father, in Thy mercy",
+      "stanzaCount": 6,
+      "characterCount": 634,
+      "lineBreaks": 18
+    },
+    {
+      "number": 630,
+      "title": "Father, Who art alone",
+      "stanzaCount": 5,
+      "characterCount": 910,
+      "lineBreaks": 26
+    },
+    {
+      "number": 631,
+      "title": "God save our gracious Queen",
+      "stanzaCount": 2,
+      "characterCount": 332,
+      "lineBreaks": 12
+    },
+    {
+      "number": 632,
+      "title": "God bless our native land",
+      "stanzaCount": 4,
+      "characterCount": 690,
+      "lineBreaks": 23
+    },
+    {
+      "number": 633,
+      "title": "LORD, while for all mankind we pray",
+      "stanzaCount": 5,
+      "characterCount": 835,
+      "lineBreaks": 12
+    },
+    {
+      "number": 634,
+      "title": "Praise to our God, whose bounteous hand",
+      "stanzaCount": 5,
+      "characterCount": 741,
+      "lineBreaks": 15
+    },
+    {
+      "number": 635,
+      "title": "To thee, our God, we fly",
+      "stanzaCount": 6,
+      "characterCount": 762,
+      "lineBreaks": 21
+    },
+    {
+      "number": 636,
+      "title": "Judge Eternal, throned in splendor",
+      "stanzaCount": 3,
+      "characterCount": 596,
+      "lineBreaks": 15
+    },
+    {
+      "number": 637,
+      "title": "God of our fathers, known of old",
+      "stanzaCount": 5,
+      "characterCount": 1043,
+      "lineBreaks": 25
+    },
+    {
+      "number": 638,
+      "title": "O God of earth and altar",
+      "stanzaCount": 3,
+      "characterCount": 643,
+      "lineBreaks": 21
+    },
+    {
+      "number": 639,
+      "title": "These things shall be: a loftier race",
+      "stanzaCount": 6,
+      "characterCount": 1311,
+      "lineBreaks": 12
+    },
+    {
+      "number": 640,
+      "title": "And did those feet in ancient time",
+      "stanzaCount": 2,
+      "characterCount": 536,
+      "lineBreaks": 14
+    },
+    {
+      "number": 641,
+      "title": "GOD the Omnipotent! King, who ordainest",
+      "stanzaCount": 5,
+      "characterCount": 1046,
+      "lineBreaks": 12
+    },
+    {
+      "number": 642,
+      "title": "GOD of eternity, Lord of the Ages",
+      "stanzaCount": 6,
+      "characterCount": 1041,
+      "lineBreaks": 18
+    },
+    {
+      "number": 643,
+      "title": "Great King of nations, hear our prayer",
+      "stanzaCount": 3,
+      "characterCount": 982,
+      "lineBreaks": 18
+    },
+    {
+      "number": 644,
+      "title": "What service shall we render thee",
+      "stanzaCount": 4,
+      "characterCount": 968,
+      "lineBreaks": 28
+    },
+    {
+      "number": 645,
+      "title": "Father eternal, ruler of creation",
+      "stanzaCount": 5,
+      "characterCount": 1117,
+      "lineBreaks": 20
+    },
+    {
+      "number": 646,
+      "title": "O God of love, O King of peace",
+      "stanzaCount": 4,
+      "characterCount": 872,
+      "lineBreaks": 9
+    },
+    {
+      "number": 647,
+      "title": "Land of our birth, we pledge to thee",
+      "stanzaCount": 8,
+      "characterCount": 1152,
+      "lineBreaks": 24
+    },
+    {
+      "number": 648,
+      "title": "O HAPPY home, where Thou art loved the dearest",
+      "stanzaCount": 6,
+      "characterCount": 1051,
+      "lineBreaks": 18
+    },
+    {
+      "number": 649,
+      "title": "Thou gracious Power, whose mercy lends",
+      "stanzaCount": 5,
+      "characterCount": 946,
+      "lineBreaks": 12
+    },
+    {
+      "number": 650,
+      "title": "Father, our children keep",
+      "stanzaCount": 4,
+      "characterCount": 618,
+      "lineBreaks": 12
+    },
+    {
+      "number": 651,
+      "title": "Forth in Thy Name, O, Lord, I go",
+      "stanzaCount": 5,
+      "characterCount": 665,
+      "lineBreaks": 14
+    },
+    {
+      "number": 652,
+      "title": "Lord of life and King of glory",
+      "stanzaCount": 5,
+      "characterCount": 1209,
+      "lineBreaks": 20
+    },
+    {
+      "number": 653,
+      "title": "The morning bright",
+      "stanzaCount": 3,
+      "characterCount": 368,
+      "lineBreaks": 15
+    },
+    {
+      "number": 654,
+      "title": "Jesus, tender Shepherd, hear me",
+      "stanzaCount": 3,
+      "characterCount": 398,
+      "lineBreaks": 9
+    },
+    {
+      "number": 655,
+      "title": "Lord, I would own Thy tender care",
+      "stanzaCount": 5,
+      "characterCount": 850,
+      "lineBreaks": 12
+    },
+    {
+      "number": 656,
+      "title": "Be present at our table, Lord",
+      "stanzaCount": 1,
+      "characterCount": 134,
+      "lineBreaks": 2
+    },
+    {
+      "number": 657,
+      "title": "Away in a manger, no crib for a bed",
+      "stanzaCount": 3,
+      "characterCount": 533,
+      "lineBreaks": 9
+    },
+    {
+      "number": 658,
+      "title": "Children of Jerusalem",
+      "stanzaCount": 3,
+      "characterCount": 424,
+      "lineBreaks": 11
+    },
+    {
+      "number": 659,
+      "title": "WHEN mothers of Salem",
+      "stanzaCount": 4,
+      "characterCount": 1431,
+      "lineBreaks": 18
+    },
+    {
+      "number": 660,
+      "title": "Jesus loves me! This I know",
+      "stanzaCount": 3,
+      "characterCount": 392,
+      "lineBreaks": 11
+    },
+    {
+      "number": 661,
+      "title": "Lord, a little band, and lowly",
+      "stanzaCount": 2,
+      "characterCount": 637,
+      "lineBreaks": 12
+    },
+    {
+      "number": 662,
+      "title": "Gentle Jesus, meek and mild",
+      "stanzaCount": 5,
+      "characterCount": 573,
+      "lineBreaks": 15
+    },
+    {
+      "number": 663,
+      "title": "Do no sinful action",
+      "stanzaCount": 5,
+      "characterCount": 451,
+      "lineBreaks": 15
+    },
+    {
+      "number": 664,
+      "title": "God is always near me",
+      "stanzaCount": 3,
+      "characterCount": 294,
+      "lineBreaks": 9
+    },
+    {
+      "number": 665,
+      "title": "Jesus, holy, undefiled",
+      "stanzaCount": 6,
+      "characterCount": 715,
+      "lineBreaks": 18
+    },
+    {
+      "number": 666,
+      "title": "Jesus, high in glory",
+      "stanzaCount": 5,
+      "characterCount": 1035,
+      "lineBreaks": 9
+    },
+    {
+      "number": 667,
+      "title": "Jesus, friend of little children",
+      "stanzaCount": 3,
+      "characterCount": 301,
+      "lineBreaks": 9
+    },
+    {
+      "number": 668,
+      "title": "Loving Shepherd of Thy sheep",
+      "stanzaCount": 4,
+      "characterCount": 508,
+      "lineBreaks": 12
+    },
+    {
+      "number": 669,
+      "title": "If I come to Jesus",
+      "stanzaCount": 4,
+      "characterCount": 436,
+      "lineBreaks": 16
+    },
+    {
+      "number": 670,
+      "title": "O what can little hands do",
+      "stanzaCount": 4,
+      "characterCount": 620,
+      "lineBreaks": 16
+    },
+    {
+      "number": 671,
+      "title": "Jesus bids us shine",
+      "stanzaCount": 3,
+      "characterCount": 521,
+      "lineBreaks": 21
+    },
+    {
+      "number": 672,
+      "title": "Go forth to life, O child of earth!",
+      "stanzaCount": 4,
+      "characterCount": 595,
+      "lineBreaks": 12
+    },
+    {
+      "number": 673,
+      "title": "God, who created me",
+      "stanzaCount": 3,
+      "characterCount": 629,
+      "lineBreaks": 21
+    },
+    {
+      "number": 674,
+      "title": "Looking upward every day",
+      "stanzaCount": 5,
+      "characterCount": 495,
+      "lineBreaks": 15
+    },
+    {
+      "number": 675,
+      "title": "O Jesus, strong, and pure and true",
+      "stanzaCount": 6,
+      "characterCount": 755,
+      "lineBreaks": 18
+    },
+    {
+      "number": 676,
+      "title": "Praise to our God, who with love never swerving",
+      "stanzaCount": 4,
+      "characterCount": 675,
+      "lineBreaks": 12
+    },
+    {
+      "number": 677,
+      "title": "Lord, behold us with Thy blessing",
+      "stanzaCount": 4,
+      "characterCount": 698,
+      "lineBreaks": 20
+    },
+    {
+      "number": 678,
+      "title": "Lord dismiss us with Thy blessing",
+      "stanzaCount": 4,
+      "characterCount": 713,
+      "lineBreaks": 20
+    },
+    {
+      "number": 679,
+      "title": "Revive Thy work, O Lord",
+      "stanzaCount": 5,
+      "characterCount": 569,
+      "lineBreaks": 15
+    },
+    {
+      "number": 680,
+      "title": "We have heard a joyful sound",
+      "stanzaCount": 3,
+      "characterCount": 828,
+      "lineBreaks": 29
+    },
+    {
+      "number": 681,
+      "title": "Rescue the perishing, care for the dying",
+      "stanzaCount": 4,
+      "characterCount": 786,
+      "lineBreaks": 14
+    },
+    {
+      "number": 682,
+      "title": "Tell me the old, old story",
+      "stanzaCount": 8,
+      "characterCount": 1299,
+      "lineBreaks": 18
+    },
+    {
+      "number": 683,
+      "title": "I will sing the wondrous story",
+      "stanzaCount": 5,
+      "characterCount": 764,
+      "lineBreaks": 19
+    },
+    {
+      "number": 684,
+      "title": "To-day Your mercy calls us",
+      "stanzaCount": 3,
+      "characterCount": 638,
+      "lineBreaks": 21
+    },
+    {
+      "number": 685,
+      "title": "There were ninety and nine that safely lay",
+      "stanzaCount": 5,
+      "characterCount": 1166,
+      "lineBreaks": 25
+    },
+    {
+      "number": 686,
+      "title": "Today the Saviour calls",
+      "stanzaCount": 3,
+      "characterCount": 247,
+      "lineBreaks": 9
+    },
+    {
+      "number": 687,
+      "title": "Lord, I hear of showers of blessing",
+      "stanzaCount": 5,
+      "characterCount": 833,
+      "lineBreaks": 26
+    },
+    {
+      "number": 688,
+      "title": "Come, ye, disconsolate, where’er ye languish",
+      "stanzaCount": 3,
+      "characterCount": 546,
+      "lineBreaks": 9
+    },
+    {
+      "number": 689,
+      "title": "I hear Thy welcome voice",
+      "stanzaCount": 4,
+      "characterCount": 559,
+      "lineBreaks": 16
+    },
+    {
+      "number": 690,
+      "title": "Thou who didst on Calvary bleed",
+      "stanzaCount": 6,
+      "characterCount": 672,
+      "lineBreaks": 18
+    },
+    {
+      "number": 691,
+      "title": "Beneath the cross of Jesus",
+      "stanzaCount": 4,
+      "characterCount": 1452,
+      "lineBreaks": 21
+    },
+    {
+      "number": 692,
+      "title": "There is a fountain filled with blood",
+      "stanzaCount": 7,
+      "characterCount": 1379,
+      "lineBreaks": 15
+    },
+    {
+      "number": 693,
+      "title": "Man of sorrows what a name",
+      "stanzaCount": 5,
+      "characterCount": 585,
+      "lineBreaks": 15
+    },
+    {
+      "number": 694,
+      "title": "I lay my sins on Jesus",
+      "stanzaCount": 4,
+      "characterCount": 850,
+      "lineBreaks": 28
+    },
+    {
+      "number": 695,
+      "title": "I am trusting Thee, Lord Jesus",
+      "stanzaCount": 5,
+      "characterCount": 488,
+      "lineBreaks": 15
+    },
+    {
+      "number": 696,
+      "title": "Jesus, I will trust Thee",
+      "stanzaCount": 4,
+      "characterCount": 1273,
+      "lineBreaks": 21
+    },
+    {
+      "number": 697,
+      "title": "My hope is built on nothing less",
+      "stanzaCount": 4,
+      "characterCount": 613,
+      "lineBreaks": 14
+    },
+    {
+      "number": 698,
+      "title": "I am not skilled to understand",
+      "stanzaCount": 6,
+      "characterCount": 754,
+      "lineBreaks": 18
+    },
+    {
+      "number": 699,
+      "title": "O Christ, In Thee my soul has found",
+      "stanzaCount": 5,
+      "characterCount": 616,
+      "lineBreaks": 15
+    },
+    {
+      "number": 700,
+      "title": "I need Thee every hour",
+      "stanzaCount": 4,
+      "characterCount": 448,
+      "lineBreaks": 16
+    },
+    {
+      "number": 701,
+      "title": "What a Friend we have in Jesus",
+      "stanzaCount": 3,
+      "characterCount": 742,
+      "lineBreaks": 21
+    },
+    {
+      "number": 702,
+      "title": "Through the love of God our Saviour",
+      "stanzaCount": 3,
+      "characterCount": 703,
+      "lineBreaks": 21
+    },
+    {
+      "number": 703,
+      "title": "A DEBTOR to mercy alone",
+      "stanzaCount": 3,
+      "characterCount": 761,
+      "lineBreaks": 21
+    },
+    {
+      "number": 704,
+      "title": "Yield not to temptation, for yielding is sin",
+      "stanzaCount": 3,
+      "characterCount": 683,
+      "lineBreaks": 13
+    },
+    {
+      "number": 705,
+      "title": "I’ve found a Fiend; O such a Friend!",
+      "stanzaCount": 4,
+      "characterCount": 1023,
+      "lineBreaks": 28
+    },
+    {
+      "number": 706,
+      "title": "Jesus, Saviour, pilot me",
+      "stanzaCount": 3,
+      "characterCount": 545,
+      "lineBreaks": 15
+    },
+    {
+      "number": 707,
+      "title": "Safe in the arms of Jesus",
+      "stanzaCount": 3,
+      "characterCount": 769,
+      "lineBreaks": 25
+    },
+    {
+      "number": 708,
+      "title": "Now to Him who loved us, gave us",
+      "stanzaCount": 1,
+      "characterCount": 190,
+      "lineBreaks": 6
+    },
+    {
+      "number": 709,
+      "title": "Praise God from whom all blessings flow",
+      "stanzaCount": 1,
+      "characterCount": 146,
+      "lineBreaks": 3
+    },
+    {
+      "number": 710,
+      "title": "Now to the King of heaven",
+      "stanzaCount": 1,
+      "characterCount": 175,
+      "lineBreaks": 7
+    },
+    {
+      "number": 711,
+      "title": "To Him who sits upon the throne",
+      "stanzaCount": 1,
+      "characterCount": 111,
+      "lineBreaks": 3
+    },
+    {
+      "number": 712,
+      "title": "Glory be to the Father,",
+      "stanzaCount": 1,
+      "characterCount": 156,
+      "lineBreaks": 2
+    },
+    {
+      "number": 713,
+      "title": "Holy, holy, holy Lord God of hosts;",
+      "stanzaCount": 1,
+      "characterCount": 111,
+      "lineBreaks": 2
+    }
+  ]
+}

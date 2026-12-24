@@ -1,0 +1,1042 @@
+{
+  "totalCompactStanzas": 115,
+  "possibleRecoveries": 111,
+  "uncertain": 4,
+  "entries": [
+    {
+      "hymn": 1,
+      "stanza": 3,
+      "characters": 186,
+      "hasLongSpaces": false,
+      "hasTabs": false,
+      "classification": "REVIEW: compact text or uncertain formatting",
+      "text": "Holy, holy, holy! Though the saints adore Thee, Though the eye of sinful man Thy glory may not see, Only Thou art holy; there is none besides Thee, Perfect in power, in love, and purity."
+    },
+    {
+      "hymn": 3,
+      "stanza": 1,
+      "characters": 138,
+      "hasLongSpaces": false,
+      "hasTabs": false,
+      "classification": "REVIEW: compact text or uncertain formatting",
+      "text": "We praise, we worship Thee, O God; Thy sovereign power we sound abroad; All nations bow before Thy throne, And Thee the great Jehovah own."
+    },
+    {
+      "hymn": 3,
+      "stanza": 4,
+      "characters": 140,
+      "hasLongSpaces": false,
+      "hasTabs": false,
+      "classification": "REVIEW: compact text or uncertain formatting",
+      "text": "Apostles join the glorious throng, And swell the loud triumphant song; Prophets and martyrs hear the sound, And spread the hallelujah round."
+    },
+    {
+      "hymn": 3,
+      "stanza": 5,
+      "characters": 125,
+      "hasLongSpaces": false,
+      "hasTabs": false,
+      "classification": "REVIEW: compact text or uncertain formatting",
+      "text": "Glory to Thee, O God most high! Father, we praise Thy majesty: The Son, the Spirit we adore— One Godhead, blest for evermore."
+    },
+    {
+      "hymn": 14,
+      "stanza": 10,
+      "characters": 140,
+      "hasLongSpaces": true,
+      "hasTabs": true,
+      "classification": "REVIEW: possible recoverable lines",
+      "text": "Thou jubilant abyss of ocean, cry \t\t\t\t\tAlleluia!                                       Ye tracts of earth and continents reply \t\t\t\tAlleluia!"
+    },
+    {
+      "hymn": 167,
+      "stanza": 5,
+      "characters": 525,
+      "hasLongSpaces": true,
+      "hasTabs": false,
+      "classification": "REVIEW: possible recoverable lines",
+      "text": "Let earth’s wide circle round,                                                                 In joyful notes resound,                                                                        May Jesus Christ be praised!                                                                                    Let air and sea and Sky,                                                                                     From depth to height, reply,                                                         May Jesus Christ be praised!"
+    },
+    {
+      "hymn": 169,
+      "stanza": 2,
+      "characters": 371,
+      "hasLongSpaces": true,
+      "hasTabs": false,
+      "classification": "REVIEW: possible recoverable lines",
+      "text": "Into the heaven of the heavens hath He gone,                                                                 Sitteth He now in the joy of the throne,                                                                    Weareth He now of the Kingdom the crown;                                                                         Singeth He now the new song with His own."
+    },
+    {
+      "hymn": 182,
+      "stanza": 3,
+      "characters": 392,
+      "hasLongSpaces": true,
+      "hasTabs": false,
+      "classification": "REVIEW: possible recoverable lines",
+      "text": "Anoint and cheer our soiled face,                                                                                      with the abundance of thy grace;                                                                                      keep far our foes, give peace at home;                                                                                where thou art guide no ill can come."
+    },
+    {
+      "hymn": 213,
+      "stanza": 5,
+      "characters": 358,
+      "hasLongSpaces": true,
+      "hasTabs": false,
+      "classification": "REVIEW: possible recoverable lines",
+      "text": "So, when the world shall pass away,                                                                      We shall awake with joy and say,                                                                                       Now in the bliss of endless day,                                                                                       We all are one."
+    },
+    {
+      "hymn": 245,
+      "stanza": 4,
+      "characters": 469,
+      "hasLongSpaces": true,
+      "hasTabs": false,
+      "classification": "REVIEW: possible recoverable lines",
+      "text": "With that deep hush subduing all,                                                                        Our words and works that drown,                                                                             The tender whisper of thy call,                                                                                    As noiseless let thy blessing fail,                                                                                   As fell thy manna down."
+    },
+    {
+      "hymn": 256,
+      "stanza": 5,
+      "characters": 414,
+      "hasLongSpaces": true,
+      "hasTabs": false,
+      "classification": "REVIEW: possible recoverable lines",
+      "text": "I wake, I wake, ye heavenly choir,                                                                                            May your devotion me inspire,                                                                                                                That I, like you , my age may specially,                                                                            Like you, may on my God attend."
+    },
+    {
+      "hymn": 258,
+      "stanza": 3,
+      "characters": 328,
+      "hasLongSpaces": true,
+      "hasTabs": false,
+      "classification": "REVIEW: possible recoverable lines",
+      "text": "Would keep our inmost conscience pure,                                                      Our souls from folly would secure,                                                             would bid us check the pride of sense,                                                                           with due and holy abstinence"
+    },
+    {
+      "hymn": 264,
+      "stanza": 4,
+      "characters": 388,
+      "hasLongSpaces": true,
+      "hasTabs": false,
+      "classification": "REVIEW: possible recoverable lines",
+      "text": "Lord, let me live and will this day,                                                                       Keep rising from the dead,                                                                                         Lord make my spirit good and gay,                                                                                                               Give me my daily bread"
+    },
+    {
+      "hymn": 273,
+      "stanza": 3,
+      "characters": 851,
+      "hasLongSpaces": true,
+      "hasTabs": false,
+      "classification": "REVIEW: possible recoverable lines",
+      "text": "And when with morning light we rise,                                                                                            kept by thy care,                                                                                                     We’ll lift to thee with grateful hearts,                                                                         Our morning prayers,                                                                                               Be thou through life our strength and stay,                                                                        Our Guard and Guide,                                                                                                                    To that dear home where there will be                                                                             No eventide."
+    },
+    {
+      "hymn": 277,
+      "stanza": 4,
+      "characters": 371,
+      "hasLongSpaces": true,
+      "hasTabs": false,
+      "classification": "REVIEW: possible recoverable lines",
+      "text": "And some are pressed with worldly care,                                                                        And some are tired with sinful doubt;                                                                                      And some such grievous passions tear,                                                                 That only thou canst cast them out."
+    },
+    {
+      "hymn": 292,
+      "stanza": 4,
+      "characters": 408,
+      "hasLongSpaces": true,
+      "hasTabs": false,
+      "classification": "REVIEW: possible recoverable lines",
+      "text": "If some poor wandering child of thine,                                                                            Have spurned to-day the voice divine,                                                                                                      Now Lord, the gracious work begin;                                                                                         Let him no more lie down in sin."
+    },
+    {
+      "hymn": 294,
+      "stanza": 3,
+      "characters": 222,
+      "hasLongSpaces": true,
+      "hasTabs": false,
+      "classification": "REVIEW: possible recoverable lines",
+      "text": "Thou hast ordered all’n.y goings ,                                                              In thy way,                                                                                 Heard me pray Sanctified my doing."
+    },
+    {
+      "hymn": 294,
+      "stanza": 5,
+      "characters": 193,
+      "hasLongSpaces": true,
+      "hasTabs": false,
+      "classification": "REVIEW: possible recoverable lines",
+      "text": "Visit me with thy salvation;                                                          Let thy care now be near,                                                              Round my habitation."
+    },
+    {
+      "hymn": 294,
+      "stanza": 6,
+      "characters": 214,
+      "hasLongSpaces": true,
+      "hasTabs": false,
+      "classification": "REVIEW: possible recoverable lines",
+      "text": "Thou my Rock, my Guard, my Tower, Safely keep,                                                  While I sleep,                                                                                  Me with all thy power."
+    },
+    {
+      "hymn": 294,
+      "stanza": 7,
+      "characters": 192,
+      "hasLongSpaces": true,
+      "hasTabs": false,
+      "classification": "REVIEW: possible recoverable lines",
+      "text": "So, whene’er in death I slumber,                                                       Let me rise, With the wise,                                                      Counted in their number."
+    },
+    {
+      "hymn": 324,
+      "stanza": 2,
+      "characters": 855,
+      "hasLongSpaces": true,
+      "hasTabs": false,
+      "classification": "REVIEW: possible recoverable lines",
+      "text": "Hasten as a bride to meet Him,                                                                                             And with loving reverence greet Him,                                                                               For with words of life immortal,                                                                                 Now He knocketh at thy portal,                                                                                   Haste to ope the gates before Him,                                                                                       Saying while thou dost adore Him,                                                                          Suffer Lord that I receive Thee,                                                                                                  And I never more will leave Thee."
+    },
+    {
+      "hymn": 325,
+      "stanza": 5,
+      "characters": 271,
+      "hasLongSpaces": true,
+      "hasTabs": false,
+      "classification": "REVIEW: possible recoverable lines",
+      "text": "Eternal Love, with them abide;                                                          In Thee for ever may they hide,                                                  For even death cannot divide,                                              Those whom Thou makest one."
+    },
+    {
+      "hymn": 326,
+      "stanza": 2,
+      "characters": 622,
+      "hasLongSpaces": true,
+      "hasTabs": false,
+      "classification": "REVIEW: possible recoverable lines",
+      "text": "O Saviour, Guest most bounteous of old in Galilee,                                 Vouchsafe to-day thy presence,                                                                         With these who call on thee;                                                                      Their store of earthly gladness,                                                             Transform to heavenly wine,                                                                              And teach them in the tasting,                                                                                    To know the gift is Thine."
+    },
+    {
+      "hymn": 334,
+      "stanza": 4,
+      "characters": 351,
+      "hasLongSpaces": true,
+      "hasTabs": false,
+      "classification": "REVIEW: possible recoverable lines",
+      "text": "Give those that learn the willing ear,                                                                   The spirit meek the guileless mind,                                                                       Such gifts will make the lowliest here,                                                                      Far better than a kingdom find."
+    },
+    {
+      "hymn": 342,
+      "stanza": 5,
+      "characters": 394,
+      "hasLongSpaces": true,
+      "hasTabs": false,
+      "classification": "REVIEW: possible recoverable lines",
+      "text": "Our crying sin drive from us,                                                                                                                                  With Thy chastising rod,                                                                                  That we may be a people,                                                                                  Fearing and loving God."
+    },
+    {
+      "hymn": 346,
+      "stanza": 3,
+      "characters": 361,
+      "hasLongSpaces": true,
+      "hasTabs": false,
+      "classification": "REVIEW: possible recoverable lines",
+      "text": "O hearts are bruised and dead,                                                                          And homes are bare and cold,                                                                                        And lambs for whom the Shepherd bled,                                                                             Are straying from the fold."
+    },
+    {
+      "hymn": 359,
+      "stanza": 4,
+      "characters": 805,
+      "hasLongSpaces": true,
+      "hasTabs": false,
+      "classification": "REVIEW: possible recoverable lines",
+      "text": "See the Christlike host advancing,                                                                           High and lowly, great and small,                                                                              Linked in bonds of common services,                                                                                    For the common Lord of all.                                                                                 Thou who prayedst, thou who willest,                                                                      That thy people should be one,                                                                                Grant, O grant our hope’s fruition;                                                                             Here on earth thy will be done."
+    },
+    {
+      "hymn": 371,
+      "stanza": 3,
+      "characters": 1017,
+      "hasLongSpaces": true,
+      "hasTabs": false,
+      "classification": "REVIEW: possible recoverable lines",
+      "text": "Waft, waft, ye winds, his story,                                                                                                     And you, ye waters, roll,                                                                                                                Till, like a sea of glory,                                                                                                                                   It spreads from pole to pole;                                                                                                              Till o’er our ransomed nature,                                                                                                                            The Lamb for sinners slain,                                                                                                     Redeemer, King, Creator,                                                                                                                       In bliss returns to reign."
+    },
+    {
+      "hymn": 385,
+      "stanza": 3,
+      "characters": 358,
+      "hasLongSpaces": true,
+      "hasTabs": false,
+      "classification": "REVIEW: possible recoverable lines",
+      "text": "Follow the cross; the ark of peace,                                                                     Accompany your path,                                                                                                 To slaves and rebels bring release,                                                                          From bondage and from wrath."
+    },
+    {
+      "hymn": 393,
+      "stanza": 2,
+      "characters": 491,
+      "hasLongSpaces": true,
+      "hasTabs": false,
+      "classification": "REVIEW: possible recoverable lines",
+      "text": "Ho! Ye needy, come and welcome;                                                                                                        God’s free bounty glorify; True repentance,                                                            Every grace that brings us nigh,                                                                               Without money,                                                                                                   Come to Jesus Christ and buy."
+    },
+    {
+      "hymn": 404,
+      "stanza": 6,
+      "characters": 383,
+      "hasLongSpaces": true,
+      "hasTabs": false,
+      "classification": "REVIEW: possible recoverable lines",
+      "text": "Heavenly Father, bless Thy children,                                                               Hearken from Thy throne on high,                                                                                                        Loving Saviour, Holy Spirit,                                                                                           Hear and heed our humble cry."
+    },
+    {
+      "hymn": 405,
+      "stanza": 2,
+      "characters": 254,
+      "hasLongSpaces": true,
+      "hasTabs": false,
+      "classification": "REVIEW: possible recoverable lines",
+      "text": "Holy Jesus, grant us tears,                                                                                       Fill us with heart-searching fears,                                                                             Ere that awful doom appears."
+    },
+    {
+      "hymn": 405,
+      "stanza": 6,
+      "characters": 251,
+      "hasLongSpaces": true,
+      "hasTabs": false,
+      "classification": "REVIEW: possible recoverable lines",
+      "text": "Judge and Saviour of our race,                                                                         When we see Thee face to face,                                                                                    Grant us 'neath thy wings a place."
+    },
+    {
+      "hymn": 407,
+      "stanza": 5,
+      "characters": 700,
+      "hasLongSpaces": true,
+      "hasTabs": false,
+      "classification": "REVIEW: possible recoverable lines",
+      "text": "Although our sin is great indeed,                                                                             God’s mercies far exceed it;                                                                                            His hand can give the help we need,                                                                             However much we need it;                                                                                             He is the shepherd of the sheep,                                                                        Who Israel doth guard and keep,                                                                            And shall from sin redeem him."
+    },
+    {
+      "hymn": 416,
+      "stanza": 5,
+      "characters": 608,
+      "hasLongSpaces": true,
+      "hasTabs": false,
+      "classification": "REVIEW: possible recoverable lines",
+      "text": "I know Thee, Saviour, who Thou art,                                                                    Jesus, the feeble sinner’s Friend,                                                                                   Nor wilt Thou with the night depart,                                                                             But stay and love me to the end,                                                                                  Thy mercies never shall remove,                                                                                                  Thy nature and Thy Name is Love."
+    },
+    {
+      "hymn": 418,
+      "stanza": 3,
+      "characters": 349,
+      "hasLongSpaces": true,
+      "hasTabs": false,
+      "classification": "REVIEW: possible recoverable lines",
+      "text": "Like some bright dream that come unsought,                                                         When slumbers o’er me roll,                                                                                 Thine image ever fills my thought,                                                                                And charms my ravished soul."
+    },
+    {
+      "hymn": 427,
+      "stanza": 2,
+      "characters": 504,
+      "hasLongSpaces": true,
+      "hasTabs": false,
+      "classification": "REVIEW: possible recoverable lines",
+      "text": "Thine am I by all ties; But chiefly Thine,                                              That through Thy sacrifice,                                                                  Thou, lord art mine.                                                                                    By Thine own cords of love,                                                                   so sweetly wound. Around me,                                                                      I to Thee am closely bound."
+    },
+    {
+      "hymn": 427,
+      "stanza": 4,
+      "characters": 321,
+      "hasLongSpaces": true,
+      "hasTabs": false,
+      "classification": "REVIEW: possible recoverable lines",
+      "text": "I pray Thee, Saviour, keep, Me in Thy love,                                                 Until death’s holy sleep, Shall me remove,                                                       To that fair realm where, sin and sorrow o’er,                                               Thou and Thine own are one forevermore."
+    },
+    {
+      "hymn": 429,
+      "stanza": 4,
+      "characters": 446,
+      "hasLongSpaces": true,
+      "hasTabs": false,
+      "classification": "REVIEW: possible recoverable lines",
+      "text": "I am all want and hunger; this faint heart,                                                                                        Pines for a fullness which it finds not here;                                                                                                                      Dear ones are leaving, and as they depart,                                                                 Make room within for something yet more dear."
+    },
+    {
+      "hymn": 432,
+      "stanza": 4,
+      "characters": 666,
+      "hasLongSpaces": true,
+      "hasTabs": false,
+      "classification": "REVIEW: possible recoverable lines",
+      "text": "In suffering, be Thy love my peace;                                                                                              In Weakness, be Thy love my power;                                                                    And, when the storms of life shall cease,                                                                                         Jesus, in that tremendous hour,                                                                                                      In death, as life, be Thou my Guide,                                                                                                      And save me, who for me hast died."
+    },
+    {
+      "hymn": 441,
+      "stanza": 4,
+      "characters": 486,
+      "hasLongSpaces": true,
+      "hasTabs": false,
+      "classification": "REVIEW: possible recoverable lines",
+      "text": "For Thou, who knowest, Lord how soon,                                                                   Our weak heart clings.                                                                                               Hast given us joys, tender and true yet all with wings,                                                                                                                                                                 So that we see, gleaming on high, Diviner things."
+    },
+    {
+      "hymn": 443,
+      "stanza": 3,
+      "characters": 378,
+      "hasLongSpaces": true,
+      "hasTabs": false,
+      "classification": "REVIEW: possible recoverable lines",
+      "text": "Every joy or Trial, Falleth from above,                                                                Traced upon our dial, By the sun of love.                                                                             We may trust Him fully, All for us to do;                                                                    They who trust Him wholly, Find Him wholly true."
+    },
+    {
+      "hymn": 447,
+      "stanza": 3,
+      "characters": 352,
+      "hasLongSpaces": true,
+      "hasTabs": false,
+      "classification": "REVIEW: possible recoverable lines",
+      "text": "The men of grace have found,                                                                              Glory begun below,                                                                                           Celestial fruits on earthly ground,                                                                         From faith and hope may grow."
+    },
+    {
+      "hymn": 447,
+      "stanza": 5,
+      "characters": 380,
+      "hasLongSpaces": true,
+      "hasTabs": false,
+      "classification": "REVIEW: possible recoverable lines",
+      "text": "There shall we see His face,                                                                                  And never, never sin,                                                                                              There from the rivers of His grace,                                                                                             Drink endless pleasures in."
+    },
+    {
+      "hymn": 449,
+      "stanza": 2,
+      "characters": 355,
+      "hasLongSpaces": true,
+      "hasTabs": false,
+      "classification": "REVIEW: possible recoverable lines",
+      "text": "Blest is that tranquil hour of morn,                                                                                 And blest that hour of solemn eve,                                                                             When, on the wings of prayer up borne,                                                                       The world I leave."
+    },
+    {
+      "hymn": 449,
+      "stanza": 3,
+      "characters": 364,
+      "hasLongSpaces": true,
+      "hasTabs": false,
+      "classification": "REVIEW: possible recoverable lines",
+      "text": "For then a dayspring shines on me,                                                                          Brighter than morn’s ethereal glow,                                                                                        And richer dews descend from Thee                                                                                Than earth can know."
+    },
+    {
+      "hymn": 455,
+      "stanza": 4,
+      "characters": 402,
+      "hasLongSpaces": true,
+      "hasTabs": false,
+      "classification": "REVIEW: possible recoverable lines",
+      "text": "If, strangers to Thy, we call,                                                                                                                  Imploring at Thy feet,                                                                                                    The crumbs that from Thy table fall,                                                                           T’is all we dare entreat."
+    },
+    {
+      "hymn": 455,
+      "stanza": 5,
+      "characters": 395,
+      "hasLongSpaces": true,
+      "hasTabs": false,
+      "classification": "REVIEW: possible recoverable lines",
+      "text": "But be it, Lord of mercy, all,                                                                                           So Thou wilt grant but this,                                                                                                    The crumbs that from Thy table fall,                                                                                 Arc light and life and bliss."
+    },
+    {
+      "hymn": 459,
+      "stanza": 2,
+      "characters": 646,
+      "hasLongSpaces": true,
+      "hasTabs": false,
+      "classification": "REVIEW: possible recoverable lines",
+      "text": "Thy secret voice invites me still,                                                                                      The sweetness of Thy yoke to prove;                                                                                          And fain I would; but, though my will,                                                                         Seem fixed, yet wide my passions rove;                                                                                 Yet hindrance strew all the way;                                                                                                        I aim at Thee, yet from Thee stray."
+    },
+    {
+      "hymn": 462,
+      "stanza": 2,
+      "characters": 392,
+      "hasLongSpaces": true,
+      "hasTabs": false,
+      "classification": "REVIEW: possible recoverable lines",
+      "text": "Pardon our offences,                                                                                          Loose our captive chains,                                                                                                Break down every idol,                                                                                                                    Which our soul detains."
+    },
+    {
+      "hymn": 473,
+      "stanza": 2,
+      "characters": 370,
+      "hasLongSpaces": true,
+      "hasTabs": false,
+      "classification": "REVIEW: possible recoverable lines",
+      "text": "O that it were as it hath been,                                                                               When, praying in the holy place,                                                                                  Thy power and glory I have seen,                                                                            And marked the footsteps of Thy grace."
+    },
+    {
+      "hymn": 490,
+      "stanza": 3,
+      "characters": 356,
+      "hasLongSpaces": true,
+      "hasTabs": false,
+      "classification": "REVIEW: possible recoverable lines",
+      "text": "When for awhile we part,                                                                                        This thought will soothe our pain,                                                                            That we shall still be joined in heart,                                                                        And one day meet again."
+    },
+    {
+      "hymn": 490,
+      "stanza": 4,
+      "characters": 363,
+      "hasLongSpaces": true,
+      "hasTabs": false,
+      "classification": "REVIEW: possible recoverable lines",
+      "text": "This glorious hope review,                                                                                     Our courage by the way;                                                                                         While each in expectation lives,                                                                                   And longs to see the day,"
+    },
+    {
+      "hymn": 490,
+      "stanza": 5,
+      "characters": 364,
+      "hasLongSpaces": true,
+      "hasTabs": false,
+      "classification": "REVIEW: possible recoverable lines",
+      "text": "When from all toil and pain,                                                                                And sin we shall be free,                                                                                          And perfect love and friendship reign,                                                                                  Through all eternity."
+    },
+    {
+      "hymn": 494,
+      "stanza": 3,
+      "characters": 354,
+      "hasLongSpaces": true,
+      "hasTabs": false,
+      "classification": "REVIEW: possible recoverable lines",
+      "text": "For thus the holy word,                                                                                   Spoken by Moses, ran;                                                                                          The first ripe ears are for the Lord,                                                                           The rest He gives to man."
+    },
+    {
+      "hymn": 499,
+      "stanza": 2,
+      "characters": 360,
+      "hasLongSpaces": true,
+      "hasTabs": false,
+      "classification": "REVIEW: possible recoverable lines",
+      "text": "O happy bond, that seals my vows,                                                                              To Him who merits all my love!                                                                               Let cheerful anthems fill His house,                                                                     While to that sacred shrine I move,"
+    },
+    {
+      "hymn": 509,
+      "stanza": 4,
+      "characters": 652,
+      "hasLongSpaces": true,
+      "hasTabs": false,
+      "classification": "REVIEW: possible recoverable lines",
+      "text": "Jesus Master, wilt Thou use,                                                                                One who owes Thee more than all,                                                                                                   As Thou wilt! I would not choose;                                                                                                   Only let me hear Thy call,                                                                                                   Jesus, let me always be,                                                                                                       In Thy service glad and free."
+    },
+    {
+      "hymn": 513,
+      "stanza": 3,
+      "characters": 375,
+      "hasLongSpaces": true,
+      "hasTabs": false,
+      "classification": "REVIEW: possible recoverable lines",
+      "text": "Our thoughts lie open to Thy sight;                                                                         And naked to thy glance,                                                                                          Our secret sins are, in the light,                                                                                               Of Thy pure countenance."
+    },
+    {
+      "hymn": 513,
+      "stanza": 6,
+      "characters": 401,
+      "hasLongSpaces": true,
+      "hasTabs": false,
+      "classification": "REVIEW: possible recoverable lines",
+      "text": "Our Friend, our Brother, and our Lord,                                                                                          What may Thy service be?,                                                                                                    Nor name, nor form, nor ritual were,                                                                                      But simply following Thee."
+    },
+    {
+      "hymn": 520,
+      "stanza": 3,
+      "characters": 354,
+      "hasLongSpaces": true,
+      "hasTabs": false,
+      "classification": "REVIEW: possible recoverable lines",
+      "text": "He hides Himself so wondrously,                                                                        As though there were no God;                                                                                  He is least seen when all the powers,                                                                                 Of ill are most aboard."
+    },
+    {
+      "hymn": 520,
+      "stanza": 4,
+      "characters": 351,
+      "hasLongSpaces": true,
+      "hasTabs": false,
+      "classification": "REVIEW: possible recoverable lines",
+      "text": "Ah! God is other than we think;                                                                           His ways are far above,                                                                                             Far beyond reason’s height, and reached ,                                                                 Only by childlike love."
+    },
+    {
+      "hymn": 520,
+      "stanza": 5,
+      "characters": 370,
+      "hasLongSpaces": true,
+      "hasTabs": false,
+      "classification": "REVIEW: possible recoverable lines",
+      "text": "Then learn to scorn the praise of men,                                                                And learn to lose with God,                                                                                      For Jesus won the world through shame,                                                                                           And beckons thee His road."
+    },
+    {
+      "hymn": 522,
+      "stanza": 1,
+      "characters": 397,
+      "hasLongSpaces": true,
+      "hasTabs": false,
+      "classification": "REVIEW: possible recoverable lines",
+      "text": "He liveth long who liveth well,                                                                              All other life is short and vain,                                                                                 He liveth longest who can tell ,                                                                                                             Of living most for heavenly gain."
+    },
+    {
+      "hymn": 531,
+      "stanza": 3,
+      "characters": 386,
+      "hasLongSpaces": true,
+      "hasTabs": false,
+      "classification": "REVIEW: possible recoverable lines",
+      "text": "Fain would we join the blest array,                                                                                 And follow in the might,                                                                                               Of Him, the faithful and the true,                                                                                          In raiment clean and white."
+    },
+    {
+      "hymn": 534,
+      "stanza": 6,
+      "characters": 399,
+      "hasLongSpaces": true,
+      "hasTabs": false,
+      "classification": "REVIEW: possible recoverable lines",
+      "text": "That having all things done,                                                                                     And all your conflicts passed,                                                                                                 Ye may o’ercome through Christ alone,                                                                                               And stand complete at last."
+    },
+    {
+      "hymn": 538,
+      "stanza": 4,
+      "characters": 815,
+      "hasLongSpaces": true,
+      "hasTabs": false,
+      "classification": "REVIEW: possible recoverable lines",
+      "text": "All our days direct us,                                                                                         In the way we go,                                                                                                Crown us still victorious,                                                                                    Over every foe,                                                                                                        When the march is over,                                                                                        Then come rest and peace,                                                                                  Jesus in His beauty ,                                                                                                   Songs that never cease."
+    },
+    {
+      "hymn": 546,
+      "stanza": 3,
+      "characters": 379,
+      "hasLongSpaces": true,
+      "hasTabs": false,
+      "classification": "REVIEW: possible recoverable lines",
+      "text": "Thou on the Lord rely,                                                                                                       So safe shalt thou go on,                                                                                           Fix on His work thy steadfast eyes,                                                                             So shall thy work be done."
+    },
+    {
+      "hymn": 546,
+      "stanza": 4,
+      "characters": 361,
+      "hasLongSpaces": true,
+      "hasTabs": false,
+      "classification": "REVIEW: possible recoverable lines",
+      "text": "No profit canst thou gain,                                                                                           By self-consuming care;                                                                                          To Him commend thy cause, His ear,                                                                      Attends the softest prayer."
+    },
+    {
+      "hymn": 549,
+      "stanza": 2,
+      "characters": 377,
+      "hasLongSpaces": true,
+      "hasTabs": false,
+      "classification": "REVIEW: possible recoverable lines",
+      "text": "If life be long, I will be glad,                                                                                       That I may long obey;                                                                                                    If short, yet why should I be sad,                                                                                To welcome endless day?"
+    },
+    {
+      "hymn": 559,
+      "stanza": 2,
+      "characters": 796,
+      "hasLongSpaces": true,
+      "hasTabs": false,
+      "classification": "REVIEW: possible recoverable lines",
+      "text": "I grasp Thy strength, make it mine own,                                                                   My heart with peace is blest;                                                                            I lose my hold, and then comes down ,                                                           Darkness, and cold unrest.                                                                                            Let me no more my comfort draw,                                                                          From my frail hold of Thee,                                                                                       In this alone rejoice with awe,                                                                                                  Thy mighty grasp of me."
+    },
+    {
+      "hymn": 561,
+      "stanza": 6,
+      "characters": 367,
+      "hasLongSpaces": true,
+      "hasTabs": false,
+      "classification": "REVIEW: possible recoverable lines",
+      "text": "Wait till the shadows flee;                                                                                  Wait thy appointed hour,                                                                                          Wait till the Bridegroom of thy soul,                                                                               Reveals His love with power."
+    },
+    {
+      "hymn": 571,
+      "stanza": 2,
+      "characters": 885,
+      "hasLongSpaces": true,
+      "hasTabs": false,
+      "classification": "REVIEW: possible recoverable lines",
+      "text": "The God of Abraham praise,                                                                                                                    At whose supreme command,                                                                                From earth I rise and seek the joys,                                                                                   At His right hand,                                                                                                      I all on earth forsake,                                                                                              Its wisdom, fame and power,                                                                                                   And Him my only portion make,                                                                                                           My shield and tower."
+    },
+    {
+      "hymn": 571,
+      "stanza": 4,
+      "characters": 811,
+      "hasLongSpaces": true,
+      "hasTabs": false,
+      "classification": "REVIEW: possible recoverable lines",
+      "text": "There dwells the Lord our King,                                                                          The Lord our Righteousness;                                                                               Triumphant o’er the world and sin,                                                                         The prince of peace;                                                                                                On Zion’s sacred height,                                                                                          His Kingdom He maintains,                                                                                                      And glorious with His saints in light                                                                                   For ever reigns."
+    },
+    {
+      "hymn": 571,
+      "stanza": 5,
+      "characters": 701,
+      "hasLongSpaces": true,
+      "hasTabs": false,
+      "classification": "REVIEW: possible recoverable lines",
+      "text": "The whole triumphant host,                                                                                  Give thanks to God on high;                                                                                       Hail, Father, Son and Holy Ghost!                                                                            They ever cry, Hail Abraham’s God and mine!                                                                 I join the heavenly lays,                                                                                          All might and majesty are Thine,                                                                                                And endless praise."
+    },
+    {
+      "hymn": 579,
+      "stanza": 3,
+      "characters": 1331,
+      "hasLongSpaces": true,
+      "hasTabs": false,
+      "classification": "REVIEW: possible recoverable lines",
+      "text": "Far o’er yon horizon,                                                                                                                  Rise the city towers,                                                                                                                         Where our God abideth;                                                                                                                    That fair home is ours;                                                                                                                                  Shine the gates with gold,                                                                                                                            Flows the gladdening river, shedding joys untold,                                                                                                      Thither onward thither,                                                                                                                                     In Jehovah’s might;                                                                                                                              Pilgrims to your country,                                                                                                                     Forward into light."
+    },
+    {
+      "hymn": 579,
+      "stanza": 4,
+      "characters": 1435,
+      "hasLongSpaces": true,
+      "hasTabs": false,
+      "classification": "REVIEW: possible recoverable lines",
+      "text": "To the Father’s glory,                                                                                                                  Loudest anthems raise,                                                                                                                            To the son and spirit,                                                                                                                                Echo songs of praise,                                                                                                                           Blessed Three in One,                                                                                                                         Be by men and angels,                                                                                                               Endless honour done,                                                                                                                                 Weak are earthly praises,                                                                                                                Dull the songs of night;                                                                                                                      Forward into triumph,                                                                                                                     Forward into light."
+    },
+    {
+      "hymn": 581,
+      "stanza": 3,
+      "characters": 913,
+      "hasLongSpaces": true,
+      "hasTabs": false,
+      "classification": "REVIEW: possible recoverable lines",
+      "text": "With mercy and with judgement,                                                                                                My web of time He wove,                                                                                                                                   And aye the dews of sorrow,                                                                                                                      Were lustred by His love;                                                                                                                                            I’ll bless the hand that planned,                                                                                                                             When throned where glory dwelleth,                                                                                                                In Immanuel’s land."
+    },
+    {
+      "hymn": 581,
+      "stanza": 4,
+      "characters": 1012,
+      "hasLongSpaces": true,
+      "hasTabs": false,
+      "classification": "REVIEW: possible recoverable lines",
+      "text": "I’ve wrestled on towards heaven,                                                                                                 Gainst storm and wind and tide;                                                                                                       Now like aweary traveler,                                                                                                                     That leaneth on his guide,                                                                                                                     Amid the shades of evening,                                                                                                                                 While sinks life’s lingering sand,                                                                                                            I hail the glory dawning ,                                                                                                                         In Immanuel’s land."
+    },
+    {
+      "hymn": 582,
+      "stanza": 4,
+      "characters": 590,
+      "hasLongSpaces": true,
+      "hasTabs": false,
+      "classification": "REVIEW: possible recoverable lines",
+      "text": "Even on earth, as through a glass,                                                                       Darkly, let Thy glory pass;                                                                                   Make forgiveness feel so sweet;                                                                                           Make thy spirit’s help so meet;                                                                                                  Even on earth, Lord, make me know,                                                              Something of how much I owe."
+    },
+    {
+      "hymn": 585,
+      "stanza": 2,
+      "characters": 351,
+      "hasLongSpaces": true,
+      "hasTabs": false,
+      "classification": "REVIEW: possible recoverable lines",
+      "text": "Jesus, infinite Redeemer,                                                                                   Maker of this mighty frame,                                                                         Teach, O teach us to remember,                                                                                  What we are and whence we came."
+    },
+    {
+      "hymn": 585,
+      "stanza": 3,
+      "characters": 371,
+      "hasLongSpaces": true,
+      "hasTabs": false,
+      "classification": "REVIEW: possible recoverable lines",
+      "text": "As a shadow life is fleeting,                                                                               As a vapour, so it flies;                                                                                               For the bygone years retreating,                                                                                    Pardon grant, make us wise,"
+    },
+    {
+      "hymn": 585,
+      "stanza": 4,
+      "characters": 368,
+      "hasLongSpaces": true,
+      "hasTabs": false,
+      "classification": "REVIEW: possible recoverable lines",
+      "text": "Wise that we our days may number,                                                                      Strive and wrestle with our sin,                                                                                        Stay not in our work, nor slumber,                                                                                      Till Thy holy rest we win"
+    },
+    {
+      "hymn": 593,
+      "stanza": 4,
+      "characters": 808,
+      "hasLongSpaces": true,
+      "hasTabs": false,
+      "classification": "REVIEW: possible recoverable lines",
+      "text": "There’s a song for little children,                                                                               Above the bright blue sky,                                                                           And harp of sweetest music,                                                                     And a palm of victory;                                                                                 All, all above is pleasure,                                                                             And found in Christ alone,                                                                                                                                          O come, dear  little children,                                                                       That all may be your own."
+    },
+    {
+      "hymn": 597,
+      "stanza": 4,
+      "characters": 361,
+      "hasLongSpaces": true,
+      "hasTabs": false,
+      "classification": "REVIEW: possible recoverable lines",
+      "text": "And now we fight the battle,                                                                               But then shall wear the crown,                                                                                    Of full and everlasting ,                                                                                            And passionless renown."
+    },
+    {
+      "hymn": 597,
+      "stanza": 5,
+      "characters": 355,
+      "hasLongSpaces": true,
+      "hasTabs": false,
+      "classification": "REVIEW: possible recoverable lines",
+      "text": "And now we watch and struggle,                                                                       And now we live in hope,                                                                                               And Zion, in her at cope; anguish,                                                                              With Babylon must cope;"
+    },
+    {
+      "hymn": 597,
+      "stanza": 6,
+      "characters": 361,
+      "hasLongSpaces": true,
+      "hasTabs": false,
+      "classification": "REVIEW: possible recoverable lines",
+      "text": "But He whom now we trust in,                                                                           Shall then be seen and Known,                                                                                And they that know and see Him,                                                                                         Shall have Him for their own."
+    },
+    {
+      "hymn": 597,
+      "stanza": 8,
+      "characters": 379,
+      "hasLongSpaces": true,
+      "hasTabs": false,
+      "classification": "REVIEW: possible recoverable lines",
+      "text": "Yes! God, our King and Portion,                                                                                              In fullness of His grace,                                                                                               We then shall see for ever,                                                                                  And worship face to face."
+    },
+    {
+      "hymn": 597,
+      "stanza": 9,
+      "characters": 368,
+      "hasLongSpaces": true,
+      "hasTabs": false,
+      "classification": "REVIEW: possible recoverable lines",
+      "text": "O sweet and blessed country,                                                                               The home of God’s elect!                                                                                                  O sweet and blessed country,                                                                                       That eager hearts expect"
+    },
+    {
+      "hymn": 597,
+      "stanza": 10,
+      "characters": 372,
+      "hasLongSpaces": true,
+      "hasTabs": false,
+      "classification": "REVIEW: possible recoverable lines",
+      "text": "Jesus, in mercy bring us,                                                                                   To that dear land of rest,                                                                                             Who art, with God the Father ,                                                                                            And Spirit, ever blest."
+    },
+    {
+      "hymn": 598,
+      "stanza": 2,
+      "characters": 695,
+      "hasLongSpaces": true,
+      "hasTabs": false,
+      "classification": "REVIEW: possible recoverable lines",
+      "text": "With jaspers glow thy bulwarks;                                                                        Thy streets with emeralds blaze;                                                                             The Sardius and the topaz;                                                                        unite in thee their rays;                                                                                                        Thine at ageless walls are both amethyst unpriced;                                                             Thy saints build up its fabric,                                                                                   And the corner-stone is Christ."
+    },
+    {
+      "hymn": 604,
+      "stanza": 2,
+      "characters": 368,
+      "hasLongSpaces": true,
+      "hasTabs": false,
+      "classification": "REVIEW: possible recoverable lines",
+      "text": "Lo! Our sins on Thee we cast,                                                                               Thee, our perfect sacrifice,                                                                                        And forgetting all the past,                                                                                   Press towards our glorious prize."
+    },
+    {
+      "hymn": 604,
+      "stanza": 3,
+      "characters": 370,
+      "hasLongSpaces": true,
+      "hasTabs": false,
+      "classification": "REVIEW: possible recoverable lines",
+      "text": "Dark the future, let Thy light,                                                                                    Guide us, Bright and Morning star;                                                                        Fierce our foes, and hard the fight;                                                                                    Arm us, Saviour, for the war."
+    },
+    {
+      "hymn": 614,
+      "stanza": 6,
+      "characters": 373,
+      "hasLongSpaces": true,
+      "hasTabs": false,
+      "classification": "REVIEW: possible recoverable lines",
+      "text": "And these have been gathered and garnered,                                                     Some golden with honour and gain,                                                                             And some as with heart’s blood are ruddy,                                                                                               The harvests of sorrow and pain."
+    },
+    {
+      "hymn": 617,
+      "stanza": 5,
+      "characters": 359,
+      "hasLongSpaces": true,
+      "hasTabs": false,
+      "classification": "REVIEW: possible recoverable lines",
+      "text": "Seed-time and harvest, Lord alone,                                                                         Thou dost on man bestow,                                                                                          Let him not then forget to own,                                                                              From whom his blessings flow,"
+    },
+    {
+      "hymn": 617,
+      "stanza": 6,
+      "characters": 380,
+      "hasLongSpaces": true,
+      "hasTabs": false,
+      "classification": "REVIEW: possible recoverable lines",
+      "text": "Fountain of love, Our praise is Thine,                                                                          To Thee our songs we’ll raise,                                                                                    And all created nature join,                                                                                                   In sweet harmonious praise."
+    },
+    {
+      "hymn": 625,
+      "stanza": 4,
+      "characters": 297,
+      "hasLongSpaces": true,
+      "hasTabs": false,
+      "classification": "REVIEW: possible recoverable lines",
+      "text": "As when on blue Gennesaret,                                                         Rose high the angry wave,                                                                           And Thy disciples quailed in dread,                                                 One word of Thine could save."
+    },
+    {
+      "hymn": 625,
+      "stanza": 5,
+      "characters": 290,
+      "hasLongSpaces": true,
+      "hasTabs": false,
+      "classification": "REVIEW: possible recoverable lines",
+      "text": "So when the fiercer storms arise,                                                   From man’s unbridled will,                                                               Be Thou, Lord, present in our hearts,                                                    To whisper, Peace, be still."
+    },
+    {
+      "hymn": 628,
+      "stanza": 3,
+      "characters": 373,
+      "hasLongSpaces": true,
+      "hasTabs": false,
+      "classification": "REVIEW: possible recoverable lines",
+      "text": "Bring thoughts of home and Christian ways,                                                           To those who miss sweet Sabbath days;                                                                         The long-forgotten prayer recall,                                                                                          To those who sin, and mourn their fall."
+    },
+    {
+      "hymn": 633,
+      "stanza": 2,
+      "characters": 346,
+      "hasLongSpaces": true,
+      "hasTabs": false,
+      "classification": "REVIEW: possible recoverable lines",
+      "text": "Our fathers’ sepulchers are here,                                                                              And here our kindred dwell,                                                                                   Our children too; how should we love,                                                                   Another land so well?"
+    },
+    {
+      "hymn": 639,
+      "stanza": 4,
+      "characters": 381,
+      "hasLongSpaces": true,
+      "hasTabs": false,
+      "classification": "REVIEW: possible recoverable lines",
+      "text": "Man shall love man, with heart as pure,                                                            And fervent as the young-eyed throng,                                                                           Who chant their heavenly psalms before,                                                                                                 God’s face with indiscordant song."
+    },
+    {
+      "hymn": 639,
+      "stanza": 6,
+      "characters": 342,
+      "hasLongSpaces": true,
+      "hasTabs": false,
+      "classification": "REVIEW: possible recoverable lines",
+      "text": "There shall be no more sin, nor shame,                                                          Though pain and passion may not die;                                                                    For man shall be at one with God,                                                                                  In bonds of firm necessity."
+    },
+    {
+      "hymn": 641,
+      "stanza": 5,
+      "characters": 350,
+      "hasLongSpaces": true,
+      "hasTabs": false,
+      "classification": "REVIEW: possible recoverable lines",
+      "text": "So shall Thy children, with thankful devotion,                                                    Praise Him who saved them from peril and sword,                                                  Singing in chorus, from ocean to ocean,                                                                       Peace to the nations, and praise to the Lord."
+    },
+    {
+      "hymn": 646,
+      "stanza": 4,
+      "characters": 441,
+      "hasLongSpaces": true,
+      "hasTabs": false,
+      "classification": "REVIEW: possible recoverable lines",
+      "text": "Where saints and angels dwell above,                                                                                            All hearts are knit in holy love;                                                                                                            O bind us in that heavenly chain;                                                                                                       Give peace, O God, give peace again."
+    },
+    {
+      "hymn": 649,
+      "stanza": 4,
+      "characters": 363,
+      "hasLongSpaces": true,
+      "hasTabs": false,
+      "classification": "REVIEW: possible recoverable lines",
+      "text": "The noontide sunshine of the past,                                                                  These brief, bright moments fading fast,                                                                      The stars that gild our darkening years,                                                                            The twilight ray from holier spheres."
+    },
+    {
+      "hymn": 652,
+      "stanza": 2,
+      "characters": 463,
+      "hasLongSpaces": true,
+      "hasTabs": false,
+      "classification": "REVIEW: possible recoverable lines",
+      "text": "Since the day the blessed mother,                                                                     Thou hast crowned us with an honour,                                                                        Women never knew before;                                                                                         And that we may bear it meetly,                                                                             We must seek Thine aid the more."
+    },
+    {
+      "hymn": 655,
+      "stanza": 2,
+      "characters": 377,
+      "hasLongSpaces": true,
+      "hasTabs": false,
+      "classification": "REVIEW: possible recoverable lines",
+      "text": "Tis Thou preservest me from death,                                                                             And dangers every hour;                                                                                                          I cannot draw another breath,                                                                                  Unless Thou give me power."
+    },
+    {
+      "hymn": 659,
+      "stanza": 4,
+      "characters": 764,
+      "hasLongSpaces": true,
+      "hasTabs": false,
+      "classification": "REVIEW: possible recoverable lines",
+      "text": "O soon may the heathen,                                                                                                        Of every tribe and nation,                                                                                          Fulfill Thy blessed word,                                                                                                              and cast their idols all away;                                                                                              O shine upon them from above,                                                                             And show Thyself a God of love;                                                                                 Teach the little children To come unto Thee."
+    },
+    {
+      "hymn": 666,
+      "stanza": 4,
+      "characters": 365,
+      "hasLongSpaces": true,
+      "hasTabs": false,
+      "classification": "REVIEW: possible recoverable lines",
+      "text": "Save us, Lord, from sinning;                                                                                               Watch us day by day                                                                                            Help us now to love Thee;                                                                                       Take our sins away."
+    },
+    {
+      "hymn": 666,
+      "stanza": 5,
+      "characters": 379,
+      "hasLongSpaces": true,
+      "hasTabs": false,
+      "classification": "REVIEW: possible recoverable lines",
+      "text": "Then, when Thou shalt call us,                                                                              To our heavenly home,                                                                                                              We will gladly answer,                                                                                               Saviour, Lord, we come."
+    },
+    {
+      "hymn": 682,
+      "stanza": 5,
+      "characters": 347,
+      "hasLongSpaces": true,
+      "hasTabs": false,
+      "classification": "REVIEW: possible recoverable lines",
+      "text": "Tell me the story softly,                                                                                    With earnest tones and graves;                                                                            Remember, I’m the sinner,                                                                                   Whom Jesus came to save."
+    },
+    {
+      "hymn": 682,
+      "stanza": 8,
+      "characters": 356,
+      "hasLongSpaces": true,
+      "hasTabs": false,
+      "classification": "REVIEW: possible recoverable lines",
+      "text": "Yes and when that world’s glory,                                                                        Shall dawn upon my soul,                                                                                        Tell me the old, old story,                                                                                   Christ Jesus makes thee whole."
+    },
+    {
+      "hymn": 691,
+      "stanza": 2,
+      "characters": 791,
+      "hasLongSpaces": true,
+      "hasTabs": false,
+      "classification": "REVIEW: possible recoverable lines",
+      "text": "O safe and happy shelter,                                                                                  O refuge tried and sweet,                                                                                         O trysting-place where heaven’s love,                                                                       And heaven’s justice meet I,                                                                                   As to the exiled patriarch,                                                                                    That wondrous dream was given,                                                                           So seems my saviour’s Cross to me,                                                                               A ladder up to heaven."
+    },
+    {
+      "hymn": 692,
+      "stanza": 6,
+      "characters": 338,
+      "hasLongSpaces": true,
+      "hasTabs": false,
+      "classification": "REVIEW: possible recoverable lines",
+      "text": "Lord, I believe Thou hast prepared,                                                               Unworthy though I be,                                                                                          For me a blood-bought free reward,                                                                          A golden harp for me."
+    },
+    {
+      "hymn": 692,
+      "stanza": 7,
+      "characters": 408,
+      "hasLongSpaces": true,
+      "hasTabs": false,
+      "classification": "REVIEW: possible recoverable lines",
+      "text": "Tis strung and tuned for endless years.                                                                                                        And formed, by power divine,                                                                                    To sound in God the Father’s ear’s                                                                                               No other name but Thine."
+    },
+    {
+      "hymn": 696,
+      "stanza": 2,
+      "characters": 690,
+      "hasLongSpaces": true,
+      "hasTabs": false,
+      "classification": "REVIEW: possible recoverable lines",
+      "text": "Jesus, I will trust Thee;                                                                                        Name of matchless worth,                                                                                 Spoken by the angel,                                                                                                    At Thy wondrous birth, Written, and for ever,                                                                        On Thy Cross of shame;                                                                                   Sinners read and worship,                                                                                   Trusting in that Name."
+    }
+  ]
+}

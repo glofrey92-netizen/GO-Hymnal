@@ -1,0 +1,27 @@
+ android/app/capacitor.build.gradle    |   2 [32m+[m[31m-[m
+ .../ogms/gohymnal/MainActivity.java   |   3 [32m+[m[31m-[m
+ .../res/mipmap-hdpi/ic_launcher.png   | Bin [31m2786[m -> [32m8180[m bytes
+ .../ic_launcher_foreground.png        | Bin [31m3450[m -> [32m5553[m bytes
+ .../mipmap-hdpi/ic_launcher_round.png | Bin [31m4341[m -> [32m8921[m bytes
+ .../res/mipmap-mdpi/ic_launcher.png   | Bin [31m1869[m -> [32m4530[m bytes
+ .../ic_launcher_foreground.png        | Bin [31m2110[m -> [32m3060[m bytes
+ .../mipmap-mdpi/ic_launcher_round.png | Bin [31m2725[m -> [32m4938[m bytes
+ .../res/mipmap-xhdpi/ic_launcher.png  | Bin [31m3981[m -> [32m12371[m bytes
+ .../ic_launcher_foreground.png        | Bin [31m5036[m -> [32m8445[m bytes
+ .../ic_launcher_round.png             | Bin [31m6593[m -> [32m13598[m bytes
+ .../res/mipmap-xxhdpi/ic_launcher.png | Bin [31m6644[m -> [32m22552[m bytes
+ .../ic_launcher_foreground.png        | Bin [31m9793[m -> [32m15530[m bytes
+ .../ic_launcher_round.png             | Bin [31m10455[m -> [32m24740[m bytes
+ .../mipmap-xxxhdpi/ic_launcher.png    | Bin [31m9441[m -> [32m33816[m bytes
+ .../ic_launcher_foreground.png        | Bin [31m15529[m -> [32m24086[m bytes
+ .../ic_launcher_round.png             | Bin [31m15916[m -> [32m37176[m bytes
+ .../values/ic_launcher_background.xml |   4 [32m+[m[31m-[m
+ .../src/main/res/values/styles.xml    |  11 [32m+[m[31m-[m
+ android/capacitor.settings.gradle     |   3 [32m+[m
+ android/gradle.properties             |   3 [32m+[m[31m-[m
+ android/variables.gradle              |  20 [32m+[m[31m-[m
+ package-lock.json                     |  10 [32m+[m
+ package.json                          |   1 [32m+[m
+ src/App.css                           | 611 [32m++++++++++[m[31m---[m
+ src/App.jsx                           | 542 [32m++++++++[m[31m---[m
+ 26 files changed, 940 insertions(+), 270 deletions(-)

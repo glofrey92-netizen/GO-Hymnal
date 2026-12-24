@@ -1,0 +1,4806 @@
+{
+  "collection": "Sacred Songs and Solos",
+  "abbreviation": "SS&S",
+  "hymns": [
+    {
+      "number": 1,
+      "title": "Praise, my soul, the King of heaven"
+    },
+    {
+      "number": 2,
+      "title": "A mighty fortress is our God,"
+    },
+    {
+      "number": 3,
+      "title": "A safe stronghold our God is still,"
+    },
+    {
+      "number": 4,
+      "title": "The God of Abraham praise!"
+    },
+    {
+      "number": 5,
+      "title": "Thou whose almighty word"
+    },
+    {
+      "number": 6,
+      "title": "Come, Thou almighty King"
+    },
+    {
+      "number": 7,
+      "title": "Glory to God on high !"
+    },
+    {
+      "number": 8,
+      "title": "Grace ! 'tis a charming sound,"
+    },
+    {
+      "number": 9,
+      "title": "All people that on earth do dwell,"
+    },
+    {
+      "number": 10,
+      "title": "Day by day the manna fell ;"
+    },
+    {
+      "number": 11,
+      "title": "Oh, worship the King,"
+    },
+    {
+      "number": 12,
+      "title": "Oh, praise ye the Lord"
+    },
+    {
+      "number": 13,
+      "title": "Though troubles assail,"
+    },
+    {
+      "number": 14,
+      "title": "Begone, unbelief"
+    },
+    {
+      "number": 15,
+      "title": "Let us sing of the love of the Lord,"
+    },
+    {
+      "number": 16,
+      "title": "Redemption ! oh, wonderful story"
+    },
+    {
+      "number": 17,
+      "title": "Grace ! 'tis a charming sound,"
+    },
+    {
+      "number": 18,
+      "title": "In grace the holy God"
+    },
+    {
+      "number": 19,
+      "title": "In some way or other"
+    },
+    {
+      "number": 20,
+      "title": "Come sing,my soul,and praise the"
+    },
+    {
+      "number": 21,
+      "title": "Behold, what love,what boundless"
+    },
+    {
+      "number": 22,
+      "title": "Holy, Holy, Holy ! Lord God"
+    },
+    {
+      "number": 23,
+      "title": "To God be the glory! great things"
+    },
+    {
+      "number": 24,
+      "title": "Hark ! what mean those holy voices"
+    },
+    {
+      "number": 25,
+      "title": "Hark, the glad sound-- the Saviour"
+    },
+    {
+      "number": 26,
+      "title": "O little town of Bethlehem"
+    },
+    {
+      "number": 27,
+      "title": "Never shone a light so fair"
+    },
+    {
+      "number": 28,
+      "title": "Rolling downward through the midnight"
+    },
+    {
+      "number": 29,
+      "title": "Angels, from the realms of glory"
+    },
+    {
+      "number": 30,
+      "title": "Hark ! the herald angels sing"
+    },
+    {
+      "number": 31,
+      "title": "Oh come, all ye faithful,Oh come"
+    },
+    {
+      "number": 32,
+      "title": "Once in royal David's city"
+    },
+    {
+      "number": 33,
+      "title": "While shepherds watched their flocks"
+    },
+    {
+      "number": 34,
+      "title": "To us a Child of hope is born"
+    },
+    {
+      "number": 35,
+      "title": "Thou didst leave Thy throne and Thy"
+    },
+    {
+      "number": 36,
+      "title": "I will sing the love of Jesus"
+    },
+    {
+      "number": 37,
+      "title": "Sitting by the wayside, sinful"
+    },
+    {
+      "number": 38,
+      "title": "I am so glad that our Father in"
+    },
+    {
+      "number": 39,
+      "title": "Tell the glad story of Jesus,who"
+    },
+    {
+      "number": 40,
+      "title": "Jesus, my Saviour, to Bethlehem,"
+    },
+    {
+      "number": 41,
+      "title": "I have heard of Jesus in Bethlehem"
+    },
+    {
+      "number": 42,
+      "title": "There is no love like the love of Jesus"
+    },
+    {
+      "number": 43,
+      "title": "Tell me the story of Jesus"
+    },
+    {
+      "number": 44,
+      "title": "From the Bethlehem manger-home"
+    },
+    {
+      "number": 45,
+      "title": "Tis known on earth and heaven too"
+    },
+    {
+      "number": 46,
+      "title": "I love to tell the Story"
+    },
+    {
+      "number": 47,
+      "title": "Neither do I condemn thee"
+    },
+    {
+      "number": 48,
+      "title": "Jesus knows thy sorrow"
+    },
+    {
+      "number": 49,
+      "title": "What a blessed hope is mine"
+    },
+    {
+      "number": 50,
+      "title": "I met a Stranger fair to see"
+    },
+    {
+      "number": 51,
+      "title": "Only Jesus feels and knows"
+    },
+    {
+      "number": 52,
+      "title": "Grace ! 'tis a charming sound,"
+    },
+    {
+      "number": 53,
+      "title": "Oh where is He that trod the sea"
+    },
+    {
+      "number": 54,
+      "title": "Come, sing the sweet song of the ages"
+    },
+    {
+      "number": 55,
+      "title": "She only touched the hem of His"
+    },
+    {
+      "number": 56,
+      "title": "Like some sweet bird that upward flies,"
+    },
+    {
+      "number": 57,
+      "title": "Safe in the arms of Jesus"
+    },
+    {
+      "number": 58,
+      "title": "Can it be that Jesus bought me"
+    },
+    {
+      "number": 59,
+      "title": "In tenderness He sought me"
+    },
+    {
+      "number": 60,
+      "title": "Jesus, the very thought of Thee"
+    },
+    {
+      "number": 61,
+      "title": "Master, the tempest is raging"
+    },
+    {
+      "number": 62,
+      "title": "He is seeking for the lost"
+    },
+    {
+      "number": 63,
+      "title": "Jesus, Thy boundless love to me"
+    },
+    {
+      "number": 64,
+      "title": "Tenderly the shepherd"
+    },
+    {
+      "number": 65,
+      "title": "One there is above all others"
+    },
+    {
+      "number": 66,
+      "title": "Who is He in yonder stall"
+    },
+    {
+      "number": 67,
+      "title": "Hail to the Lord's Anointed"
+    },
+    {
+      "number": 68,
+      "title": "Did Christ o'er sinners weep"
+    },
+    {
+      "number": 69,
+      "title": "I will tell you the wonderful story again"
+    },
+    {
+      "number": 70,
+      "title": "He lives and loves, our Saviour King"
+    },
+    {
+      "number": 71,
+      "title": "Oh, precious words that Jesus said"
+    },
+    {
+      "number": 72,
+      "title": "O Thou precious Saviour"
+    },
+    {
+      "number": 73,
+      "title": "Oh, sweet is the story of Jesus"
+    },
+    {
+      "number": 74,
+      "title": "Go and tell Jesus, weary, sin-sick soul"
+    },
+    {
+      "number": 75,
+      "title": "Who came down from heaven to"
+    },
+    {
+      "number": 76,
+      "title": "O Love, that passeth knowledge"
+    },
+    {
+      "number": 77,
+      "title": "What means this eager, anxious throng"
+    },
+    {
+      "number": 78,
+      "title": "Once I was dead in sin"
+    },
+    {
+      "number": 79,
+      "title": "At even, ere the sun was set"
+    },
+    {
+      "number": 80,
+      "title": "There is love, true love, and the"
+    },
+    {
+      "number": 81,
+      "title": "Sing, oh sing the old,old story"
+    },
+    {
+      "number": 82,
+      "title": "Oh, how dark the night that wrapt"
+    },
+    {
+      "number": 83,
+      "title": "Blessed Redeemer, full of compassion"
+    },
+    {
+      "number": 84,
+      "title": "One offer of salvation"
+    },
+    {
+      "number": 85,
+      "title": "Friend of sinners ! Lord of glory"
+    },
+    {
+      "number": 86,
+      "title": "Join all the glorious names"
+    },
+    {
+      "number": 87,
+      "title": "Golden harps are sounding"
+    },
+    {
+      "number": 88,
+      "title": "I've found the pearl of greatest price !"
+    },
+    {
+      "number": 89,
+      "title": "The Great Physician now is near,"
+    },
+    {
+      "number": 90,
+      "title": "Jesus, my Saviour, is all things to me;"
+    },
+    {
+      "number": 91,
+      "title": "Take the name of Jesus with you"
+    },
+    {
+      "number": 92,
+      "title": "In the hour when guilt assails me,"
+    },
+    {
+      "number": 93,
+      "title": "Beautiful the fields beyond the river !"
+    },
+    {
+      "number": 94,
+      "title": "Crown Him, crown Him, Christ our Lord and King !"
+    },
+    {
+      "number": 95,
+      "title": "He hath spoken, Be still, the Rebuker of seas"
+    },
+    {
+      "number": 96,
+      "title": "Oh, wondrous Name, by prophets"
+    },
+    {
+      "number": 97,
+      "title": "There were ninety and nine that"
+    },
+    {
+      "number": 98,
+      "title": "Thou art fairer than the morning,"
+    },
+    {
+      "number": 99,
+      "title": "Beautiful star of promise,"
+    },
+    {
+      "number": 100,
+      "title": "In the Rifted Rock I'm resting,"
+    },
+    {
+      "number": 101,
+      "title": "The Lord is our Strength and Redeemer"
+    },
+    {
+      "number": 102,
+      "title": "Man of Sorrows, what a name"
+    },
+    {
+      "number": 103,
+      "title": "Joy to the world ! the Lord is come,"
+    },
+    {
+      "number": 104,
+      "title": "I've found a friend in Jesus,— He's everything to me,"
+    },
+    {
+      "number": 105,
+      "title": "Jesus, Thou Refuge of the soul,"
+    },
+    {
+      "number": 106,
+      "title": "Dear Refuge of my weary soul,"
+    },
+    {
+      "number": 107,
+      "title": "Thou dear Redeemer, dying Lamb,"
+    },
+    {
+      "number": 108,
+      "title": "There is no name so sweet on earth,"
+    },
+    {
+      "number": 109,
+      "title": "Rest of the weary, joy of the sad,"
+    },
+    {
+      "number": 110,
+      "title": "The Day-star hath risen, the night-clouds have flown,"
+    },
+    {
+      "number": 111,
+      "title": "Joy to the world; the Lord is come!,"
+    },
+    {
+      "number": 112,
+      "title": "How sweet the name of Jesus sounds,"
+    },
+    {
+      "number": 113,
+      "title": "Blessed be the Fountain of blood,"
+    },
+    {
+      "number": 114,
+      "title": "Look away to the cross of the Cruci-fied One,"
+    },
+    {
+      "number": 115,
+      "title": "When I survey the wondrous cross,"
+    },
+    {
+      "number": 116,
+      "title": "On Calvary's brow . . my Saviour died, . . ,"
+    },
+    {
+      "number": 117,
+      "title": "Not all the blood of beasts,"
+    },
+    {
+      "number": 118,
+      "title": "Christ hath redeemed us: sing,"
+    },
+    {
+      "number": 119,
+      "title": "Christ has for sin atonement made:,"
+    },
+    {
+      "number": 120,
+      "title": "Oh, what am I, that I should be,"
+    },
+    {
+      "number": 121,
+      "title": "On yonder hill of Calvary,"
+    },
+    {
+      "number": 122,
+      "title": "Oh, who is this that cometh,"
+    },
+    {
+      "number": 123,
+      "title": "There is life for a look at the Crucified One,"
+    },
+    {
+      "number": 124,
+      "title": "Look up ! look up ! ye weary ones,"
+    },
+    {
+      "number": 125,
+      "title": "Behold a Fountain deep and wide,"
+    },
+    {
+      "number": 126,
+      "title": "O sacred Head once wounded,"
+    },
+    {
+      "number": 127,
+      "title": "Look, ye saints, the sight is glorious,"
+    },
+    {
+      "number": 128,
+      "title": "O Christ, what burdens bowed Thy head ,"
+    },
+    {
+      "number": 129,
+      "title": "There is a fountain filled with blood,"
+    },
+    {
+      "number": 130,
+      "title": "March on, march on ! sing joyfully,"
+    },
+    {
+      "number": 131,
+      "title": "My God, I have found the thrice-blessed ground,"
+    },
+    {
+      "number": 132,
+      "title": "Tis midnight : and on Olive's brow,"
+    },
+    {
+      "number": 133,
+      "title": "Thou spotless Lamb of God,"
+    },
+    {
+      "number": 134,
+      "title": "Jesus, keep me near the Cross:,"
+    },
+    {
+      "number": 135,
+      "title": "Rede on ! ride on in majesty,"
+    },
+    {
+      "number": 136,
+      "title": "Enthroned is Jesus now,"
+    },
+    {
+      "number": 137,
+      "title": "Lo ! a fountain full and free,"
+    },
+    {
+      "number": 138,
+      "title": "The blood has always precious been,"
+    },
+    {
+      "number": 139,
+      "title": "Beneath the Cross of Jesus,"
+    },
+    {
+      "number": 140,
+      "title": "All ye that pass by,"
+    },
+    {
+      "number": 141,
+      "title": "I have heard of Jesus in Bethlehem"
+    },
+    {
+      "number": 142,
+      "title": "Nothing either great or small"
+    },
+    {
+      "number": 143,
+      "title": "Free from the law, oh, happy condition,"
+    },
+    {
+      "number": 144,
+      "title": "When God of old the way of life,"
+    },
+    {
+      "number": 145,
+      "title": "Would you be free from your burden of sin ,"
+    },
+    {
+      "number": 146,
+      "title": "Behold, the Easter-tide is here,"
+    },
+    {
+      "number": 147,
+      "title": "The Lord of glory ! who is He ,"
+    },
+    {
+      "number": 148,
+      "title": "Soft and sweet the bells are ringing,"
+    },
+    {
+      "number": 149,
+      "title": "Hark ! ten thousand harps and voices,"
+    },
+    {
+      "number": 150,
+      "title": "Jesus lives, and Jesus leads,"
+    },
+    {
+      "number": 151,
+      "title": "Behold the Saviour of mankind,"
+    },
+    {
+      "number": 152,
+      "title": "Low in the grave He lay,"
+    },
+    {
+      "number": 153,
+      "title": "Hallelujah ! hallelujah ,"
+    },
+    {
+      "number": 154,
+      "title": "Arise, my soul, arise ,"
+    },
+    {
+      "number": 155,
+      "title": "Rejoice, the Lord is King ,"
+    },
+    {
+      "number": 156,
+      "title": "Christ hath risen ! Hallelujah ,"
+    },
+    {
+      "number": 157,
+      "title": "Hallelujah, He is risen ,"
+    },
+    {
+      "number": 158,
+      "title": "Christ the Lord is risen to-day,"
+    },
+    {
+      "number": 159,
+      "title": "On that bright and golden morning,"
+    },
+    {
+      "number": 160,
+      "title": "They come and go, the seasons fair,"
+    },
+    {
+      "number": 161,
+      "title": "Lo, He comes with clouds descending,"
+    },
+    {
+      "number": 162,
+      "title": "Christ is coming ! let creation,"
+    },
+    {
+      "number": 163,
+      "title": "It may be at morn, when the day is awaking,"
+    },
+    {
+      "number": 164,
+      "title": "Rejoice ! Rejoice ! our King is coming!,"
+    },
+    {
+      "number": 165,
+      "title": "Our lamps are trimmed and burning,"
+    },
+    {
+      "number": 166,
+      "title": "When Jesus shall gather the nations,"
+    },
+    {
+      "number": 167,
+      "title": "Do you see the Hebrew captive,"
+    },
+    {
+      "number": 168,
+      "title": "There's a glorious Kingdom waiting,"
+    },
+    {
+      "number": 169,
+      "title": "A better day is coming,"
+    },
+    {
+      "number": 170,
+      "title": "We are waiting, blessed Saviour,"
+    },
+    {
+      "number": 171,
+      "title": "He dies ! He dies ! the lowly Man of,"
+    },
+    {
+      "number": 172,
+      "title": "He is coming, the Man of Sorrows,"
+    },
+    {
+      "number": 173,
+      "title": "There's a light that is shining in darkness,s"
+    },
+    {
+      "number": 174,
+      "title": "Oh, the weary night is waning,"
+    },
+    {
+      "number": 175,
+      "title": "Behold, the Bridegroom cometh in,"
+    },
+    {
+      "number": 176,
+      "title": "Our Lord is now rejected,"
+    },
+    {
+      "number": 177,
+      "title": "Jesus, Thy blood and righteousness,"
+    },
+    {
+      "number": 178,
+      "title": "Jesus is coming ! sing the glad word,"
+    },
+    {
+      "number": 179,
+      "title": "In the crimson blush of morning,"
+    },
+    {
+      "number": 180,
+      "title": "Come on the wings of the morning,"
+    },
+    {
+      "number": 181,
+      "title": "Watch, earnestly watch, the Lord's approach is nearing,"
+    },
+    {
+      "number": 182,
+      "title": "The Lord is coming by-and-by ,"
+    },
+    {
+      "number": 183,
+      "title": "Impatient heart, be still,"
+    },
+    {
+      "number": 184,
+      "title": "A lamp in the night, a song in time of sorrow,"
+    },
+    {
+      "number": 185,
+      "title": "Well our lamps be filled and ready,"
+    },
+    {
+      "number": 186,
+      "title": "O watchman on the mountain height,"
+    },
+    {
+      "number": 187,
+      "title": "Jesus, Thine all-victorious love,"
+    },
+    {
+      "number": 188,
+      "title": "Come, Holy Spirit, Heavenly Dove, !"
+    },
+    {
+      "number": 189,
+      "title": "Come, Holy Ghost, our hearts inspire ,"
+    },
+    {
+      "number": 190,
+      "title": "Come, Holy Spirit, come ,"
+    },
+    {
+      "number": 191,
+      "title": "Our blest Redeemer, ere He breathed,"
+    },
+    {
+      "number": 192,
+      "title": "Holy Spirit, lead us now ,"
+    },
+    {
+      "number": 193,
+      "title": "Spirit Divine, Spirit Divine,"
+    },
+    {
+      "number": 194,
+      "title": "Holy Spirit, faithful Guide ,"
+    },
+    {
+      "number": 195,
+      "title": "COME, Holy Spirit, like a dove descending,"
+    },
+    {
+      "number": 196,
+      "title": "Come, Holy Ghost, in love,"
+    },
+    {
+      "number": 197,
+      "title": "Hear us, Thou that broodedst o'er the watery deep,"
+    },
+    {
+      "number": 198,
+      "title": "Oh, spread the tidings round, wherever man is found,"
+    },
+    {
+      "number": 199,
+      "title": "Holy Ghost, with light divine,"
+    },
+    {
+      "number": 200,
+      "title": "Descend, O Flame of sacred fire,"
+    },
+    {
+      "number": 201,
+      "title": "Spirit Divine ! attend our prayers.,"
+    },
+    {
+      "number": 202,
+      "title": "Come, Spirit, source of light,"
+    },
+    {
+      "number": 203,
+      "title": "All hail the power of Jesus' name,"
+    },
+    {
+      "number": 204,
+      "title": "Jesus, Thy name I love,"
+    },
+    {
+      "number": 205,
+      "title": "Oh, could I speak the matchless worth,"
+    },
+    {
+      "number": 206,
+      "title": "We praise Thee, we bless Thee, our Saviour divine,"
+    },
+    {
+      "number": 207,
+      "title": "Be glad in the Lord, and rejoice,"
+    },
+    {
+      "number": 208,
+      "title": "Praise Him ! praise Him ! Jesus, our blessed Redeemer,"
+    },
+    {
+      "number": 209,
+      "title": "Praise the King of Glory, He is God alone ,"
+    },
+    {
+      "number": 210,
+      "title": "Glory ever be to Jesus,"
+    },
+    {
+      "number": 211,
+      "title": "Redeemed from death, redeemed from sin,"
+    },
+    {
+      "number": 212,
+      "title": "Ye servants of God,"
+    },
+    {
+      "number": 213,
+      "title": "How honoured, how dear, that sacred abode,"
+    },
+    {
+      "number": 214,
+      "title": "Coming, coming, we are coming ,"
+    },
+    {
+      "number": 215,
+      "title": "Praise ye the Lord ! joyfully shout hosanna,"
+    },
+    {
+      "number": 216,
+      "title": "I heard the voice of Jesus say,"
+    },
+    {
+      "number": 217,
+      "title": "Jerusalem the golden !,"
+    },
+    {
+      "number": 218,
+      "title": "I feel like singing all the time,"
+    },
+    {
+      "number": 219,
+      "title": "Praise our Creator and Saviour eternal,"
+    },
+    {
+      "number": 220,
+      "title": "Praise the Lord and worship Him, a song prepare,"
+    },
+    {
+      "number": 221,
+      "title": "Glorious things of thee are spoken,"
+    },
+    {
+      "number": 222,
+      "title": "Awake, awake, O heart of mine ,"
+    },
+    {
+      "number": 223,
+      "title": "Holy, holy, holy is the Lord,"
+    },
+    {
+      "number": 224,
+      "title": "Rejoice and be glad ! the Redeemer has come,"
+    },
+    {
+      "number": 225,
+      "title": "Oh, sing of my Redeemer,"
+    },
+    {
+      "number": 226,
+      "title": "O Saviour, precious Saviour,"
+    },
+    {
+      "number": 227,
+      "title": "Jesus, Lover of my soul,"
+    },
+    {
+      "number": 228,
+      "title": "The church's one foundation,"
+    },
+    {
+      "number": 229,
+      "title": "Great is the Lord, who ruleth over all,"
+    },
+    {
+      "number": 230,
+      "title": "Come, every joyful heart,"
+    },
+    {
+      "number": 231,
+      "title": "Hark, hark ! my soul ! angelic songs are swelling,"
+    },
+    {
+      "number": 232,
+      "title": "Wake Thou my harp, O Mighty Love,"
+    },
+    {
+      "number": 233,
+      "title": "God is Love ! -----His Word pro-claims it,"
+    },
+    {
+      "number": 234,
+      "title": "Let us sing again the praise of the Saviour,"
+    },
+    {
+      "number": 235,
+      "title": "My faith looks up to Thee,"
+    },
+    {
+      "number": 236,
+      "title": "Come, oh come, and let us worship,"
+    },
+    {
+      "number": 237,
+      "title": "Rock of Ages, cleft for me,"
+    },
+    {
+      "number": 238,
+      "title": "God of love, and God of might,"
+    },
+    {
+      "number": 239,
+      "title": "In the cross of Christ I glory,"
+    },
+    {
+      "number": 240,
+      "title": "I've learned to sing a glad new song,"
+    },
+    {
+      "number": 241,
+      "title": "My Saviour's praises I will sing,"
+    },
+    {
+      "number": 242,
+      "title": "Love divine, all loves excelling,"
+    },
+    {
+      "number": 243,
+      "title": "Oh for a thousand tongues to sing,"
+    },
+    {
+      "number": 244,
+      "title": "I to the hills will lift mine eyes,"
+    },
+    {
+      "number": 245,
+      "title": "Come, let us join our cheerful songs,"
+    },
+    {
+      "number": 246,
+      "title": "My God, I thank Thee, who hast made,"
+    },
+    {
+      "number": 247,
+      "title": "Oh, serve the Lord with gladness,"
+    },
+    {
+      "number": 248,
+      "title": "Songs of praise the angels sang,"
+    },
+    {
+      "number": 249,
+      "title": "Come, sound His praise abroad,"
+    },
+    {
+      "number": 250,
+      "title": "My life flows on in endless song ,"
+    },
+    {
+      "number": 251,
+      "title": "Awake, my soul, in joyful lays,"
+    },
+    {
+      "number": 252,
+      "title": "Before Jehovah's awful throne,"
+    },
+    {
+      "number": 253,
+      "title": "I love Thy kingdom, Lord,"
+    },
+    {
+      "number": 254,
+      "title": "Awake, and sing the song,"
+    },
+    {
+      "number": 255,
+      "title": "In Thy name, O Lord, assembling,"
+    },
+    {
+      "number": 256,
+      "title": "Glory be to the Father, and to the,"
+    },
+    {
+      "number": 257,
+      "title": "Oh, tell me the story that never grows old,"
+    },
+    {
+      "number": 258,
+      "title": "Father of mercies ! in Thy Word,"
+    },
+    {
+      "number": 259,
+      "title": "Great God, with wonder and with praise,"
+    },
+    {
+      "number": 260,
+      "title": "Lord, I have made Thy Word my choice,"
+    },
+    {
+      "number": 261,
+      "title": "A glory gilds the sacred page,"
+    },
+    {
+      "number": 262,
+      "title": "An open Bible for the world,"
+    },
+    {
+      "number": 263,
+      "title": "Cling to the Bible, though all else be taken,"
+    },
+    {
+      "number": 264,
+      "title": "Oh, wonderful, wonderful Word of the Lord,"
+    },
+    {
+      "number": 265,
+      "title": "Now let my soul, eternal King,"
+    },
+    {
+      "number": 266,
+      "title": "Thanks for Thy Word, O blessed Redeemer,"
+    },
+    {
+      "number": 267,
+      "title": "Thy Word is a lamp to my feet, O Lord,"
+    },
+    {
+      "number": 268,
+      "title": "The heavens declare Thy glory, Lord,"
+    },
+    {
+      "number": 269,
+      "title": "There is a stream, whose gentle flow ,"
+    },
+    {
+      "number": 270,
+      "title": "O day of rest and gladness,"
+    },
+    {
+      "number": 271,
+      "title": "How pleased and blest was I,"
+    },
+    {
+      "number": 272,
+      "title": "This is the day the Lord hath made,"
+    },
+    {
+      "number": 273,
+      "title": "The dawn of God's dear Sabbath,"
+    },
+    {
+      "number": 274,
+      "title": "Lord of the Sabbath ! hear our vows,"
+    },
+    {
+      "number": 275,
+      "title": "Sweet is the work, my God, my King,"
+    },
+    {
+      "number": 276,
+      "title": "Another six days' work is done,"
+    },
+    {
+      "number": 277,
+      "title": "Till He come ! Oh, let the words,"
+    },
+    {
+      "number": 278,
+      "title": "Jesus ! of Thee we ne'er would tire ,"
+    },
+    {
+      "number": 279,
+      "title": "Come ye yourselves apart and rest awhile,"
+    },
+    {
+      "number": 280,
+      "title": "Come, Thou everlasting Spirit,"
+    },
+    {
+      "number": 281,
+      "title": "Come, for the feast is spread,"
+    },
+    {
+      "number": 282,
+      "title": "Thou art coming, O my Saviour,"
+    },
+    {
+      "number": 283,
+      "title": "We adore Thee, O Lord, for the wonderful grace,"
+    },
+    {
+      "number": 284,
+      "title": "Sit down beneath His shadow,"
+    },
+    {
+      "number": 285,
+      "title": "Jesus, Thou joy of loving hearts,"
+    },
+    {
+      "number": 286,
+      "title": "Saviour, breathe an evening blessing,"
+    },
+    {
+      "number": 287,
+      "title": "Lord, dismiss us with Thy blessing,"
+    },
+    {
+      "number": 288,
+      "title": "Father, in high heaven dwelling,"
+    },
+    {
+      "number": 289,
+      "title": "Silently the shades of evening,"
+    },
+    {
+      "number": 290,
+      "title": "At evening time may there be light,"
+    },
+    {
+      "number": 291,
+      "title": "Saviour, again to Thy dear name we raise,"
+    },
+    {
+      "number": 292,
+      "title": "Day is dying in the west,"
+    },
+    {
+      "number": 293,
+      "title": "Once more at rest, my peaceful thoughts are blending,"
+    },
+    {
+      "number": 294,
+      "title": "Stealing from the world away,"
+    },
+    {
+      "number": 295,
+      "title": "The Lord bless thee, and keep thee ,"
+    },
+    {
+      "number": 296,
+      "title": "Now the day is over,"
+    },
+    {
+      "number": 297,
+      "title": "Abide with me: fast falls the even-tide ,"
+    },
+    {
+      "number": 298,
+      "title": "God be with you till we meet again,"
+    },
+    {
+      "number": 299,
+      "title": "Jesus, Saviour, on Thy breast,"
+    },
+    {
+      "number": 300,
+      "title": "Lord, keep us safe this night,"
+    },
+    {
+      "number": 301,
+      "title": "Glory to Thee, my God, this night,"
+    },
+    {
+      "number": 302,
+      "title": "Sun of my soul, Thou Saviour dear,"
+    },
+    {
+      "number": 303,
+      "title": "Tis the blessed hour of prayer, when our hearts lowly bend,"
+    },
+    {
+      "number": 304,
+      "title": "Let us sing of the wonderful mercy of God,"
+    },
+    {
+      "number": 305,
+      "title": "Pray on, pray on, believing ones,"
+    },
+    {
+      "number": 306,
+      "title": "There shall be showers of blessing ,"
+    },
+    {
+      "number": 307,
+      "title": "God is here, and that to bless us,"
+    },
+    {
+      "number": 308,
+      "title": "Oh, welcome, hour of prayer ,"
+    },
+    {
+      "number": 309,
+      "title": "Revive Thy work, O Lord,"
+    },
+    {
+      "number": 310,
+      "title": "Faith is a living power from heaven ,"
+    },
+    {
+      "number": 311,
+      "title": "What various hindrances we meet,"
+    },
+    {
+      "number": 312,
+      "title": "Once more, O Lord, we pray ,"
+    },
+    {
+      "number": 313,
+      "title": "O Thou that hearest prayer,"
+    },
+    {
+      "number": 314,
+      "title": "My God, is any hour so sweet,"
+    },
+    {
+      "number": 315,
+      "title": "For the tempted, Lord, we pray ,"
+    },
+    {
+      "number": 316,
+      "title": "Sweet the moments, rich in blessing,"
+    },
+    {
+      "number": 317,
+      "title": "Father, before Thy throne,"
+    },
+    {
+      "number": 318,
+      "title": "Sweet hour of prayer ! sweet hour of prayer ,"
+    },
+    {
+      "number": 319,
+      "title": "What a Friend we have in Jesus,"
+    },
+    {
+      "number": 320,
+      "title": "Tis the hallowed hour of prayer,"
+    },
+    {
+      "number": 321,
+      "title": "How sweet the hour of praise and prayer,"
+    },
+    {
+      "number": 322,
+      "title": "O Lord, Thy work revive,"
+    },
+    {
+      "number": 323,
+      "title": "Lord God, the Holy Ghost,"
+    },
+    {
+      "number": 324,
+      "title": "Lord, we gather in Thy name,"
+    },
+    {
+      "number": 325,
+      "title": "Here from the world we turn,"
+    },
+    {
+      "number": 326,
+      "title": "Come, Thou Desire of all Thy saints ,"
+    },
+    {
+      "number": 327,
+      "title": "Oh for a faith that will not shrink,"
+    },
+    {
+      "number": 328,
+      "title": "Hear us, O Saviour, while we pray,Hear us,"
+    },
+    {
+      "number": 329,
+      "title": "Jesus, we Thy promise claim,"
+    },
+    {
+      "number": 330,
+      "title": "Come, my soul, thy suit prepare ,"
+    },
+    {
+      "number": 331,
+      "title": "Lord, we come before Thee now,"
+    },
+    {
+      "number": 332,
+      "title": "Pray, always pray; the Holy Spirit pleads,"
+    },
+    {
+      "number": 333,
+      "title": "Lord, teach us how to pray aright,"
+    },
+    {
+      "number": 334,
+      "title": "So near to the Kingdom ! yet what dost thou lack ?,"
+    },
+    {
+      "number": 335,
+      "title": "Oh, do not let the Word depart,"
+    },
+    {
+      "number": 336,
+      "title": "While Jesus whispers to you,"
+    },
+    {
+      "number": 337,
+      "title": "Weeping will not save me ,"
+    },
+    {
+      "number": 338,
+      "title": "Someone will enter the pearly gate,"
+    },
+    {
+      "number": 339,
+      "title": "God calling yet ! shall I not hear ? ,"
+    },
+    {
+      "number": 340,
+      "title": "To-day the Saviour calls,"
+    },
+    {
+      "number": 341,
+      "title": "While we pray, and while we plead,"
+    },
+    {
+      "number": 342,
+      "title": "Out of Christ, and yet so near,"
+    },
+    {
+      "number": 343,
+      "title": "There are angels hovering round,"
+    },
+    {
+      "number": 344,
+      "title": "Hark ! there comes a whisper,"
+    },
+    {
+      "number": 345,
+      "title": "Sinner, how thy heart is troubled,"
+    },
+    {
+      "number": 346,
+      "title": "Not far, not far from the Kingdom,"
+    },
+    {
+      "number": 347,
+      "title": "Oh come, sinner, come ! 'tis mercy's call,"
+    },
+    {
+      "number": 348,
+      "title": "Why waitest thou, O burdened soul,"
+    },
+    {
+      "number": 349,
+      "title": "Come, oh come, with thy broken heart,"
+    },
+    {
+      "number": 350,
+      "title": "I have a Saviour, He's pleading in glory,"
+    },
+    {
+      "number": 351,
+      "title": "Why do you wait, dear brother,"
+    },
+    {
+      "number": 352,
+      "title": "Come with thy sins to the fountain,"
+    },
+    {
+      "number": 353,
+      "title": "Oh, the precious gospel story,"
+    },
+    {
+      "number": 354,
+      "title": "Jesus the water of life has given,"
+    },
+    {
+      "number": 355,
+      "title": "Come, sing the gospel's joyful sound,"
+    },
+    {
+      "number": 356,
+      "title": "The Gospel bells are ringing,"
+    },
+    {
+      "number": 357,
+      "title": "Sing them over again to me,"
+    },
+    {
+      "number": 358,
+      "title": "Jesus knocks : He calls to thee,"
+    },
+    {
+      "number": 359,
+      "title": "Oh, what a Saviour--- that He died for me ,"
+    },
+    {
+      "number": 360,
+      "title": "O wanderer from thy Father's house,"
+    },
+    {
+      "number": 361,
+      "title": "Behold, behold the wondrous love,"
+    },
+    {
+      "number": 362,
+      "title": "Thy Saviour calls ! oh, come and see ,"
+    },
+    {
+      "number": 363,
+      "title": "There's a Stranger at the door :,"
+    },
+    {
+      "number": 364,
+      "title": "Is there a sinner awaiting him :,"
+    },
+    {
+      "number": 365,
+      "title": "Hark, my soul ! it is the Lord,"
+    },
+    {
+      "number": 366,
+      "title": "A ruler once came to Jesus by night,"
+    },
+    {
+      "number": 367,
+      "title": "Tis a true and faithful saying,"
+    },
+    {
+      "number": 368,
+      "title": "We never grow weary of telling ,"
+    },
+    {
+      "number": 369,
+      "title": "The Spirit and the bride say Come ,"
+    },
+    {
+      "number": 370,
+      "title": "Are you coming Home, ye wanderers,"
+    },
+    {
+      "number": 371,
+      "title": "Look to Jesus, weary one,"
+    },
+    {
+      "number": 372,
+      "title": "There is a gate that stands ajar,"
+    },
+    {
+      "number": 373,
+      "title": "Back from the weary wandering ,"
+    },
+    {
+      "number": 374,
+      "title": "Come unto Me, ye weary,"
+    },
+    {
+      "number": 375,
+      "title": "Come, weary one, and find sweet rest ,"
+    },
+    {
+      "number": 376,
+      "title": "Come, ye sinners, poor and needy,"
+    },
+    {
+      "number": 377,
+      "title": "Step over the threshold, and wander no more,"
+    },
+    {
+      "number": 378,
+      "title": "Behold Me standing at the door,"
+    },
+    {
+      "number": 379,
+      "title": "Have you been to Jesus for the cleansing power ,"
+    },
+    {
+      "number": 380,
+      "title": "Art thou troubled, sin-oppressed ,"
+    },
+    {
+      "number": 381,
+      "title": "Once again the Gospel message,"
+    },
+    {
+      "number": 382,
+      "title": "Believe and receive the Saviour,"
+    },
+    {
+      "number": 383,
+      "title": "O wandering souls, why will you roam,"
+    },
+    {
+      "number": 384,
+      "title": "O weary heart, why seek in vain ,"
+    },
+    {
+      "number": 385,
+      "title": "Look unto Me, and be ye saved ,"
+    },
+    {
+      "number": 386,
+      "title": "Jesus, Gracious One, calleth now to thee,"
+    },
+    {
+      "number": 387,
+      "title": "Take the wings of the morning,"
+    },
+    {
+      "number": 388,
+      "title": "Come, oh, come, while Christ is calling,"
+    },
+    {
+      "number": 389,
+      "title": "Whosoever heareth ! shout, shout the sound ,"
+    },
+    {
+      "number": 390,
+      "title": "Sinners Jesus will receive ,"
+    },
+    {
+      "number": 391,
+      "title": "Call them in ---- the poor, the wretched,"
+    },
+    {
+      "number": 392,
+      "title": "Come, every soul by sin oppressed,"
+    },
+    {
+      "number": 393,
+      "title": "Praise be to Jesus, His mercy is free,"
+    },
+    {
+      "number": 394,
+      "title": "Wilt thou not come, O soul opprest,"
+    },
+    {
+      "number": 395,
+      "title": "Our life is like a stormy sea ,"
+    },
+    {
+      "number": 396,
+      "title": "Jesus is tenderly calling thee home,"
+    },
+    {
+      "number": 397,
+      "title": "Look unto Me, and be ye saved !,"
+    },
+    {
+      "number": 398,
+      "title": "NOT saved are we trying,"
+    },
+    {
+      "number": 399,
+      "title": "Not saved are we by trying,"
+    },
+    {
+      "number": 400,
+      "title": "Whoever receiveth the crucified One,"
+    },
+    {
+      "number": 401,
+      "title": "Art thou weary ? art thou languid,"
+    },
+    {
+      "number": 402,
+      "title": "Press onward, press onward, and, trusting the Lord,"
+    },
+    {
+      "number": 403,
+      "title": "Over the thorn and thistle,"
+    },
+    {
+      "number": 404,
+      "title": "Weary wanderer, stop and listen,"
+    },
+    {
+      "number": 405,
+      "title": "Come, for all things are ready ! 'Tis a banquet of love ,"
+    },
+    {
+      "number": 406,
+      "title": "Though your sins are manifold,"
+    },
+    {
+      "number": 407,
+      "title": "Come, thou weary ! Jesus calls thee,"
+    },
+    {
+      "number": 408,
+      "title": "Come to Jesus ! come away,"
+    },
+    {
+      "number": 409,
+      "title": "Look away to Jesus, soul by woe oppressed ,"
+    },
+    {
+      "number": 410,
+      "title": "Oh, come to the Saviour, believe in His name,"
+    },
+    {
+      "number": 411,
+      "title": "I've a message from the Lord, Hallelujah ,"
+    },
+    {
+      "number": 412,
+      "title": "This loving Saviour stands patiently,"
+    },
+    {
+      "number": 413,
+      "title": "Come to the Saviour, hear His loving voice,"
+    },
+    {
+      "number": 414,
+      "title": "Softly and tenderly Jesus is calling,"
+    },
+    {
+      "number": 415,
+      "title": "Ho ! every one that is thirsty in spirit,"
+    },
+    {
+      "number": 416,
+      "title": "From the cross uplifted high,"
+    },
+    {
+      "number": 417,
+      "title": "The whole world was lost in the darkness of sin,"
+    },
+    {
+      "number": 418,
+      "title": "Out on the mountain, sad and forsaken,"
+    },
+    {
+      "number": 419,
+      "title": "Oh, hear the joyful message,"
+    },
+    {
+      "number": 420,
+      "title": "Just as thou art, without one trace,"
+    },
+    {
+      "number": 421,
+      "title": "Wouldst thou, O weary soul, be blest,"
+    },
+    {
+      "number": 422,
+      "title": "Knocking, knocking, who is there,"
+    },
+    {
+      "number": 423,
+      "title": "Why perish with cold and with hunger ,"
+    },
+    {
+      "number": 424,
+      "title": "Come unto Me ! It is the Saviour's voice,"
+    },
+    {
+      "number": 425,
+      "title": "word, of words the sweetest,"
+    },
+    {
+      "number": 426,
+      "title": "Oh, turn ye, oh, turn ye, for why will ye die,"
+    },
+    {
+      "number": 427,
+      "title": "Look to the Saviour on Calvary's tree,"
+    },
+    {
+      "number": 428,
+      "title": "Why do you linger, why do you stay,"
+    },
+    {
+      "number": 429,
+      "title": "Yet there is room ! The Lamb's bright hall of song,"
+    },
+    {
+      "number": 430,
+      "title": "Where will you spend Eternity ,"
+    },
+    {
+      "number": 431,
+      "title": "Nothing but leaves ! The Spirit grieves ,"
+    },
+    {
+      "number": 432,
+      "title": "At the feast of Belshazzar and a thousand of his lords,"
+    },
+    {
+      "number": 433,
+      "title": "Time is earnest, passing by,"
+    },
+    {
+      "number": 434,
+      "title": "Oh, list to the watchman crying,"
+    },
+    {
+      "number": 435,
+      "title": "Come home, come home ,"
+    },
+    {
+      "number": 436,
+      "title": "Oh, give thy heart to Jesus,"
+    },
+    {
+      "number": 437,
+      "title": "Life at best is very brief,"
+    },
+    {
+      "number": 438,
+      "title": "Look not behind thee ; O sinner, beware,"
+    },
+    {
+      "number": 439,
+      "title": "Where will you spend eternity,"
+    },
+    {
+      "number": 440,
+      "title": "A blessing for you------will you take it,"
+    },
+    {
+      "number": 441,
+      "title": "In the silent midnight watches,"
+    },
+    {
+      "number": 442,
+      "title": "Hark, sinner, while God from on,"
+    },
+    {
+      "number": 443,
+      "title": "Have you any room for Jesus,"
+    },
+    {
+      "number": 444,
+      "title": "O wanderer, come to the Father's home',"
+    },
+    {
+      "number": 445,
+      "title": "One there is who loves thee, waiting still for thee,"
+    },
+    {
+      "number": 446,
+      "title": "Tis the Saviour who would claim,"
+    },
+    {
+      "number": 447,
+      "title": "In the land of strangers,"
+    },
+    {
+      "number": 448,
+      "title": "Only a step to Jesus !,"
+    },
+    {
+      "number": 449,
+      "title": "Turn thee, O lost one, careworn and weary,"
+    },
+    {
+      "number": 450,
+      "title": "Oh, what will you do with Jesus,"
+    },
+    {
+      "number": 451,
+      "title": "Where hast thou built thine house,"
+    },
+    {
+      "number": 452,
+      "title": "Almost persuaded now to believe,"
+    },
+    {
+      "number": 453,
+      "title": "No longer wait, my brother; even now,"
+    },
+    {
+      "number": 454,
+      "title": "If Jesus should call you to-day, dear friend,"
+    },
+    {
+      "number": 455,
+      "title": "Make room for Jesus ! room, sad heart ,"
+    },
+    {
+      "number": 456,
+      "title": "Return, O wanderer, now return ,"
+    },
+    {
+      "number": 457,
+      "title": "Hasten, sinner, to be wise ,"
+    },
+    {
+      "number": 458,
+      "title": "Come to Jesus, ye who wander,"
+    },
+    {
+      "number": 459,
+      "title": "O souls in darkness groping,"
+    },
+    {
+      "number": 460,
+      "title": "The Spirit, O sinner, in mercy doth move,"
+    },
+    {
+      "number": 461,
+      "title": "How solemn are the words,"
+    },
+    {
+      "number": 462,
+      "title": "Oh, hear my cry, be gracious now to me,"
+    },
+    {
+      "number": 463,
+      "title": "Afflictions, though they seem severe,"
+    },
+    {
+      "number": 464,
+      "title": "Take me, O my Father, take me ,"
+    },
+    {
+      "number": 465,
+      "title": "Hast thou no room within thy heart,"
+    },
+    {
+      "number": 466,
+      "title": "Oh, tender and sweet was the Master's voice,"
+    },
+    {
+      "number": 467,
+      "title": "I come, O blessed Lord, to Thee I come to-day,"
+    },
+    {
+      "number": 468,
+      "title": "Jesus, I will trust Thee,"
+    },
+    {
+      "number": 469,
+      "title": "Like a bird on the deep, far away from its nest,"
+    },
+    {
+      "number": 470,
+      "title": "Christ is knocking at my sad heart,"
+    },
+    {
+      "number": 471,
+      "title": "I've wandered far away from God,"
+    },
+    {
+      "number": 472,
+      "title": "Like wandering sheep o'er mountains cold,"
+    },
+    {
+      "number": 473,
+      "title": "Just as I am------without one plea,"
+    },
+    {
+      "number": 474,
+      "title": "Once more, my soul, thy Saviour, through the Word,"
+    },
+    {
+      "number": 475,
+      "title": "I hear Thy welcome voice,"
+    },
+    {
+      "number": 476,
+      "title": "Jesus, my Lord, to Thee I cry ,"
+    },
+    {
+      "number": 477,
+      "title": "I am coming to the cross,"
+    },
+    {
+      "number": 478,
+      "title": "Lord, at Thy mercy-seat,"
+    },
+    {
+      "number": 479,
+      "title": "Out in the desert, seeking, seeking,"
+    },
+    {
+      "number": 480,
+      "title": "The mistakes of my life have been many,"
+    },
+    {
+      "number": 481,
+      "title": "Lone and weary, sad and dreary,"
+    },
+    {
+      "number": 482,
+      "title": "I stood outside the gate,"
+    },
+    {
+      "number": 483,
+      "title": "What shall I do with Jesus ,"
+    },
+    {
+      "number": 484,
+      "title": "I was a wandering sheep,"
+    },
+    {
+      "number": 485,
+      "title": "Lord, I hear of showers of blessing,"
+    },
+    {
+      "number": 486,
+      "title": "Depth of mercy ! can there be,"
+    },
+    {
+      "number": 487,
+      "title": "We are coming home to Jesus,"
+    },
+    {
+      "number": 488,
+      "title": "Pass me not, O gentle Saviour,"
+    },
+    {
+      "number": 489,
+      "title": "Weary of earth, and laden with my sin,"
+    },
+    {
+      "number": 490,
+      "title": "The gospel of Thy grace,"
+    },
+    {
+      "number": 491,
+      "title": "Heavenly Father, bless me now,"
+    },
+    {
+      "number": 492,
+      "title": "Jesus Christ is passing by,"
+    },
+    {
+      "number": 493,
+      "title": "Father, I stretch my hands to Thee,"
+    },
+    {
+      "number": 494,
+      "title": "O Jesus, Thou art standing,"
+    },
+    {
+      "number": 495,
+      "title": "O Jesus, Saviour, hear my call,"
+    },
+    {
+      "number": 496,
+      "title": "Oh, what shall I do to be saved,"
+    },
+    {
+      "number": 497,
+      "title": "my Saviour, hear me,"
+    },
+    {
+      "number": 498,
+      "title": "Out of my bondage, sorrow, and night"
+    },
+    {
+      "number": 499,
+      "title": "I was wandering, sad, and weary,"
+    },
+    {
+      "number": 500,
+      "title": "One is our Master, the blessed Redeemer,"
+    },
+    {
+      "number": 501,
+      "title": "In the heavenly pastures fair,"
+    },
+    {
+      "number": 502,
+      "title": "I would commune with Thee, my God,"
+    },
+    {
+      "number": 503,
+      "title": "Walk in the light, so shalt thou know,"
+    },
+    {
+      "number": 504,
+      "title": "Sons of God, beloved in Jesus ,"
+    },
+    {
+      "number": 505,
+      "title": "Praise the Saviour, ye who know Him,"
+    },
+    {
+      "number": 506,
+      "title": "Blest be the tie that binds,"
+    },
+    {
+      "number": 507,
+      "title": "Onward, upward, homeward ! joyfully I flee,"
+    },
+    {
+      "number": 508,
+      "title": "Rejoice in the Lord ! Oh, let His mercy cheer,"
+    },
+    {
+      "number": 509,
+      "title": "We are out on the ocean sailing,"
+    },
+    {
+      "number": 510,
+      "title": "The dear old story of a Saviour's love,"
+    },
+    {
+      "number": 511,
+      "title": "Come, let us all unite to sing,"
+    },
+    {
+      "number": 512,
+      "title": "A few more marchings weary,"
+    },
+    {
+      "number": 513,
+      "title": "O God, our help in ages past,"
+    },
+    {
+      "number": 514,
+      "title": "O God of Bethel ! by whose hand,,"
+    },
+    {
+      "number": 515,
+      "title": "When all Thy mercies, O my God,"
+    },
+    {
+      "number": 516,
+      "title": "God moves in a mysterious way,"
+    },
+    {
+      "number": 517,
+      "title": "God will take care of you, be afraid,"
+    },
+    {
+      "number": 518,
+      "title": "He leadeth His own with a gentle hand,"
+    },
+    {
+      "number": 519,
+      "title": "Oh, safe to the Rock that is higher than"
+    },
+    {
+      "number": 520,
+      "title": "Hide me, O my Saviour, hide me,"
+    },
+    {
+      "number": 521,
+      "title": "In the shadow of the Highest,"
+    },
+    {
+      "number": 522,
+      "title": "All the way my Saviour leads me,"
+    },
+    {
+      "number": 523,
+      "title": "Lead me now and lead me ever,"
+    },
+    {
+      "number": 524,
+      "title": "Guide me, O Thou great Jehovah,"
+    },
+    {
+      "number": 525,
+      "title": "Thou art my Rock, O blessed Redeemer,"
+    },
+    {
+      "number": 526,
+      "title": "How firm a foundation, ye saints of the Lord,"
+    },
+    {
+      "number": 527,
+      "title": "Thou art, O Lord, my Hiding Place ,"
+    },
+    {
+      "number": 528,
+      "title": "Like a shepherd, tender, true,"
+    },
+    {
+      "number": 529,
+      "title": "Down in the valley with my Saviour I would go,"
+    },
+    {
+      "number": 530,
+      "title": "With my Saviour ever near to guide me,"
+    },
+    {
+      "number": 531,
+      "title": "In the shadow of the Rock,"
+    },
+    {
+      "number": 532,
+      "title": "Take Thou my hand, and lead me,"
+    },
+    {
+      "number": 533,
+      "title": "Tenderly guide us, O Shepherd of love,"
+    },
+    {
+      "number": 534,
+      "title": "Leave me not, for I am lonely,"
+    },
+    {
+      "number": 535,
+      "title": "In the secret of His presence He will hide me,"
+    },
+    {
+      "number": 536,
+      "title": "Thou art my hiding-place, O Lord ,"
+    },
+    {
+      "number": 537,
+      "title": "Saviour, lead me, lest I stray,"
+    },
+    {
+      "number": 538,
+      "title": "Lead us, Heavenly Father, lead us,"
+    },
+    {
+      "number": 539,
+      "title": "The Lord's our Rock, in Him we hide,"
+    },
+    {
+      "number": 540,
+      "title": "A wonderful Saviour is Jesus, my Lord,"
+    },
+    {
+      "number": 541,
+      "title": "Under His wings I am safely abiding ,"
+    },
+    {
+      "number": 542,
+      "title": "He leadeth me ! O blessed thought,"
+    },
+    {
+      "number": 543,
+      "title": "Precious promise God hath given,"
+    },
+    {
+      "number": 544,
+      "title": "Where my Saviour's hand is guiding,"
+    },
+    {
+      "number": 545,
+      "title": "O soul, tossed on the billows,"
+    },
+    {
+      "number": 546,
+      "title": "Lead to the shadow of the Rock of,"
+    },
+    {
+      "number": 547,
+      "title": "When the storms of life are raging,"
+    },
+    {
+      "number": 548,
+      "title": "Thou knowest, Lord, Thou knowest all about me,"
+    },
+    {
+      "number": 549,
+      "title": "Saviour, hold me close to Thee,"
+    },
+    {
+      "number": 550,
+      "title": "Hold Thou my hand ! so weak I am, and helpless,"
+    },
+    {
+      "number": 551,
+      "title": "Firm as a rock, that in the mighty ocean,"
+    },
+    {
+      "number": 552,
+      "title": "Lord Jesus, Thou dost keep Thy child,"
+    },
+    {
+      "number": 553,
+      "title": "Love divine, how sweet Thou art,"
+    },
+    {
+      "number": 554,
+      "title": "He feedeth His flock like a Shepherd,"
+    },
+    {
+      "number": 555,
+      "title": "When storms around are sweeping,"
+    },
+    {
+      "number": 556,
+      "title": "Jesus, Saviour, pilot me,"
+    },
+    {
+      "number": 557,
+      "title": "In Thy cleft, O Rock of Ages, hide,"
+    },
+    {
+      "number": 558,
+      "title": "My soul at last a rest hath found,"
+    },
+    {
+      "number": 559,
+      "title": "The Lord is my Refuge, my Strength and Shield,"
+    },
+    {
+      "number": 560,
+      "title": "Blessed is he that is trusting the Lord,"
+    },
+    {
+      "number": 561,
+      "title": "Give to the winds thy fears,"
+    },
+    {
+      "number": 562,
+      "title": "The Lord's my Shepherd, I'll not want ,"
+    },
+    {
+      "number": 563,
+      "title": "Trust God as a child of His love,"
+    },
+    {
+      "number": 564,
+      "title": "I know not what awaits me,"
+    },
+    {
+      "number": 565,
+      "title": "I am sailing afar on the ocean of life,"
+    },
+    {
+      "number": 566,
+      "title": "Amid the trials that I meet,"
+    },
+    {
+      "number": 567,
+      "title": "Jesus, my Shepherd and Saviour divine,"
+    },
+    {
+      "number": 568,
+      "title": "Precious thought my Father knoweth,"
+    },
+    {
+      "number": 569,
+      "title": "Lord Jesus, I long to be perfectly whole,"
+    },
+    {
+      "number": 570,
+      "title": "Saviour, more than life to me,"
+    },
+    {
+      "number": 571,
+      "title": "More about Jesus would I know,"
+    },
+    {
+      "number": 572,
+      "title": "Fountain of purity opened for sin,"
+    },
+    {
+      "number": 573,
+      "title": "Show me Thy face one transient gleam,"
+    },
+    {
+      "number": 574,
+      "title": "Thou my everlasting Portion,"
+    },
+    {
+      "number": 575,
+      "title": "Soul of mine, in earthly temple,"
+    },
+    {
+      "number": 576,
+      "title": "I want the adorning Divine,"
+    },
+    {
+      "number": 577,
+      "title": "I need Thee every hour,"
+    },
+    {
+      "number": 578,
+      "title": "I would have the Saviour with me,"
+    },
+    {
+      "number": 579,
+      "title": "Thou whose hand thus far hath led ,"
+    },
+    {
+      "number": 580,
+      "title": "Nearer, blessed Jesus, to Thy wounded side,"
+    },
+    {
+      "number": 581,
+      "title": "Nearer, my God, to Thee,"
+    },
+    {
+      "number": 582,
+      "title": "More holiness give me, more strivings within,"
+    },
+    {
+      "number": 583,
+      "title": "Oh for a closer walk with God,"
+    },
+    {
+      "number": 584,
+      "title": "Come, let us to the Lord our God,"
+    },
+    {
+      "number": 585,
+      "title": "Jesus Christ, grow Thou in me"
+    },
+    {
+      "number": 586,
+      "title": "Oh, suffer me to come to Thee,"
+    },
+    {
+      "number": 587,
+      "title": "Search me, O God, my actions try,"
+    },
+    {
+      "number": 588,
+      "title": "Holy Father ! hear my cry,"
+    },
+    {
+      "number": 589,
+      "title": "My Saviour, Thou hast offered rest,"
+    },
+    {
+      "number": 590,
+      "title": "I have given up all for Jesus,"
+    },
+    {
+      "number": 591,
+      "title": "My glorious Victor, Prince Divine,"
+    },
+    {
+      "number": 592,
+      "title": "Not my own ! but saved by Jesus,"
+    },
+    {
+      "number": 593,
+      "title": "Once it was the blessing, now it is the Lord,"
+    },
+    {
+      "number": 594,
+      "title": "I am glad I have heard of the Saviour's ,"
+    },
+    {
+      "number": 595,
+      "title": "Thy will, O Lord, not mine,"
+    },
+    {
+      "number": 596,
+      "title": "Anywhere, my Saviour, lead my willing feet,"
+    },
+    {
+      "number": 597,
+      "title": "Jesus, I my cross have taken,"
+    },
+    {
+      "number": 598,
+      "title": "It may not be on the mountain's height,"
+    },
+    {
+      "number": 599,
+      "title": "O blessed life ! the heart at rest,"
+    },
+    {
+      "number": 600,
+      "title": "Search me, O Lord ! and try this heart of mine,"
+    },
+    {
+      "number": 601,
+      "title": "All to Jesus I surrender,"
+    },
+    {
+      "number": 602,
+      "title": "True-hearted, whole-hearted, faithful and loyal,"
+    },
+    {
+      "number": 603,
+      "title": "I am Thine own; O Christ ! henceforth entirely Thine,"
+    },
+    {
+      "number": 604,
+      "title": "I love Thee, Lord; yet 'tis no love of mine,"
+    },
+    {
+      "number": 605,
+      "title": "Arise and follow Me,"
+    },
+    {
+      "number": 606,
+      "title": "Jesus, I have promised,"
+    },
+    {
+      "number": 607,
+      "title": "I am Thine, O Lord, I have heard Thy voice,"
+    },
+    {
+      "number": 608,
+      "title": "Take time to be holy, speak oft with thy Lord,"
+    },
+    {
+      "number": 609,
+      "title": "My heart is resting, O my God,"
+    },
+    {
+      "number": 610,
+      "title": "Must Jesus bear the cross alone,"
+    },
+    {
+      "number": 611,
+      "title": "When the heart, made pure, is the ,"
+    },
+    {
+      "number": 612,
+      "title": "Thrice-Blessed Spirit ! Giver of salvation,"
+    },
+    {
+      "number": 613,
+      "title": "My Saviour, oh, what glories shine,"
+    },
+    {
+      "number": 614,
+      "title": "When I came to Jesus, then my heart was sad,"
+    },
+    {
+      "number": 615,
+      "title": "Dying with Jesus, by death reckoned mine,"
+    },
+    {
+      "number": 616,
+      "title": "Take my life, and let it be ,"
+    },
+    {
+      "number": 617,
+      "title": "Christian, walk carefully: danger is near,"
+    },
+    {
+      "number": 618,
+      "title": "Yielded to God, my body, soul, and spirit,"
+    },
+    {
+      "number": 619,
+      "title": "On Thee my heart is resting,"
+    },
+    {
+      "number": 620,
+      "title": "It passeth knowledge, that dear love of Thine,"
+    },
+    {
+      "number": 621,
+      "title": "I gave My life for thee,"
+    },
+    {
+      "number": 622,
+      "title": "Try life was given for me,"
+    },
+    {
+      "number": 623,
+      "title": "Not I, but Christ, be honoured,"
+    },
+    {
+      "number": 624,
+      "title": "Oh, the bitter shame and sorrow,"
+    },
+    {
+      "number": 625,
+      "title": "Thou sweet beloved will of God,"
+    },
+    {
+      "number": 626,
+      "title": "Something every heart is loving,"
+    },
+    {
+      "number": 627,
+      "title": "Anywhere with Jesus I can safely go,"
+    },
+    {
+      "number": 628,
+      "title": "Abiding, oh, so wondrous sweet,"
+    },
+    {
+      "number": 629,
+      "title": "Precious Saviour, I will praise Thee,"
+    },
+    {
+      "number": 630,
+      "title": "Alas ! and did my Saviour bleed ,"
+    },
+    {
+      "number": 631,
+      "title": "There is a Light, a blessed Light,"
+    },
+    {
+      "number": 632,
+      "title": "More love to Thee, O Christ,"
+    },
+    {
+      "number": 633,
+      "title": "Love, that wilt not let me go,"
+    },
+    {
+      "number": 634,
+      "title": "Saviour ! Thy dying love,"
+    },
+    {
+      "number": 635,
+      "title": "Jesus ! I am resting, resting,"
+    },
+    {
+      "number": 636,
+      "title": "Help me, O Lord, the God of my salvation ,"
+    },
+    {
+      "number": 637,
+      "title": "My spirit, soul, and body,"
+    },
+    {
+      "number": 638,
+      "title": "Lord, for to-morrow and its needs,"
+    },
+    {
+      "number": 639,
+      "title": "Closer, Lord, to Thee I cling,"
+    },
+    {
+      "number": 640,
+      "title": "I would not ask for earthly store,"
+    },
+    {
+      "number": 641,
+      "title": "I am trusting Thee, Lord Jesus,"
+    },
+    {
+      "number": 642,
+      "title": "When we walk with the Lord,"
+    },
+    {
+      "number": 643,
+      "title": "Jesus redeemed and made me whole,"
+    },
+    {
+      "number": 644,
+      "title": "In the shadow of His wings,"
+    },
+    {
+      "number": 645,
+      "title": "I have learnt a heavenly secret,"
+    },
+    {
+      "number": 646,
+      "title": "Jesus, Beloved of my heart,"
+    },
+    {
+      "number": 647,
+      "title": "Oh, what fellowship; oh, what joy is mine,"
+    },
+    {
+      "number": 648,
+      "title": "The love that Jesus had for me,"
+    },
+    {
+      "number": 649,
+      "title": "I know I love Thee better, Lord,"
+    },
+    {
+      "number": 650,
+      "title": "Ring the bells of heaven ! there is joy to-day,"
+    },
+    {
+      "number": 651,
+      "title": "To the Cross of Christ I cling,"
+    },
+    {
+      "number": 652,
+      "title": "Like a river glorious is God's perfect peace,"
+    },
+    {
+      "number": 653,
+      "title": "For Thy goodness, O my Saviour,"
+    },
+    {
+      "number": 654,
+      "title": "Rejoice ! rejoice ! ye saints, rejoice,"
+    },
+    {
+      "number": 655,
+      "title": "God's almighty arms are round me,"
+    },
+    {
+      "number": 656,
+      "title": "O gentle, sweet, and tender Love ,"
+    },
+    {
+      "number": 657,
+      "title": "There comes to my heart one sweet strain,"
+    },
+    {
+      "number": 658,
+      "title": "Far away in the depths of my spirit to-night,"
+    },
+    {
+      "number": 659,
+      "title": "My Jesus, I love Thee, I know Thou art mine ,"
+    },
+    {
+      "number": 660,
+      "title": "When this passing world is done,"
+    },
+    {
+      "number": 661,
+      "title": "My times are in Thy hand ,"
+    },
+    {
+      "number": 662,
+      "title": "Gracious Spirit, Holy Ghost,"
+    },
+    {
+      "number": 663,
+      "title": "We bless Thee for Thy peace, O God,"
+    },
+    {
+      "number": 664,
+      "title": "Yes, for me, for me He careth,"
+    },
+    {
+      "number": 665,
+      "title": "Repeat the story o'er and o'er,"
+    },
+    {
+      "number": 666,
+      "title": "O peace divine and pure,"
+    },
+    {
+      "number": 667,
+      "title": "Saviour, teach me, day by day,"
+    },
+    {
+      "number": 668,
+      "title": "Resting on the faithfulness of Christ our Lord,"
+    },
+    {
+      "number": 669,
+      "title": "Ho, my comrades ! see the signal,"
+    },
+    {
+      "number": 670,
+      "title": "Onward, soldiers ! onward to-day,"
+    },
+    {
+      "number": 671,
+      "title": "Awake ! for the trumpet is sounding ,"
+    },
+    {
+      "number": 672,
+      "title": "Am I a soldier of the Cross,"
+    },
+    {
+      "number": 673,
+      "title": "Conquering now and still to conquer,"
+    },
+    {
+      "number": 674,
+      "title": "Oft in sorrow, oft in woe,"
+    },
+    {
+      "number": 675,
+      "title": "There's a royal banner given for display,"
+    },
+    {
+      "number": 676,
+      "title": "Gird on the sword and armour ,"
+    },
+    {
+      "number": 677,
+      "title": "Take courage, temperance workers,"
+    },
+    {
+      "number": 678,
+      "title": "A song, a song for water bright,"
+    },
+    {
+      "number": 679,
+      "title": "Jesus is calling ! Forth to the fray,"
+    },
+    {
+      "number": 680,
+      "title": "Stand up ! stand up for Jesus,"
+    },
+    {
+      "number": 681,
+      "title": "Faint, yet Dursuine.we press our way,"
+    },
+    {
+      "number": 682,
+      "title": "Encamped along the hills of light,"
+    },
+    {
+      "number": 683,
+      "title": "Awake, our souls ; away, our fears ,"
+    },
+    {
+      "number": 684,
+      "title": "We're soldiers of the King,"
+    },
+    {
+      "number": 685,
+      "title": "Firmly stand for God, in the world's mad strife,"
+    },
+    {
+      "number": 686,
+      "title": "Be ye strong in the Lord and the power of His might ,"
+    },
+    {
+      "number": 687,
+      "title": "Christian, seek not yet repose ,"
+    },
+    {
+      "number": 688,
+      "title": "Lo ! the day of God is breaking,"
+    },
+    {
+      "number": 689,
+      "title": "Hark ! a voice is calling : Who will go to-day,"
+    },
+    {
+      "number": 690,
+      "title": "Give thanks unto God who is able and willing,"
+    },
+    {
+      "number": 691,
+      "title": "What though th' accuser roar,"
+    },
+    {
+      "number": 692,
+      "title": "Trust on, trust on, believer,"
+    },
+    {
+      "number": 693,
+      "title": "Onward ! upward ! Christian soldier,"
+    },
+    {
+      "number": 694,
+      "title": "We're marching to Canaan with banner and song,"
+    },
+    {
+      "number": 695,
+      "title": "The Son of God goes forth to war,"
+    },
+    {
+      "number": 696,
+      "title": "Only an armour-bearer, firmly I stand,"
+    },
+    {
+      "number": 697,
+      "title": "Mine eyes have seen the glory of the,"
+    },
+    {
+      "number": 698,
+      "title": "Yield not to temptation, for yielding is sin,"
+    },
+    {
+      "number": 699,
+      "title": "O brother, life's journey beginning,"
+    },
+    {
+      "number": 700,
+      "title": "Hark ! the temperance bells are ringing"
+    },
+    {
+      "number": 701,
+      "title": "Down from the mountains a gay little stream,"
+    },
+    {
+      "number": 702,
+      "title": "Long in darkness we have waited,"
+    },
+    {
+      "number": 703,
+      "title": "Sound the battle-cry ! See ! the foe is nigh,"
+    },
+    {
+      "number": 704,
+      "title": "Christian, dost thou see them on the holy ground"
+    },
+    {
+      "number": 705,
+      "title": "Over hill and lofty mountain,"
+    },
+    {
+      "number": 706,
+      "title": "Onward, Christian soldiers ! marching as to war,"
+    },
+    {
+      "number": 707,
+      "title": "Standing by a purpose true,"
+    },
+    {
+      "number": 708,
+      "title": "We will not despair,"
+    },
+    {
+      "number": 709,
+      "title": "O troubled heart, be thou not afraid,"
+    },
+    {
+      "number": 710,
+      "title": "O weary heart, there is a Home,"
+    },
+    {
+      "number": 711,
+      "title": "What though clouds are hovering o'er me,"
+    },
+    {
+      "number": 712,
+      "title": "O child of God, wait patiently,"
+    },
+    {
+      "number": 713,
+      "title": "Be still, O heart ! why fear and tremble ,"
+    },
+    {
+      "number": 714,
+      "title": "O aching heart, with sorrow torn,"
+    },
+    {
+      "number": 715,
+      "title": "Hope on, hope on, O troubled heart ,"
+    },
+    {
+      "number": 716,
+      "title": "O troubled heart, there is a balm ,"
+    },
+    {
+      "number": 717,
+      "title": "Oh, weary pilgrim, lift your head,"
+    },
+    {
+      "number": 718,
+      "title": "My God, my Father, while I stray,"
+    },
+    {
+      "number": 719,
+      "title": "Come, ye disconsolate ! where'er ye languish,"
+    },
+    {
+      "number": 720,
+      "title": "Night has fallen on the city,"
+    },
+    {
+      "number": 721,
+      "title": "O eyes that are weary and hearts that are sore"
+    },
+    {
+      "number": 722,
+      "title": "How oft our souls are lifted up,"
+    },
+    {
+      "number": 723,
+      "title": "Sometimes a light surprises,"
+    },
+    {
+      "number": 724,
+      "title": "How dear to my heart, when the pathway is lonely,"
+    },
+    {
+      "number": 725,
+      "title": "Where'er my Father's hand may guide me,"
+    },
+    {
+      "number": 726,
+      "title": "Peace ! perfect peace ! in this dark world of sin,"
+    },
+    {
+      "number": 727,
+      "title": "Let not your heart be troubled ,"
+    },
+    {
+      "number": 728,
+      "title": "Weary of wandering long, my sore heart saith ,"
+    },
+    {
+      "number": 729,
+      "title": "We may not climb the heavenly steep:,"
+    },
+    {
+      "number": 730,
+      "title": "Calm me, my God, and keep me calm ,"
+    },
+    {
+      "number": 731,
+      "title": "Beyond our sight a city foursquare lieth,"
+    },
+    {
+      "number": 732,
+      "title": "Rest in the Lord, O weary, heavy-laden ,"
+    },
+    {
+      "number": 733,
+      "title": "Only a beam of sunshine ,"
+    },
+    {
+      "number": 734,
+      "title": "On the mountain's top appearing,"
+    },
+    {
+      "number": 735,
+      "title": "There is never a day so dreary,"
+    },
+    {
+      "number": 736,
+      "title": "When our heads are bowed with woe,"
+    },
+    {
+      "number": 737,
+      "title": "Quiet, Lord, my froward heart,Quiet,"
+    },
+    {
+      "number": 738,
+      "title": "Come unto Me, ye weary,"
+    },
+    {
+      "number": 739,
+      "title": "Thou art my great Physician,"
+    },
+    {
+      "number": 740,
+      "title": "Not now, but in the coming years,"
+    },
+    {
+      "number": 741,
+      "title": "Precious words like music stealing,"
+    },
+    {
+      "number": 742,
+      "title": "I see God's sun behind earth's clouds,"
+    },
+    {
+      "number": 743,
+      "title": "God holds the key of all unknown,"
+    },
+    {
+      "number": 744,
+      "title": "Mourner, wheresoe'er thou art,"
+    },
+    {
+      "number": 745,
+      "title": "When upon life's billows you are tempest tossed"
+    },
+    {
+      "number": 746,
+      "title": "Only a little while ,"
+    },
+    {
+      "number": 747,
+      "title": "The cross that He gave may be heavy,"
+    },
+    {
+      "number": 748,
+      "title": "Christians, wake, no longer sleep ,"
+    },
+    {
+      "number": 749,
+      "title": "Oh, where are the reapers that garner in,"
+    },
+    {
+      "number": 750,
+      "title": "Arise and away, ye reapers,"
+    },
+    {
+      "number": 751,
+      "title": "To the work ! to the work ! We are servants of God,"
+    },
+    {
+      "number": 752,
+      "title": "Hark! 'tis the shepherd's voice I hear,"
+    },
+    {
+      "number": 753,
+      "title": "Ho, reapers in the whitened harvest,"
+    },
+    {
+      "number": 754,
+      "title": "In the harvest field there is work to do"
+    },
+    {
+      "number": 755,
+      "title": "Have ye heard the song from the golden land ,"
+    },
+    {
+      "number": 756,
+      "title": "Behold, the Master now is calling,"
+    },
+    {
+      "number": 757,
+      "title": "Sowing in the morning, sowing seeds of kindness,"
+    },
+    {
+      "number": 758,
+      "title": "Leave not for to-morrow the work of to-day,"
+    },
+    {
+      "number": 759,
+      "title": "Sow in the morn thy seed,"
+    },
+    {
+      "number": 760,
+      "title": "Is thy cruse of comfort failing,"
+    },
+    {
+      "number": 761,
+      "title": "Ho ! reapers of life's harvest,"
+    },
+    {
+      "number": 762,
+      "title": "Jesus calls us o'er the tumult,"
+    },
+    {
+      "number": 763,
+      "title": "Lift up your eyes to the fields that are whitening ,"
+    },
+    {
+      "number": 764,
+      "title": "Are you sitting idle ? Still there's work to do,"
+    },
+    {
+      "number": 765,
+      "title": "Let us with a gladsome mind,"
+    },
+    {
+      "number": 766,
+      "title": "In the early morning, verdant fields adorning,"
+    },
+    {
+      "number": 767,
+      "title": "Arise and shine! thy light is come,"
+    },
+    {
+      "number": 768,
+      "title": "Oh, scatter seeds of loving deeds,"
+    },
+    {
+      "number": 769,
+      "title": "Sowing to the Spirit, sowing day by day,"
+    },
+    {
+      "number": 770,
+      "title": "Bear the cup of loving service,"
+    },
+    {
+      "number": 771,
+      "title": "Cast thy bread upon the waters,"
+    },
+    {
+      "number": 772,
+      "title": "Throw out the Life-Line across the dark wave,"
+    },
+    {
+      "number": 773,
+      "title": "OH, the precious love of Jesus,"
+    },
+    {
+      "number": 774,
+      "title": "One little hour for watching with the Master,"
+    },
+    {
+      "number": 775,
+      "title": "Oh, list to the voice of the prophet of old,"
+    },
+    {
+      "number": 776,
+      "title": "Where is my wandering boy tonight,"
+    },
+    {
+      "number": 777,
+      "title": "Go bury thy sorrow, the world hath its share,"
+    },
+    {
+      "number": 778,
+      "title": "Work, for the night is coming,"
+    },
+    {
+      "number": 779,
+      "title": "Gather them in ! for there yet is room,"
+    },
+    {
+      "number": 780,
+      "title": "Would we be joyful in the Lord ,"
+    },
+    {
+      "number": 781,
+      "title": "Here below, on life's rough billows,"
+    },
+    {
+      "number": 782,
+      "title": "Who will man the life-boat ? who the storm will brave,"
+    },
+    {
+      "number": 783,
+      "title": "The walls of Jericho were strong,"
+    },
+    {
+      "number": 784,
+      "title": "Who, who will go to bind the broken heart,"
+    },
+    {
+      "number": 785,
+      "title": "Dismiss me not Thy service, Lord,"
+    },
+    {
+      "number": 786,
+      "title": "Lord, speak to me, that I may speak,"
+    },
+    {
+      "number": 787,
+      "title": "I am thinking to-day of that beautiful land ,"
+    },
+    {
+      "number": 788,
+      "title": "Are you shining for Jesus, my brother,"
+    },
+    {
+      "number": 789,
+      "title": "Must I go-----and empty-handed ,"
+    },
+    {
+      "number": 790,
+      "title": "Bear the cross for Jesus, bear it every day,"
+    },
+    {
+      "number": 791,
+      "title": "When Jesus comes to reward His servants,"
+    },
+    {
+      "number": 792,
+      "title": "Who is on the Lord's side ? who will serve the King,"
+    },
+    {
+      "number": 793,
+      "title": "Arise, young men, arise ! ,"
+    },
+    {
+      "number": 794,
+      "title": "Speak kindly ! for our days are all too few ,"
+    },
+    {
+      "number": 795,
+      "title": "Do you fear the foe will in the conflict win,"
+    },
+    {
+      "number": 796,
+      "title": "If in the valley where the bright waters flow"
+    },
+    {
+      "number": 797,
+      "title": "Only a little word, softly and kindly,"
+    },
+    {
+      "number": 798,
+      "title": "Fading away like the stars of the morning,"
+    },
+    {
+      "number": 799,
+      "title": "Work, for time is flying,"
+    },
+    {
+      "number": 800,
+      "title": "My Father, this I ask of Thee —,"
+    },
+    {
+      "number": 801,
+      "title": "Have you had a kindness shown ?,"
+    },
+    {
+      "number": 802,
+      "title": "There are lonely hearts to cherish,"
+    },
+    {
+      "number": 803,
+      "title": "Sound the alarm ! Let the watchman cry ! —,"
+    },
+    {
+      "number": 804,
+      "title": "Trusting in the Lord thy God,"
+    },
+    {
+      "number": 805,
+      "title": "Brightly beams our Father's mercy,"
+    },
+    {
+      "number": 806,
+      "title": "Some have crossed the swelling flood,"
+    },
+    {
+      "number": 807,
+      "title": "Hark ! 'tis the watchman's cry,"
+    },
+    {
+      "number": 808,
+      "title": "There is joy in the service of Jesus,"
+    },
+    {
+      "number": 809,
+      "title": "Labourers for Christ, arise,"
+    },
+    {
+      "number": 810,
+      "title": "Awake ! awake ! the Master now is calling us,"
+    },
+    {
+      "number": 811,
+      "title": "Fear not ! God is thy shield,"
+    },
+    {
+      "number": 812,
+      "title": "Young men in Christ, arise,"
+    },
+    {
+      "number": 813,
+      "title": "Hark the voice of Jesus crying —,"
+    },
+    {
+      "number": 814,
+      "title": "Rescue the perishing, care for the dying,"
+    },
+    {
+      "number": 815,
+      "title": "Go, labour on ; spend and be spent —,"
+    },
+    {
+      "number": 816,
+      "title": "Speak gently, speak gently, oh grieve not again,"
+    },
+    {
+      "number": 817,
+      "title": "Seeking the lost, yes, kindly entreating,"
+    },
+    {
+      "number": 818,
+      "title": "Not now, my child ! — a little more rough tossing,"
+    },
+    {
+      "number": 819,
+      "title": "There's a city that looks o'er the valley of death,"
+    },
+    {
+      "number": 820,
+      "title": "Rescue the souls that perish,"
+    },
+    {
+      "number": 821,
+      "title": "Sing on, ye joyful pilgrims,"
+    },
+    {
+      "number": 822,
+      "title": "With joy I draw from out God's well,"
+    },
+    {
+      "number": 823,
+      "title": "Come, ye that love the Lord,"
+    },
+    {
+      "number": 824,
+      "title": "Along the sandy desert,"
+    },
+    {
+      "number": 825,
+      "title": "There are shadows in the valley,"
+    },
+    {
+      "number": 826,
+      "title": "I'm a pilgrim and a stranger,"
+    },
+    {
+      "number": 827,
+      "title": "I'M a pilgrim, and I'm a stranger,"
+    },
+    {
+      "number": 828,
+      "title": "Travelling to the better land,"
+    },
+    {
+      "number": 829,
+      "title": "Oppressed by noonday's scorching heat,"
+    },
+    {
+      "number": 830,
+      "title": "Light after darkness, gain after loss,"
+    },
+    {
+      "number": 831,
+      "title": "Leader of faithful souls, and Guide,"
+    },
+    {
+      "number": 832,
+      "title": "Let us sing a song that will cheer us by the way —,"
+    },
+    {
+      "number": 833,
+      "title": "We are pilgrims looking home,"
+    },
+    {
+      "number": 834,
+      "title": "Press on, press on, O pilgrim,"
+    },
+    {
+      "number": 835,
+      "title": "Spring up, O well of blessing,"
+    },
+    {
+      "number": 836,
+      "title": "Simply trusting every day,"
+    },
+    {
+      "number": 837,
+      "title": "Forward ! be our watchword,"
+    },
+    {
+      "number": 838,
+      "title": "Children of the heavenly King,"
+    },
+    {
+      "number": 839,
+      "title": "Only to know that the path I tread,"
+    },
+    {
+      "number": 840,
+      "title": "Twill not be long — our journey here,"
+    },
+    {
+      "number": 841,
+      "title": "Tis the promise of God full salvation to give ,"
+    },
+    {
+      "number": 842,
+      "title": "We walk by faith, . . . and oh, how sweet . . .,"
+    },
+    {
+      "number": 843,
+      "title": "Oh, shall I be among that throng,"
+    },
+    {
+      "number": 844,
+      "title": "I could not do without Thee,"
+    },
+    {
+      "number": 845,
+      "title": "Whom have I, Lord, in heaven but Thee?,"
+    },
+    {
+      "number": 846,
+      "title": "A long time I wandered in darkness and sin"
+    },
+    {
+      "number": 847,
+      "title": "Twas Jesus, my Saviour, who died on the tree,"
+    },
+    {
+      "number": 848,
+      "title": "Tis the grandest theme through the ages rung,"
+    },
+    {
+      "number": 849,
+      "title": "I am not skilled to understand,"
+    },
+    {
+      "number": 850,
+      "title": "I came a wanderer, and alone,"
+    },
+    {
+      "number": 851,
+      "title": "We have a firm foundation,"
+    },
+    {
+      "number": 852,
+      "title": "Loved with everlasting love,"
+    },
+    {
+      "number": 853,
+      "title": "O Christ, in Thee my soul hath found,"
+    },
+    {
+      "number": 854,
+      "title": "The blessed Redeemer has found me,"
+    },
+    {
+      "number": 855,
+      "title": "I hear the Saviour say,"
+    },
+    {
+      "number": 856,
+      "title": "There's a wonderful story I've heard long ago,"
+    },
+    {
+      "number": 857,
+      "title": "I know not why God's wondrous grace,"
+    },
+    {
+      "number": 858,
+      "title": "In Christ is love abounding,"
+    },
+    {
+      "number": 859,
+      "title": "Nearer the cross ! my heart can say"
+    },
+    {
+      "number": 860,
+      "title": "I know Thy hand upholdeth me,"
+    },
+    {
+      "number": 861,
+      "title": "Though I my Saviour may not see,"
+    },
+    {
+      "number": 862,
+      "title": "I wandered in the shades of night,"
+    },
+    {
+      "number": 863,
+      "title": "I looked to Jesus in my sin,"
+    },
+    {
+      "number": 864,
+      "title": "I am redeemed, oh, praise the Lord ,"
+    },
+    {
+      "number": 865,
+      "title": "Have you on the Lord believed ?,"
+    },
+    {
+      "number": 866,
+      "title": "O happy day, that fixed my choice,"
+    },
+    {
+      "number": 867,
+      "title": "I believed in God's wonderful mercy and grace,"
+    },
+    {
+      "number": 868,
+      "title": "All my doubts I give to Jesus,"
+    },
+    {
+      "number": 869,
+      "title": "Oh, precious heavenly knowledge,"
+    },
+    {
+      "number": 870,
+      "title": "I lay my sins on Jesus,"
+    },
+    {
+      "number": 871,
+      "title": "I've found a Friend; oh, such a Friend !,"
+    },
+    {
+      "number": 872,
+      "title": "There is sunshine in my soul to-day,"
+    },
+    {
+      "number": 873,
+      "title": "Blessed assurance — Jesus is mine,"
+    },
+    {
+      "number": 874,
+      "title": "What can wash away my stain ?,"
+    },
+    {
+      "number": 875,
+      "title": "I will sing the wondrous story,"
+    },
+    {
+      "number": 876,
+      "title": "It came to me one precious day,"
+    },
+    {
+      "number": 877,
+      "title": "Standing on the promises of Christ my King,"
+    },
+    {
+      "number": 878,
+      "title": "How sweet, my Saviour, to repose,"
+    },
+    {
+      "number": 879,
+      "title": "Will your anchor hold in the storms of life?,"
+    },
+    {
+      "number": 880,
+      "title": "In ancient days, when Israel's host,"
+    },
+    {
+      "number": 881,
+      "title": "Now, in a song of grateful praise,"
+    },
+    {
+      "number": 882,
+      "title": "I hear the words of love,"
+    },
+    {
+      "number": 883,
+      "title": "I'm not ashamed to own my Lord,"
+    },
+    {
+      "number": 884,
+      "title": "Till I learned to love Thy name,"
+    },
+    {
+      "number": 885,
+      "title": "Life wears a different face to me,"
+    },
+    {
+      "number": 886,
+      "title": "I've found a joy in sorrow,"
+    },
+    {
+      "number": 887,
+      "title": "I am walking on the waves !,"
+    },
+    {
+      "number": 888,
+      "title": "I will tell the precious story,"
+    },
+    {
+      "number": 889,
+      "title": "Oh, how happy are they above !,"
+    },
+    {
+      "number": 890,
+      "title": "I know that Jesus ever lives,"
+    },
+    {
+      "number": 891,
+      "title": "Hallelujah ! Jesus saves me ,"
+    },
+    {
+      "number": 892,
+      "title": "I know that my Redeemer lives,"
+    },
+    {
+      "number": 893,
+      "title": "Majestic sweetness sits enthroned,"
+    },
+    {
+      "number": 894,
+      "title": "Amazing grace ! how sweet the sound,"
+    },
+    {
+      "number": 895,
+      "title": "Far away my steps had wandered"
+    },
+    {
+      "number": 896,
+      "title": "I will sing of my Redeemer,"
+    },
+    {
+      "number": 897,
+      "title": "I once was a stranger to grace and to God ,"
+    },
+    {
+      "number": 898,
+      "title": "O brother, have you told how the Lord forgave ?,"
+    },
+    {
+      "number": 899,
+      "title": "I will praise the Lord with heart and voice,"
+    },
+    {
+      "number": 900,
+      "title": "Jesus, my All, to heaven is gone,"
+    },
+    {
+      "number": 901,
+      "title": "When peace, like a river, attendeth my way,"
+    },
+    {
+      "number": 902,
+      "title": "My hope is built on nothing less,"
+    },
+    {
+      "number": 903,
+      "title": "Drawing near with full assurance,"
+    },
+    {
+      "number": 904,
+      "title": "There's not a friend like the lowly,"
+    },
+    {
+      "number": 905,
+      "title": "Jesus ! and shall it ever be,"
+    },
+    {
+      "number": 906,
+      "title": "I was once far away from the Saviour,"
+    },
+    {
+      "number": 907,
+      "title": "Give me the wings of faith to rise,"
+    },
+    {
+      "number": 908,
+      "title": "Beautiful valley of Eden,"
+    },
+    {
+      "number": 909,
+      "title": "When I shall wake in that fair morn of morns,"
+    },
+    {
+      "number": 910,
+      "title": "Oh for the peace that floweth as a river,"
+    },
+    {
+      "number": 911,
+      "title": "Gliding o'er life's fitful waters,"
+    },
+    {
+      "number": 912,
+      "title": "Shall we all meet at home in the morning,"
+    },
+    {
+      "number": 913,
+      "title": "Shall we meet beyond the river,"
+    },
+    {
+      "number": 914,
+      "title": "Oh to be over yonder,"
+    },
+    {
+      "number": 915,
+      "title": "In robes made white through Jesus' blood,"
+    },
+    {
+      "number": 916,
+      "title": "Only a few more years,"
+    },
+    {
+      "number": 917,
+      "title": "For ever with the Lord !,"
+    },
+    {
+      "number": 918,
+      "title": "For thee, O dear, dear country,"
+    },
+    {
+      "number": 919,
+      "title": "Oh, glorious hope of perfect love,"
+    },
+    {
+      "number": 920,
+      "title": "Land of rest, for thee I sigh ,"
+    },
+    {
+      "number": 921,
+      "title": "I sail . . in the light . . . that shines . .,"
+    },
+    {
+      "number": 922,
+      "title": "The home beyond the shadows,"
+    },
+    {
+      "number": 923,
+      "title": "We speak of the land of the blest,"
+    },
+    {
+      "number": 924,
+      "title": "There is a home eternal,"
+    },
+    {
+      "number": 925,
+      "title": "We would see Jesus — for the shadows lengthen,"
+    },
+    {
+      "number": 926,
+      "title": "I would not live alway : I ask not to stay ,"
+    },
+    {
+      "number": 927,
+      "title": "After the darkest hour,"
+    },
+    {
+      "number": 928,
+      "title": "We are march ...ing to a city,"
+    },
+    {
+      "number": 929,
+      "title": "Tis only a little way on to my home,"
+    },
+    {
+      "number": 930,
+      "title": "Far away beyond the shadows"
+    },
+    {
+      "number": 931,
+      "title": "Beyond the smiling and the weeping,"
+    },
+    {
+      "number": 932,
+      "title": "Blessed hope that in Jesus is given,"
+    },
+    {
+      "number": 933,
+      "title": "Just beyond the silent river,"
+    },
+    {
+      "number": 934,
+      "title": "I hear a song, a song so sweet,"
+    },
+    {
+      "number": 935,
+      "title": "Oh, for a song, a fair new song,"
+    },
+    {
+      "number": 936,
+      "title": "We shall meet beyond the river,"
+    },
+    {
+      "number": 937,
+      "title": "They tell me of a land so fair,"
+    },
+    {
+      "number": 938,
+      "title": "Land ahead ! its fruits are waving ,"
+    },
+    {
+      "number": 939,
+      "title": "Soon will come the setting sun,"
+    },
+    {
+      "number": 940,
+      "title": "There is an hour of peaceful rest,"
+    },
+    {
+      "number": 941,
+      "title": "There is a land beyond the stars,"
+    },
+    {
+      "number": 942,
+      "title": "Oh, think of the Home over there,"
+    },
+    {
+      "number": 943,
+      "title": "What will it matter by and by,"
+    },
+    {
+      "number": 944,
+      "title": "I've reached the land of corn and wine,"
+    },
+    {
+      "number": 945,
+      "title": "When the mists have rolled in splendour,"
+    },
+    {
+      "number": 946,
+      "title": "My Father is rich in houses and lands,"
+    },
+    {
+      "number": 947,
+      "title": "Only a little while sowing and reaping,"
+    },
+    {
+      "number": 948,
+      "title": "Speeding away o'er the river of time,"
+    },
+    {
+      "number": 949,
+      "title": "When all my labours and trials are o'er,"
+    },
+    {
+      "number": 950,
+      "title": "There is a calm, beyond life's fitful fever,"
+    },
+    {
+      "number": 951,
+      "title": "Still, still with Thee, when purple morning breaketh,"
+    },
+    {
+      "number": 952,
+      "title": "A little while, and we shall be,"
+    },
+    {
+      "number": 953,
+      "title": "Some day, but when I cannot tell,"
+    },
+    {
+      "number": 954,
+      "title": "Beyond the stars that brightly gleam,"
+    },
+    {
+      "number": 955,
+      "title": "O'er the cold and chilly blast,"
+    },
+    {
+      "number": 956,
+      "title": "After the mist and shadow, after the,"
+    },
+    {
+      "number": 957,
+      "title": "Beyond the light of setting suns,"
+    },
+    {
+      "number": 958,
+      "title": "Sometimes I hear strange music,"
+    },
+    {
+      "number": 959,
+      "title": "Only a look from my Saviour,"
+    },
+    {
+      "number": 960,
+      "title": "Sitting by the gateway of a palace fair,"
+    },
+    {
+      "number": 961,
+      "title": "With friends on earth we meet in gladness,"
+    },
+    {
+      "number": 962,
+      "title": "Will you meet me at the fountain,"
+    },
+    {
+      "number": 963,
+      "title": "There may be stormy days,"
+    },
+    {
+      "number": 964,
+      "title": "There's a land that is fairer than day,"
+    },
+    {
+      "number": 965,
+      "title": "When our ships have crossed the ocean,"
+    },
+    {
+      "number": 966,
+      "title": "We shall stand before the King,"
+    },
+    {
+      "number": 967,
+      "title": "When my life-work is ended, and I cross the swelling tide,"
+    },
+    {
+      "number": 968,
+      "title": "By and by we shall know Jesus,"
+    },
+    {
+      "number": 969,
+      "title": "Tis a goodly pleasant land that we pilgrims journey through,"
+    },
+    {
+      "number": 970,
+      "title": "No longer we'll wander in darkness and night,"
+    },
+    {
+      "number": 971,
+      "title": "Far, far beyond the storms that gather,"
+    },
+    {
+      "number": 972,
+      "title": "There is a land that lies afar,"
+    },
+    {
+      "number": 973,
+      "title": "On Jordan's stormy banks I stand,"
+    },
+    {
+      "number": 974,
+      "title": "Oh, blessed home where those who meet,"
+    },
+    {
+      "number": 975,
+      "title": "The sands of time are sinking,"
+    },
+    {
+      "number": 976,
+      "title": "My heart's in the Home-land, far, far o'er the tide,"
+    },
+    {
+      "number": 977,
+      "title": "The weary hours like shadows come and go,"
+    },
+    {
+      "number": 978,
+      "title": "Some day the silver cord will break,"
+    },
+    {
+      "number": 979,
+      "title": "Oh, the music rolling onward,"
+    },
+    {
+      "number": 980,
+      "title": "I know not the hour when my Lord will come,"
+    },
+    {
+      "number": 981,
+      "title": "There is a land mine eye hath seen,"
+    },
+    {
+      "number": 982,
+      "title": "I am far frae my hame,"
+    },
+    {
+      "number": 983,
+      "title": "When the trumpet of the Lord shall,"
+    },
+    {
+      "number": 984,
+      "title": "There is a land, a sunny land,"
+    },
+    {
+      "number": 985,
+      "title": "Beyond the sea, . . . life's boundless sea, . . . ,"
+    },
+    {
+      "number": 986,
+      "title": "Out on the ocean all boundless we ride,"
+    },
+    {
+      "number": 987,
+      "title": "One sweetly solemn thought,"
+    },
+    {
+      "number": 988,
+      "title": "Over the river they call me,"
+    },
+    {
+      "number": 989,
+      "title": "There is a Paradise of rest,"
+    },
+    {
+      "number": 990,
+      "title": "Brief life is here our portion,"
+    },
+    {
+      "number": 991,
+      "title": "I love to think of the heavenly land,"
+    },
+    {
+      "number": 992,
+      "title": "Steer our bark away to the Homeland,"
+    },
+    {
+      "number": 993,
+      "title": "In the land where the bright ones are gathered,"
+    },
+    {
+      "number": 994,
+      "title": "Yes, we'll meet again in the morning,"
+    },
+    {
+      "number": 995,
+      "title": "There's a beautiful land that no mortal hath seen,"
+    },
+    {
+      "number": 996,
+      "title": "Climbing up the steeps of glory,"
+    },
+    {
+      "number": 997,
+      "title": "Oh, world of joy untold,"
+    },
+    {
+      "number": 998,
+      "title": "When we gather at last over Jordan,"
+    },
+    {
+      "number": 999,
+      "title": "Hark ! hark ! the song the ransomed sing,"
+    },
+    {
+      "number": 1000,
+      "title": "Shall we gather at the river,"
+    },
+    {
+      "number": 1001,
+      "title": "We shall reach the summer land"
+    },
+    {
+      "number": 1002,
+      "title": "Songs of gladness — never sadness —,"
+    },
+    {
+      "number": 1003,
+      "title": "Who are these, whose songs are sounding,"
+    },
+    {
+      "number": 1004,
+      "title": "Come, let us join our friends above,"
+    },
+    {
+      "number": 1005,
+      "title": "In the fadeless springtime, on the heavenly shore"
+    },
+    {
+      "number": 1006,
+      "title": "Meet me there ! oh, meet me there ,"
+    },
+    {
+      "number": 1007,
+      "title": "Well you meet me in the morning,"
+    },
+    {
+      "number": 1008,
+      "title": "I am waiting for the Master,"
+    },
+    {
+      "number": 1009,
+      "title": "Where the faded flower shall freshen,"
+    },
+    {
+      "number": 1010,
+      "title": "Jerusalem, my happy home,"
+    },
+    {
+      "number": 1011,
+      "title": "We know there's a bright and a glorious home,"
+    },
+    {
+      "number": 1012,
+      "title": "In the land of fadeless day,"
+    },
+    {
+      "number": 1013,
+      "title": "Beckoning hands at the gateway tonight,"
+    },
+    {
+      "number": 1014,
+      "title": "I saw a way-worn traveller,"
+    },
+    {
+      "number": 1015,
+      "title": "O Banner of Jesus, in triumph advancing,"
+    },
+    {
+      "number": 1016,
+      "title": "There is a land of pure delight,"
+    },
+    {
+      "number": 1017,
+      "title": "Over the river faces I see,"
+    },
+    {
+      "number": 1018,
+      "title": "O Homeland! O Homeland! no lonely,"
+    },
+    {
+      "number": 1019,
+      "title": "There's a land of life and glory,"
+    },
+    {
+      "number": 1020,
+      "title": "High in yonder heavenly courts the ransomed sing,"
+    },
+    {
+      "number": 1021,
+      "title": "Who, who are these beside the chilly wave,"
+    },
+    {
+      "number": 1022,
+      "title": "Oh, the peaceful resting land,"
+    },
+    {
+      "number": 1023,
+      "title": "With harps and with vials there stand a great throng,"
+    },
+    {
+      "number": 1024,
+      "title": "Ten thousand times ten thousand,"
+    },
+    {
+      "number": 1025,
+      "title": "Out of the shadow-land, into the sunshine,"
+    },
+    {
+      "number": 1026,
+      "title": "There'll be no dark valley when Jesus comes,"
+    },
+    {
+      "number": 1027,
+      "title": "The tide is flowing out, is flowing out,"
+    },
+    {
+      "number": 1028,
+      "title": "On the Resurrection morning,"
+    },
+    {
+      "number": 1029,
+      "title": "Only waiting till the shadows,"
+    },
+    {
+      "number": 1030,
+      "title": "Soon shall we see the glorious morning ,"
+    },
+    {
+      "number": 1031,
+      "title": "One by one we cross the river,"
+    },
+    {
+      "number": 1032,
+      "title": "Pray, brethren, pray !,"
+    },
+    {
+      "number": 1033,
+      "title": "When for me the sunlight gleams,"
+    },
+    {
+      "number": 1034,
+      "title": "Grand is the song of the Easter morn,"
+    },
+    {
+      "number": 1035,
+      "title": "Why should we start, and fear to die ,"
+    },
+    {
+      "number": 1036,
+      "title": "Asleep in Jesus ! blessed sleep ,"
+    },
+    {
+      "number": 1037,
+      "title": "We shall sleep, but not for ever,"
+    },
+    {
+      "number": 1038,
+      "title": "I must walk through the valley of the shadow,"
+    },
+    {
+      "number": 1039,
+      "title": "Will there be light at eventide,"
+    },
+    {
+      "number": 1040,
+      "title": "Thou art gone to the grave, but we ,"
+    },
+    {
+      "number": 1041,
+      "title": "Sleep on, beloved, sleep, and take thy rest ,"
+    },
+    {
+      "number": 1042,
+      "title": "It is not time that flies, 'tis we, 'tis we are flying ,"
+    },
+    {
+      "number": 1043,
+      "title": "Oh, the clanging bells of Time ,"
+    },
+    {
+      "number": 1044,
+      "title": "As shadows cast by cloud and sun,"
+    },
+    {
+      "number": 1045,
+      "title": "Fade, fade, each earthly joy; Jesus is mine,"
+    },
+    {
+      "number": 1046,
+      "title": "Days and moments quickly flying,"
+    },
+    {
+      "number": 1047,
+      "title": "While, with ceaseless course, the sun,"
+    },
+    {
+      "number": 1048,
+      "title": "Come, Thou Fount of every blessing,"
+    },
+    {
+      "number": 1049,
+      "title": "Bless, O Lord, the opening year,"
+    },
+    {
+      "number": 1050,
+      "title": "For Thy mercy and Thy grace,"
+    },
+    {
+      "number": 1051,
+      "title": "All, all for Thee ! Dear Saviour, may this watchword,"
+    },
+    {
+      "number": 1052,
+      "title": "A few more years shall roll,"
+    },
+    {
+      "number": 1053,
+      "title": "We plough the fields, and scatter,"
+    },
+    {
+      "number": 1054,
+      "title": "Some are sowing their seed in the dawn-light fair,"
+    },
+    {
+      "number": 1055,
+      "title": "Come, ye thankful people, come,"
+    },
+    {
+      "number": 1056,
+      "title": "With songs and honours sounding loud,"
+    },
+    {
+      "number": 1057,
+      "title": "Sowing the seed by the dawn-light fair,"
+    },
+    {
+      "number": 1058,
+      "title": "We praise Thee, O Lord, for the bountiful harvest,"
+    },
+    {
+      "number": 1059,
+      "title": "Sing to the Lord of harvest,"
+    },
+    {
+      "number": 1060,
+      "title": "He sendeth the sunshine and rain,"
+    },
+    {
+      "number": 1061,
+      "title": "Eternal Father ! strong to save,"
+    },
+    {
+      "number": 1062,
+      "title": "Great Ruler of the land and sea,"
+    },
+    {
+      "number": 1063,
+      "title": "Light in the darkness, sailor, day is at hand,"
+    },
+    {
+      "number": 1064,
+      "title": "Star of peace ! to wanderers weary,"
+    },
+    {
+      "number": 1065,
+      "title": "Fifrce and wild the storm is raging,"
+    },
+    {
+      "number": 1066,
+      "title": "Coming, coming, yes, they are,"
+    },
+    {
+      "number": 1067,
+      "title": "God of mercy ! God of grace ,"
+    },
+    {
+      "number": 1068,
+      "title": "O'er the gloomy hills of darkness,"
+    },
+    {
+      "number": 1069,
+      "title": "Speed Thy servants, Saviour, speed them,"
+    },
+    {
+      "number": 1070,
+      "title": "From Greenland's icy mountains,"
+    },
+    {
+      "number": 1071,
+      "title": "The morning light is breaking ,"
+    },
+    {
+      "number": 1072,
+      "title": "Speed away ! speed away on your mission of light,"
+    },
+    {
+      "number": 1073,
+      "title": "Tell it out among the nations that the Lord is King ,"
+    },
+    {
+      "number": 1074,
+      "title": "Eternal Father, Thou hast said,"
+    },
+    {
+      "number": 1075,
+      "title": "Ye Christian heralds, go proclaim,"
+    },
+    {
+      "number": 1076,
+      "title": "O Church of Christ, behold at last,"
+    },
+    {
+      "number": 1077,
+      "title": "Going forth at Christ's command,"
+    },
+    {
+      "number": 1078,
+      "title": "Tell the whole wide world of Jesus,"
+    },
+    {
+      "number": 1079,
+      "title": "We have heard the joyful sound,"
+    },
+    {
+      "number": 1080,
+      "title": "Sowing the precious seed in the early dawn of morning,"
+    },
+    {
+      "number": 1081,
+      "title": "Hear the everlasting song,"
+    },
+    {
+      "number": 1082,
+      "title": "There's a call comes ringing o'er the restless wave,"
+    },
+    {
+      "number": 1083,
+      "title": "Great Jehovah, mighty Lord,"
+    },
+    {
+      "number": 1084,
+      "title": "Jesus shall reign where'er the sun,"
+    },
+    {
+      "number": 1085,
+      "title": "Send the Light, oh, send it quickly,"
+    },
+    {
+      "number": 1086,
+      "title": "Far and near the fields are teeming,"
+    },
+    {
+      "number": 1087,
+      "title": "Hasten, Lord, the glorious time,"
+    },
+    {
+      "number": 1088,
+      "title": "Assembled at Thy great command,"
+    },
+    {
+      "number": 1089,
+      "title": "Lift up thine eyes, O watchman,"
+    },
+    {
+      "number": 1090,
+      "title": "Far, far away in heathen darkness dwelling,"
+    },
+    {
+      "number": 1091,
+      "title": "We coLie to-day from near and far,"
+    },
+    {
+      "number": 1092,
+      "title": "Keep step with the Master, whatever betide,"
+    },
+    {
+      "number": 1093,
+      "title": "There is light above, there are smiles of love,"
+    },
+    {
+      "number": 1094,
+      "title": "A Christian band from far and near,"
+    },
+    {
+      "number": 1095,
+      "title": "For Christ is our Endeavour,"
+    },
+    {
+      "number": 1096,
+      "title": "For Christ and the Church let our voices ring,"
+    },
+    {
+      "number": 1097,
+      "title": "Army of Endeavour, hear the trumpet call,"
+    },
+    {
+      "number": 1098,
+      "title": "On, march on, O Army of Endeav'rers,"
+    },
+    {
+      "number": 1099,
+      "title": "Walking in the sunshine, beautiful and bright,,"
+    },
+    {
+      "number": 1100,
+      "title": "Christian soldiers all, hear our,"
+    },
+    {
+      "number": 1101,
+      "title": "Whatever you do, wherever you go,"
+    },
+    {
+      "number": 1102,
+      "title": "From yonder western plain,"
+    },
+    {
+      "number": 1103,
+      "title": "Onward, O Junior Endeav'rers,"
+    },
+    {
+      "number": 1104,
+      "title": "The vows of God are on you, ye Christian youth, arise ,"
+    },
+    {
+      "number": 1105,
+      "title": "Let the light of love shine clear,"
+    },
+    {
+      "number": 1106,
+      "title": "Oh, help me tell the story of Christ my Lord and King,"
+    },
+    {
+      "number": 1107,
+      "title": "In a world where sorrow ever will be known,"
+    },
+    {
+      "number": 1108,
+      "title": "With cheerful songs and hymns of praise,"
+    },
+    {
+      "number": 1109,
+      "title": "Oh, let us all endeavour, with all our heart and might,"
+    },
+    {
+      "number": 1110,
+      "title": "Our land for Christ we sing ,"
+    },
+    {
+      "number": 1111,
+      "title": "Now just a word for dearest Friend so true,"
+    },
+    {
+      "number": 1112,
+      "title": "Let us work and pray together,"
+    },
+    {
+      "number": 1113,
+      "title": "Praise ye the Lord ! lift up the voice,"
+    },
+    {
+      "number": 1114,
+      "title": "Our willing service, Lord, to Thee,"
+    },
+    {
+      "number": 1115,
+      "title": "The call of God is sounding clear,"
+    },
+    {
+      "number": 1116,
+      "title": "Go on your way rejoicing, ye children of the King ,"
+    },
+    {
+      "number": 1117,
+      "title": "Are we walking, daily walking, as the children of the light,"
+    },
+    {
+      "number": 1118,
+      "title": "Lonely hearts to comfort, weary lives to cheer — ,"
+    },
+    {
+      "number": 1119,
+      "title": "For Christ and the Church we stand, . .,"
+    },
+    {
+      "number": 1120,
+      "title": "The prize is set before us,"
+    },
+    {
+      "number": 1121,
+      "title": "A little pilgrim on life's way,"
+    },
+    {
+      "number": 1122,
+      "title": "We're banded together in Christian Endeavour,"
+    },
+    {
+      "number": 1123,
+      "title": "Our Junior Band is marching on,"
+    },
+    {
+      "number": 1124,
+      "title": "Shining for Jesus everywhere I go ,"
+    },
+    {
+      "number": 1125,
+      "title": "O Christ, I will endeavour,"
+    },
+    {
+      "number": 1126,
+      "title": "We meet again with hearts aflame,"
+    },
+    {
+      "number": 1127,
+      "title": "Joy-bells ringing, children singing,"
+    },
+    {
+      "number": 1128,
+      "title": "Go thou in life's fair morning,"
+    },
+    {
+      "number": 1129,
+      "title": "Jesus wants me for a sunbeam,"
+    },
+    {
+      "number": 1130,
+      "title": "There's a Friend for little children,"
+    },
+    {
+      "number": 1131,
+      "title": "Tell me the Old, Old Story,"
+    },
+    {
+      "number": 1132,
+      "title": "Little children may be heralds of the great salvation,"
+    },
+    {
+      "number": 1133,
+      "title": "Never lose the golden rule, keep it still in view,"
+    },
+    {
+      "number": 1134,
+      "title": "There is a green hill far away,"
+    },
+    {
+      "number": 1135,
+      "title": "How can we forget Him, our blessed Redeemer ,"
+    },
+    {
+      "number": 1136,
+      "title": "I think when I read that sweet story of old,"
+    },
+    {
+      "number": 1137,
+      "title": "Far above in highest heaven,"
+    },
+    {
+      "number": 1138,
+      "title": "Jesus bids us shine with a clear, pure light,"
+    },
+    {
+      "number": 1139,
+      "title": "We are but little children weak,"
+    },
+    {
+      "number": 1140,
+      "title": "When He cometh, when He cometh,"
+    },
+    {
+      "number": 1141,
+      "title": "Come with happy faces,"
+    },
+    {
+      "number": 1142,
+      "title": "Of Him who left His home above,"
+    },
+    {
+      "number": 1143,
+      "title": "God make my life a little light,"
+    },
+    {
+      "number": 1144,
+      "title": "I love to think, though I am young,"
+    },
+    {
+      "number": 1145,
+      "title": "The morning bright with rosy light,"
+    },
+    {
+      "number": 1146,
+      "title": "The wise may bring their learning,"
+    },
+    {
+      "number": 1147,
+      "title": "In many a little village, in many a city great,"
+    },
+    {
+      "number": 1148,
+      "title": "Hushed was the evening hymn"
+    },
+    {
+      "number": 1149,
+      "title": "Gentle Jesus, meek and mild,"
+    },
+    {
+      "number": 1150,
+      "title": "Great God, and wilt Thou condescend,"
+    },
+    {
+      "number": 1151,
+      "title": "You're starting, my boy, on life's journey,"
+    },
+    {
+      "number": 1152,
+      "title": "It is a thing most wonderful"
+    },
+    {
+      "number": 1153,
+      "title": "Jesus is our Shepherd, wiping every tear,"
+    },
+    {
+      "number": 1154,
+      "title": "Jesus, tender Saviour,"
+    },
+    {
+      "number": 1155,
+      "title": "Jesus loves me ! this I know,"
+    },
+    {
+      "number": 1156,
+      "title": "I love to hear the story ,"
+    },
+    {
+      "number": 1157,
+      "title": "Hark ! hark ! the song from youthful,"
+    },
+    {
+      "number": 1158,
+      "title": "Trying to walk in the steps of the Saviour,"
+    },
+    {
+      "number": 1159,
+      "title": "Saviour, where Thou leadest,"
+    },
+    {
+      "number": 1160,
+      "title": "Saviour, help us in our weakness"
+    },
+    {
+      "number": 1161,
+      "title": "Saviour, who Thy flock art feeding,"
+    },
+    {
+      "number": 1162,
+      "title": "By cool Siloam's shady rill,"
+    },
+    {
+      "number": 1163,
+      "title": "Early seeking, early finding,"
+    },
+    {
+      "number": 1164,
+      "title": "Saviour, like a shepherd lead us,"
+    },
+    {
+      "number": 1165,
+      "title": "Come to the Saviour, make no delay ,"
+    },
+    {
+      "number": 1166,
+      "title": "We want the young for Jesus ,"
+    },
+    {
+      "number": 1167,
+      "title": "Be the matter what it may, always speak the truth ,"
+    },
+    {
+      "number": 1168,
+      "title": "Careless soul, thy Saviour sees thee,"
+    },
+    {
+      "number": 1169,
+      "title": "O GOLDEN day, when light shall break,"
+    },
+    {
+      "number": 1170,
+      "title": "O my Redeemer,"
+    },
+    {
+      "number": 1171,
+      "title": "From every stormy wind that blows,"
+    },
+    {
+      "number": 1172,
+      "title": "Jesus, Lover of my soul,"
+    },
+    {
+      "number": 1173,
+      "title": "Though your sins be as scarlet,"
+    },
+    {
+      "number": 1174,
+      "title": "Rise, ye children of salvation,"
+    },
+    {
+      "number": 1175,
+      "title": "Our Fatherland, thy name so dear,"
+    },
+    {
+      "number": 1176,
+      "title": "Along the River of Time we glide,"
+    },
+    {
+      "number": 1177,
+      "title": "They are gathering homeward from every land,"
+    },
+    {
+      "number": 1178,
+      "title": "Say, where is thy refuge, my brother,"
+    },
+    {
+      "number": 1179,
+      "title": "All for Jesus ! all for Jesus !,"
+    },
+    {
+      "number": 1180,
+      "title": "Come close to the Saviour, thy loving Redeemer,"
+    },
+    {
+      "number": 1181,
+      "title": "The cross it standeth fast,"
+    },
+    {
+      "number": 1182,
+      "title": "I have heard of a Saviour's love,"
+    },
+    {
+      "number": 1183,
+      "title": "A sinner was wandering at eventide,"
+    },
+    {
+      "number": 1184,
+      "title": "Tis finished ! so the Saviour cried,"
+    },
+    {
+      "number": 1185,
+      "title": "Some day, we say, and turn our eyes,"
+    },
+    {
+      "number": 1186,
+      "title": "In the secret of His presence how my soul delights to hide ,"
+    },
+    {
+      "number": 1187,
+      "title": "Beloved, It is well, It is well"
+    },
+    {
+      "number": 1188,
+      "title": "If I were a voice, a persuasive voice,"
+    },
+    {
+      "number": 1189,
+      "title": "Rock of Ages, cleft for me."
+    },
+    {
+      "number": 1190,
+      "title": "God is love ! His mercy brightens,"
+    },
+    {
+      "number": 1191,
+      "title": "Oh, the best Friend to have is Jesus,"
+    },
+    {
+      "number": 1192,
+      "title": "Beyond the smiling and the weeping,"
+    },
+    {
+      "number": 1193,
+      "title": "The Saviour stands at thy door to-night,"
+    },
+    {
+      "number": 1194,
+      "title": "I have heard of a home far away above the skies,"
+    },
+    {
+      "number": 1195,
+      "title": "I have read of a beautiful City,"
+    },
+    {
+      "number": 1196,
+      "title": "Weary child, thy sin forsaking, close thy heart no more ,"
+    },
+    {
+      "number": 1197,
+      "title": "As I wandered round the homestead,"
+    },
+    {
+      "number": 1198,
+      "title": "Lead me gently home, Father,"
+    },
+    {
+      "number": 1199,
+      "title": "God save our gracious King"
+    },
+    {
+      "number": 1200,
+      "title": "My country ! 'tis of thee"
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "summary": {
+    "collectionMetadataPreserved": true,
+    "totalCatalogueEntries": 1200,
+    "hymnsFetched": 1198,
+    "hymnsWithNewLyrics": 1198,
+    "hymnsPreservedUnchanged": [
+      1,
+      2
+    ],
+    "failedPages": 0,
+    "knownTestCountMismatches": 0,
+    "totalExtractedStanzas": 4688,
+    "uniqueHymnNumbers": 1200,
+    "extractionDate": "2026-12-23T11:39:08.468Z"
+  },
+  "countMismatches": []
+}
