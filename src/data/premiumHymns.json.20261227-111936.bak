@@ -1,0 +1,117 @@
+{
+  "groups": [
+    {
+      "id": "classic",
+      "name": "Classic Hymns",
+      "description": "Historic English-language hymns.",
+      "hymns": [
+        {
+          "title": "Holy God, We Praise Thy Name",
+          "year": 1774,
+          "author": "Ignaz Franz",
+          "translator": "Clarence A. Walworth",
+          "translationYear": 1858,
+          "composer": null,
+          "tune": "GROSSER GOTT (TE DEUM)",
+          "meter": null,
+          "category": "Classic Hymn",
+          "language": "English",
+          "source": "Open Hymnal Project: https://openhymnal.org/alllyrics.html",
+          "copyrightStatus": "Public domain",
+          "verificationNotes": "Historical text attributed to Ignaz Franz (1774), translated by Clarence A. Walworth (1858). Open Hymnal Project identifies the text and music as public domain. Tune attribution: Te Deum / Grosser Gott.",
+          "verses": [
+            "Holy God, we praise Thy Name; Lord of all, we bow before Thee! All on earth Thy scepter claim, All in Heaven above adore Thee; Infinite Thy vast domain, Everlasting is Thy reign.",
+            "Hark! the loud celestial hymn Angel choirs above are raising, Cherubim and seraphim, In unceasing chorus praising; Fill the heavens with sweet accord: Holy, holy, holy, Lord.",
+            "Lo! the apostolic train Join the sacred Name to hallow; Prophets swell the loud refrain, And the white-robed martyrs follow; And from morn to set of sun, Through the Church the song goes on.",
+            "Holy Father, Holy Son, Holy Spirit, Three we name Thee; While in essence only One, Undivided God we claim Thee; And adoring bend the knee, While we own the mystery."
+          ],
+          "chorus": null,
+          "number": "PH 1"
+        },
+        {
+          "title": "I Sing the Mighty Power of God",
+          "year": 1709,
+          "author": "Isaac Watts",
+          "translator": null,
+          "translationYear": null,
+          "composer": null,
+          "tune": "ELLACOMBE",
+          "meter": null,
+          "category": "Classic Hymn",
+          "language": "English",
+          "source": "Open Hymnal Project: https://openhymnal.org/alllyrics.html",
+          "copyrightStatus": "Public domain",
+          "verificationNotes": "Text by Isaac Watts (1709). Open Hymnal Project identifies the text and the historical ELLACOMBE music as public domain. The historical tune source is the Württemberg court chapel hymnal (1784); composer not established.",
+          "verses": [
+            "I sing the mighty power of God, That made the mountains rise; That spread the flowing seas abroad, And built the lofty skies. I sing the wisdom that ordained The sun to rule the day: The moon shines full at His command, And all the stars obey.",
+            "I sing the goodness of the Lord, That filled the earth with food: He formed the creatures with His word, And then pronounced them good. Lord, how Thy wonders are displayed, Where'er I turn my eye; If I survey the ground I tread, Or gaze upon the sky.",
+            "There's not a plant or flower below, But makes Thy glories known; And clouds arise and tempests blow, By order from Thy throne. Creatures that borrow life from Thee Are subject to Thy care: There's not a place where we can flee, But God is present there."
+          ],
+          "chorus": null,
+          "number": "PH 2"
+        },
+        {
+          "title": "Comfort, Comfort Ye My People",
+          "year": 1671,
+          "author": "Johann Olearius",
+          "translator": "Catherine Winkworth",
+          "translationYear": 1862,
+          "composer": null,
+          "tune": "FREU DICH SEHR, O MEINE SEELE",
+          "meter": null,
+          "category": "Classic Hymn",
+          "language": "English",
+          "source": "Open Hymnal Project: https://openhymnal.org/alllyrics.html",
+          "copyrightStatus": "Public domain",
+          "verificationNotes": "Original German text by Johann Olearius (1671), translated by Catherine Winkworth (1862). Historical tune from the Geneva Psalter (1551). Open Hymnal Project identifies text and music as public domain.",
+          "verses": [
+            "Comfort, comfort ye My people, Speak ye peace, thus saith our God; Comfort those who sit in darkness, Mourning 'neath their sorrow's load; Speak ye to Jerusalem Of the peace that waits for them; Tell her that her sins I cover, And her warfare now is over.",
+            "For the herald's voice is crying In the desert far and near, Bidding all men to repentance, Since the kingdom now is here. O that warning cry obey! Now prepare for God a way! Let the valleys rise to meet Him, And the hills bow down to greet Him.",
+            "Yea, her sins our God will pardon, Blotting out each dark misdeed; All that well deserved His anger He will no more see nor heed. She has suffered many a day, Now her griefs have passed away, God will change her pining sadness Into ever springing gladness.",
+            "Make ye straight what long was crooked, Make the rougher places plain: Let your hearts be true and humble, As befits His holy reign, For the glory of the Lord O'er the earth is shed abroad, And all flesh shall see the token That His Word is never broken."
+          ],
+          "chorus": null,
+          "number": "PH 3"
+        },
+        {
+          "title": "Creator of the Stars of Night",
+          "year": null,
+          "compositionPeriod": "7th century",
+          "author": "Anonymous",
+          "translator": "John Mason Neale",
+          "translationYear": 1852,
+          "composer": null,
+          "tune": "CONDITOR ALME SIDERUM",
+          "meter": null,
+          "category": "Classic Hymn",
+          "language": "English",
+          "source": "Open Hymnal Project: https://openhymnal.org/alllyrics.html",
+          "copyrightStatus": "Public domain",
+          "verificationNotes": "Anonymous Latin hymn from the seventh century, translated by John Mason Neale (1852). Historical tune is the Proper Sarum Melody. Open Hymnal Project identifies the text and music as public domain. Exact original composition year and tune composer are unknown.",
+          "verses": [
+            "Creator of the stars of night, Thy people's everlasting light, Jesu, Redeemer, save us all, And hear Thy servants when they call.",
+            "Thou, grieving that the ancient curse Should doom to death a universe, Hast found the medicine, full of grace, To save and heal a ruined race.",
+            "Thou cam'st the Bridegroom of the bride, As drew the world to evening tide; Proceeding from a virgin shrine, The spotless Victim all divine.",
+            "At whose dread name, majestic now, All knees must bend, all hearts must bow; All things celestial Thee shall own, And things terrestrial, Lord alone.",
+            "O Thou whose coming is with dread To judge and doom the quick and dead, Preserve us while we dwell below, From every insult of the foe.",
+            "To God the Father, God the Son, And God the Spirit, Three in One, Laud, honor, might, and glory be, From age to age eternally."
+          ],
+          "chorus": null,
+          "number": "PH 4"
+        }
+      ]
+    },
+    {
+      "id": "african",
+      "name": "African Hymns",
+      "description": "Older African Christian hymns with verifiable rights.",
+      "hymns": []
+    },
+    {
+      "id": "global",
+      "name": "Global Hymns",
+      "description": "Public-domain hymns from other Christian traditions and languages.",
+      "hymns": []
+    }
+  ]
+}

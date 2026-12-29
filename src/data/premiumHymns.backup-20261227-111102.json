@@ -1,0 +1,22 @@
+{
+  "groups": [
+    {
+      "id": "classic",
+      "name": "Classic Hymns",
+      "description": "Historic English-language hymns.",
+      "hymns": []
+    },
+    {
+      "id": "african",
+      "name": "African Hymns",
+      "description": "Older African Christian hymns with verifiable rights.",
+      "hymns": []
+    },
+    {
+      "id": "global",
+      "name": "Global Hymns",
+      "description": "Public-domain hymns from other Christian traditions and languages.",
+      "hymns": []
+    }
+  ]
+}

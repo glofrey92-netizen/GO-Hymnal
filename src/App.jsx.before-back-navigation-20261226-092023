@@ -1,0 +1,938 @@
+import { useState, useEffect, useRef } from 'react'
+import { App as CapacitorApp } from '@capacitor/app'
+import './App.css'
+import collections from './data/collections.js'
+import HymnDetails from './HymnDetails.jsx'
+
+function App() {
+  const [activeTab, setActiveTab] = useState('Home')
+  const [menuOpen, setMenuOpen] = useState(false)
+  const [premiumSection, setPremiumSection] = useState('Home')
+  const [noteDraft, setNoteDraft] = useState('')
+  const [playlistDraft, setPlaylistDraft] = useState('')
+
+  const [premiumNotes, setPremiumNotes] = useState(() => {
+    try {
+      return JSON.parse(localStorage.getItem('go-hymnal-premium-notes')) || []
+    } catch {
+      return []
+    }
+  })
+
+  const [servicePlaylists, setServicePlaylists] = useState(() => {
+    try {
+      return JSON.parse(localStorage.getItem('go-hymnal-service-playlists')) || []
+    } catch {
+      return []
+    }
+  })
+  const [themePreference, setThemePreference] = useState(() =>
+    localStorage.getItem('go-hymnal-theme') || 'system'
+  )
+  const [showThemeOptions, setShowThemeOptions] = useState(false)
+  const [systemDark, setSystemDark] = useState(() =>
+    window.matchMedia('(prefers-color-scheme: dark)').matches
+  )
+  const [search, setSearch] = useState('')
+  const [selectedHymn, setSelectedHymn] = useState(null)
+
+  const [recentHymns, setRecentHymns] = useState(() => {
+    try {
+      return JSON.parse(localStorage.getItem('go-hymnal-recent')) || []
+    } catch {
+      return []
+    }
+  })
+
+  const [favourites, setFavourites] = useState(() => {
+    try {
+      return JSON.parse(localStorage.getItem('go-hymnal-favourites')) || []
+    } catch {
+      return []
+    }
+  })
+
+  // Theme preference and Android system appearance
+  useEffect(() => {
+    localStorage.setItem('go-hymnal-theme', themePreference)
+  }, [themePreference])
+
+  useEffect(() => {
+    const media = window.matchMedia('(prefers-color-scheme: dark)')
+    const updateSystemTheme = (event) => setSystemDark(event.matches)
+
+    setSystemDark(media.matches)
+    media.addEventListener('change', updateSystemTheme)
+
+    return () => media.removeEventListener('change', updateSystemTheme)
+  }, [])
+
+  const resolvedTheme =
+    themePreference === 'system'
+      ? (systemDark ? 'dark' : 'light')
+      : themePreference
+
+  useEffect(() => {
+    document.documentElement.setAttribute('data-theme', resolvedTheme)
+  }, [resolvedTheme])
+
+  // Navigation history
+  const historyRef = useRef([])
+  const restoringRef = useRef(false)
+  const currentPageRef = useRef({ activeTab, selectedHymn, search })
+
+  useEffect(() => {
+    const previous = currentPageRef.current
+
+    if (restoringRef.current) {
+      restoringRef.current = false
+    } else if (
+      previous.activeTab !== activeTab ||
+      previous.selectedHymn !== selectedHymn
+    ) {
+      historyRef.current.push(previous)
+    }
+
+    currentPageRef.current = { activeTab, selectedHymn, search }
+  }, [activeTab, selectedHymn, search])
+
+  const goBack = () => {
+    const previous = historyRef.current.pop()
+
+    if (previous) {
+      restoringRef.current = true
+      setActiveTab(previous.activeTab)
+      setSelectedHymn(previous.selectedHymn)
+      setSearch(previous.search)
+      return
+    }
+
+    if (activeTab !== 'Home' || selectedHymn) {
+      setActiveTab('Home')
+      setSelectedHymn(null)
+      setSearch('')
+      return
+    }
+
+    if (window.confirm('Do you want to exit GO Hymnal?')) {
+      CapacitorApp.exitApp()
+    }
+  }
+
+  const goBackRef = useRef(goBack)
+  goBackRef.current = goBack
+
+  useEffect(() => {
+    let backListener
+
+    CapacitorApp.addListener('backButton', () => {
+      goBackRef.current()
+    }).then(listener => {
+      backListener = listener
+    })
+
+    return () => {
+      backListener?.remove()
+    }
+  }, [])
+
+  // Favourites
+  const saveFavourites = (updated) => {
+    setFavourites(updated)
+    localStorage.setItem('go-hymnal-favourites', JSON.stringify(updated))
+  }
+
+  const isFavourite = (hymn) =>
+    favourites.some(item =>
+      item.collection === hymn.collection &&
+      String(item.number) === String(hymn.number)
+    )
+
+  const toggleFavourite = (hymn) => {
+    const updated = isFavourite(hymn)
+      ? favourites.filter(item =>
+          !(item.collection === hymn.collection &&
+            String(item.number) === String(hymn.number))
+        )
+      : [...favourites, hymn]
+
+    saveFavourites(updated)
+  }
+
+  // Collections
+  const libraries = collections.map(collection => ({
+    name: collection.collection,
+    short: collection.abbreviation,
+    description: collection.collection,
+    count: collection.hymns?.length || 0,
+    icon: collection.abbreviation === 'RCH'
+      ? '📖'
+      : collection.abbreviation === 'SS&S'
+        ? '🎼'
+        : collection.abbreviation === 'Igbo'
+          ? '📜'
+          : '🎵'
+  }))
+
+  const activeCollection = collections.find(
+    collection => collection.abbreviation === activeTab
+  )
+
+  // Prepare hymns from every collection
+  const allHymns = collections.flatMap(collection =>
+    (collection.hymns || []).map(hymn => ({
+      ...hymn,
+      collection: collection.abbreviation,
+      collectionName: collection.collection
+    }))
+  )
+
+  // Search all hymn text, including verses and choruses
+  const matchesSearch = (hymn) => {
+    const searchableText = [
+      hymn.number,
+      hymn.title,
+      ...(hymn.verses || []),
+      ...(hymn.choruses || []),
+      hymn.chorus || '',
+      hymn.refrain || ''
+    ].join(' ').toLowerCase()
+
+    return searchableText.includes(search.trim().toLowerCase())
+  }
+
+  // General tabs search globally; collection pages search locally
+  const searchResults = search.trim()
+    ? (activeCollection
+        ? activeCollection.hymns.map(hymn => ({
+            ...hymn,
+            collection: activeCollection.abbreviation,
+            collectionName: activeCollection.collection
+          }))
+        : allHymns
+      ).filter(matchesSearch)
+    : []
+
+  const filteredHymns = activeCollection
+    ? activeCollection.hymns.filter(matchesSearch)
+    : []
+
+  const openHymn = (hymn) => {
+    const item = {
+      ...hymn,
+      collection: hymn.collection || activeCollection?.abbreviation,
+      collectionName: hymn.collectionName || activeCollection?.collection
+    }
+
+    const updated = [
+      item,
+      ...recentHymns.filter(existing =>
+        !(existing.collection === item.collection &&
+          String(existing.number) === String(item.number))
+      )
+    ].slice(0, 8)
+
+    setRecentHymns(updated)
+    localStorage.setItem('go-hymnal-recent', JSON.stringify(updated))
+
+    setSearch('')
+    setActiveTab(item.collection)
+    setSelectedHymn(item)
+  }
+
+  const openCollection = (abbreviation) => {
+    setActiveTab(abbreviation)
+    setSelectedHymn(null)
+    setSearch('')
+  }
+
+  const changeTab = (tab) => {
+    setActiveTab(tab)
+    setSelectedHymn(null)
+  }
+
+  const isSearching = search.trim().length > 0
+
+  const openPremium = (section = 'Home') => {
+    setPremiumSection(section)
+    setSearch('')
+    setSelectedHymn(null)
+    changeTab('Premium')
+  }
+
+  const savePremiumNotes = (updated) => {
+    setPremiumNotes(updated)
+    localStorage.setItem('go-hymnal-premium-notes', JSON.stringify(updated))
+  }
+
+  const addPremiumNote = (event) => {
+    event.preventDefault()
+    const text = noteDraft.trim()
+    if (!text) return
+
+    savePremiumNotes([
+      {
+        id: Date.now(),
+        text,
+        createdAt: new Date().toLocaleString()
+      },
+      ...premiumNotes
+    ])
+    setNoteDraft('')
+  }
+
+  const deletePremiumNote = (id) => {
+    savePremiumNotes(premiumNotes.filter(note => note.id !== id))
+  }
+
+  const saveServicePlaylists = (updated) => {
+    setServicePlaylists(updated)
+    localStorage.setItem('go-hymnal-service-playlists', JSON.stringify(updated))
+  }
+
+  const addServicePlaylist = (event) => {
+    event.preventDefault()
+    const title = playlistDraft.trim()
+    if (!title) return
+
+    saveServicePlaylists([
+      {
+        id: Date.now(),
+        title,
+        createdAt: new Date().toLocaleString(),
+        hymns: []
+      },
+      ...servicePlaylists
+    ])
+    setPlaylistDraft('')
+  }
+
+  const deleteServicePlaylist = (id) => {
+    saveServicePlaylists(servicePlaylists.filter(item => item.id !== id))
+  }
+
+  return (
+    <div
+      className="app"
+      onContextMenu={(event) => event.preventDefault()}
+      onCopy={(event) => event.preventDefault()}
+      onCut={(event) => event.preventDefault()}
+    >
+
+      {/* GO HYMNAL DASHBOARD HEADER */}
+      <header className="gh-topbar">
+        <button className="gh-menu-button" onClick={() => setMenuOpen(!menuOpen)} aria-label="Open menu">
+          <span></span><span></span><span></span>
+        </button>
+        <div className="gh-brand-title">GO <strong>HYMNAL</strong></div>
+        <button className="gh-crown-button" onClick={() => { setMenuOpen(false); changeTab('Premium'); setSearch('') }} aria-label="GO Hymnal Premium">
+          <span>♛</span>
+        </button>
+      </header>
+
+      {menuOpen && (
+        <div className="gh-menu-panel">
+          <button onClick={() => { changeTab('Home'); setSearch(''); setMenuOpen(false) }}>⌂ <span>Home</span></button>
+          <button onClick={() => { changeTab('Library'); setSearch(''); setMenuOpen(false) }}>♫ <span>Browse Hymns</span></button>
+          <button onClick={() => { changeTab('Favourites'); setSearch(''); setMenuOpen(false) }}>♡ <span>Favourites</span></button>
+          <button onClick={() => { changeTab('Settings'); setSearch(''); setMenuOpen(false) }}>⚙ <span>Settings</span></button>
+          <button onClick={() => { changeTab('Premium'); setSearch(''); setMenuOpen(false) }}>♛ <span>Premium</span></button>
+        </div>
+      )}
+
+      {activeTab !== 'Home' && activeTab !== 'Premium' && (
+        <div className="gh-search-area">
+          <span>⌕</span>
+          <input
+            type="search"
+            placeholder="Search hymn number, title or lyrics..."
+            value={search}
+            onChange={event => {
+              setSearch(event.target.value);
+              setSelectedHymn(null);
+            }}
+          />
+          {search && <button onClick={() => setSearch('')} aria-label="Clear search">×</button>}
+        </div>
+      )}
+
+      <main className="content">
+
+        {/* SEARCH RESULTS */}
+        {isSearching && !selectedHymn && (
+          <section className="search-results-page">
+            <div className="section-heading">
+              <div>
+                <span className="eyebrow">HYMN SEARCH</span>
+                <h2>Search Results</h2>
+              </div>
+              <span>{searchResults.length} found</span>
+            </div>
+
+            <p className="search-description">
+              {activeCollection
+                ? `Searching within ${activeCollection.collection}`
+                : 'Searching across all hymn collections'}
+            </p>
+
+            {searchResults.length > 0 ? (
+              <div className="hymn-list">
+                {searchResults.map((hymn, index) => (
+                  <button
+                    className="hymn-list-item search-result-item"
+                    key={`${hymn.collection}-${hymn.number}-${index}`}
+                    onClick={() => openHymn(hymn)}
+                  >
+                    <span className="hymn-number">{hymn.number}</span>
+                    <span className="hymn-title">
+                      {hymn.title}
+                      <small>
+                        {hymn.collectionName} · {hymn.collection}
+                      </small>
+                    </span>
+                    <span className="hymn-arrow">›</span>
+                  </button>
+                ))}
+              </div>
+            ) : (
+              <div className="empty-state">
+                <div className="empty-icon">⌕</div>
+                <h3>No matching hymns</h3>
+                <p>
+                  Try another hymn number, title or phrase from the lyrics.
+                </p>
+              </div>
+            )}
+          </section>
+        )}
+
+        {/* HYMN DETAILS */}
+        {!isSearching && selectedHymn && activeCollection && (
+          <HymnDetails
+            hymn={selectedHymn}
+            onBack={goBack}
+            isFavourite={isFavourite(selectedHymn)}
+            onToggleFavourite={() => toggleFavourite(selectedHymn)}
+          />
+        )}
+
+        {/* REFERENCE HOME DASHBOARD */}
+        {!isSearching && !selectedHymn && activeTab === 'Home' && (
+          <section className="gh-dashboard">
+
+            <div className="gh-worship-banner">
+              <div className="gh-banner-sun"></div>
+              <div className="gh-banner-cross">✝</div>
+              <div className="gh-banner-land gh-banner-land-back"></div>
+              <div className="gh-banner-land gh-banner-land-front"></div>
+              <div className="gh-banner-copy">
+                <span className="gh-banner-label">A HYMN OF PRAISE</span>
+                <h1>Sing unto the<br/>Lord a new song...</h1>
+                <p>PSALM 96:1</p>
+                <span className="gh-banner-line"></span>
+              </div>
+            </div>
+
+            <div className="gh-dashboard-intro">
+              <div>
+                <span>WELCOME TO YOUR WORSHIP SPACE</span>
+                <h2>What would you like to do?</h2>
+              </div>
+              <span className="gh-intro-decoration">✦</span>
+            </div>
+
+            <div className="gh-dashboard-grid">
+              <button className="gh-dashboard-tile gh-tile-blue" onClick={() => changeTab('Library')}>
+                <span className="gh-dashboard-icon">♫</span>
+                <strong>Browse Hymns</strong>
+                <small>Explore hymn collections</small>
+              </button>
+
+              <button className="gh-dashboard-tile gh-tile-green" onClick={() => { changeTab('Library'); setSearch('') }}>
+                <span className="gh-dashboard-icon">⌕</span>
+                <strong>Search Hymns</strong>
+                <small>Find hymns and lyrics</small>
+              </button>
+
+              <button className="gh-dashboard-tile gh-tile-purple" onClick={() => changeTab('Favourites')}>
+                <span className="gh-dashboard-icon">♡</span>
+                <strong>My Favourites</strong>
+                <small>Your saved hymns</small>
+              </button>
+
+              <button className="gh-dashboard-tile gh-tile-orange" onClick={() => openPremium('Notes')}>
+                <span className="gh-dashboard-icon">▤</span>
+                <strong>My Notes</strong>
+                <small>Personal hymn notes</small>
+                <span className="gh-tile-premium">♛ PREMIUM FEATURE</span>
+              </button>
+
+              <button className="gh-dashboard-tile gh-tile-teal" onClick={() => openPremium('Playlist')}>
+                <span className="gh-dashboard-icon">☷</span>
+                <strong>Service Playlist</strong>
+                <small>Prepare worship sessions</small>
+                <span className="gh-tile-premium">♛ PREMIUM FEATURE</span>
+              </button>
+
+              <button className="gh-dashboard-tile gh-tile-slate" onClick={() => changeTab('Settings')}>
+                <span className="gh-dashboard-icon">⚙</span>
+                <strong>Settings</strong>
+                <small>Personalise your app</small>
+              </button>
+            </div>
+
+            <div className="gh-dashboard-offline">
+              <span>✓</span>
+              <div><strong>Ready for offline worship</strong><small>Your hymn collections are available anytime.</small></div>
+            </div>
+
+            <div className="gh-dashboard-footer">GO HYMNAL <span>Sing · Worship · Praise</span></div>
+          </section>
+        )}
+
+        {/* PREMIUM CENTRE */}
+        {!isSearching && !selectedHymn && activeTab === 'Premium' && (
+          <section className="gh-premium-page">
+
+            <button className="gh-premium-back" onClick={() => {
+              if (premiumSection !== 'Home') setPremiumSection('Home')
+              else changeTab('Home')
+            }}>
+              ← {premiumSection === 'Home' ? 'Back to Home' : 'Premium Home'}
+            </button>
+
+            {premiumSection === 'Home' && (
+              <>
+                <div className="gh-premium-hero">
+                  <div className="gh-premium-big-crown">♛</div>
+                  <span>GO HYMNAL</span>
+                  <h2>Premium</h2>
+                  <p>Enrich your worship, deepen your study and organise your services.</p>
+                  <div className="gh-premium-status">PREMIUM EXPERIENCE</div>
+                </div>
+
+                <h3 className="gh-premium-section-title">Explore Premium</h3>
+                <div className="gh-premium-grid">
+                  <button onClick={() => setPremiumSection('Hymns')}>
+                    <span>♫</span><strong>Premium Hymns</strong><small>Discover more hymn collections</small>
+                  </button>
+                  <button onClick={() => setPremiumSection('Audio')}>
+                    <span>🎧</span><strong>Audio Hymns</strong><small>Listen to hymn recordings</small>
+                  </button>
+                  <button onClick={() => setPremiumSection('Notes')}>
+                    <span>▤</span><strong>My Notes</strong><small>Save personal reflections</small>
+                  </button>
+                  <button onClick={() => setPremiumSection('Playlist')}>
+                    <span>☷</span><strong>Worship Planner</strong><small>Organise worship services</small>
+                  </button>
+                  <button onClick={() => setPremiumSection('Downloads')}>
+                    <span>⇩</span><strong>Downloads</strong><small>Manage offline resources</small>
+                  </button>
+                  <button onClick={() => setPremiumSection('Account')}>
+                    <span>♛</span><strong>My Account</strong><small>Membership and subscription</small>
+                  </button>
+                </div>
+
+                <div className="gh-premium-info">
+                  Your existing free hymn collections remain available. Premium features are being developed progressively.
+                </div>
+              </>
+            )}
+
+            {premiumSection === 'Notes' && (
+              <div className="gh-premium-tool">
+                <div className="gh-premium-tool-heading">
+                  <span>PERSONAL STUDY</span>
+                  <h2>My Notes</h2>
+                  <p>Write and keep your personal hymn reflections and study notes on this device.</p>
+                </div>
+                <form className="gh-premium-form" onSubmit={addPremiumNote}>
+                  <label htmlFor="premium-note-input">Write a new note</label>
+                  <textarea
+                    id="premium-note-input"
+                    value={noteDraft}
+                    onChange={event => setNoteDraft(event.target.value)}
+                    placeholder="Write your reflection, study note or worship thought..."
+                    rows="5"
+                  />
+                  <button type="submit" disabled={!noteDraft.trim()}>Save Note</button>
+                </form>
+                <h3>Saved Notes ({premiumNotes.length})</h3>
+                {premiumNotes.length === 0 ? (
+                  <div className="gh-premium-empty">You have not saved any notes yet.</div>
+                ) : premiumNotes.map(note => (
+                  <article className="gh-premium-record" key={note.id}>
+                    <p>{note.text}</p>
+                    <small>{note.createdAt}</small>
+                    <button onClick={() => deletePremiumNote(note.id)}>Delete</button>
+                  </article>
+                ))}
+              </div>
+            )}
+
+            {premiumSection === 'Playlist' && (
+              <div className="gh-premium-tool">
+                <div className="gh-premium-tool-heading">
+                  <span>WORSHIP PREPARATION</span>
+                  <h2>Service Playlists</h2>
+                  <p>Create and organise hymn lists for church services and other worship gatherings.</p>
+                </div>
+                <form className="gh-premium-form" onSubmit={addServicePlaylist}>
+                  <label htmlFor="premium-playlist-input">New service or programme</label>
+                  <input
+                    id="premium-playlist-input"
+                    value={playlistDraft}
+                    onChange={event => setPlaylistDraft(event.target.value)}
+                    placeholder="e.g. Sunday Worship Service"
+                  />
+                  <button type="submit" disabled={!playlistDraft.trim()}>Create Playlist</button>
+                </form>
+                <h3>My Playlists ({servicePlaylists.length})</h3>
+                {servicePlaylists.length === 0 ? (
+                  <div className="gh-premium-empty">No playlists yet. Create your first worship programme above.</div>
+                ) : servicePlaylists.map(item => (
+                  <article className="gh-premium-record" key={item.id}>
+                    <strong>{item.title}</strong>
+                    <small>Created {item.createdAt}</small>
+                    <p>{item.hymns.length} hymns added</p>
+                    <button onClick={() => deleteServicePlaylist(item.id)}>Delete</button>
+                  </article>
+                ))}
+                <p className="gh-premium-note">Adding hymns to playlists will be the next development stage.</p>
+              </div>
+            )}
+
+            {premiumSection === 'Hymns' && (
+              <div className="gh-premium-tool">
+                <div className="gh-premium-tool-heading">
+                  <span>EXPLORE MORE</span>
+                  <h2>Premium Hymns</h2>
+                  <p>Additional hymn collections will be made available in this section.</p>
+                </div>
+                <div className="gh-premium-empty">
+                  Your current RCH, SS&S, Igbo and Efik collections remain accessible in the free library. Additional collections are planned for Premium.
+                </div>
+                <button className="gh-premium-primary" onClick={() => changeTab('Library')}>Browse Available Hymns</button>
+              </div>
+            )}
+
+            {premiumSection === 'Audio' && (
+              <div className="gh-premium-tool">
+                <div className="gh-premium-tool-heading">
+                  <span>LISTEN AND LEARN</span>
+                  <h2>Audio Hymns</h2>
+                  <p>Listen to hymn recordings and follow along with the lyrics.</p>
+                </div>
+                <div className="gh-premium-empty">
+                  Audio playback is not yet available. This section will support recordings, playback controls and offline audio.
+                </div>
+              </div>
+            )}
+
+            {premiumSection === 'Downloads' && (
+              <div className="gh-premium-tool">
+                <div className="gh-premium-tool-heading">
+                  <span>OFFLINE WORSHIP</span>
+                  <h2>Downloads</h2>
+                  <p>Manage downloadable hymn collections and audio resources.</p>
+                </div>
+                <div className="gh-premium-empty">
+                  Your four existing hymn collections are already stored in the app for offline reading. Download management for additional content and audio will be developed here.
+                </div>
+              </div>
+            )}
+
+            {premiumSection === 'Account' && (
+              <div className="gh-premium-tool">
+                <div className="gh-premium-tool-heading">
+                  <span>GO HYMNAL MEMBERSHIP</span>
+                  <h2>My Premium Account</h2>
+                  <p>Manage your Premium membership and subscription.</p>
+                </div>
+                <div className="gh-premium-empty">
+                  Premium membership and payment activation have not yet been connected. Your account and subscription options will appear here when payment integration is ready.
+                </div>
+              </div>
+            )}
+          </section>
+        )}
+
+        {/* LIBRARY */}
+        {!isSearching && !selectedHymn && activeTab === 'Library' && (
+          <section className="library-page">
+            <div className="page-intro library-intro">
+              <span className="eyebrow">EXPLORE AND DISCOVER</span>
+              <h2>Your Hymn Library</h2>
+              <p>
+                Browse the available hymn collections and
+                choose a book to begin.
+              </p>
+            </div>
+
+            <div className="library-summary">
+              <div>
+                <strong>04</strong>
+                <span>Collections</span>
+              </div>
+              <div>
+                <strong>
+                  {allHymns.length.toLocaleString()}
+                </strong>
+                <span>Total hymns</span>
+              </div>
+            </div>
+
+            <div className="library-collection-list">
+              {libraries.map((book, index) => (
+                <button
+                  className="library-row"
+                  key={book.short}
+                  onClick={() => openCollection(book.short)}
+                >
+                  <span className={`library-row-icon library-icon-${index}`}>
+                    {book.icon}
+                  </span>
+                  <span className="library-row-info">
+                    <strong>{book.name}</strong>
+                    <small>{book.short} · Hymn collection</small>
+                    <small>{book.count.toLocaleString()} hymns</small>
+                  </span>
+                  <span className="hymn-arrow">›</span>
+                </button>
+              ))}
+            </div>
+          </section>
+        )}
+
+        {/* INDIVIDUAL COLLECTION */}
+        {!isSearching && !selectedHymn && activeCollection && (
+          <section className="collection-page">
+            <button className="back-button" onClick={goBack}>
+              ← Back
+            </button>
+
+            <div className="collection-banner">
+              <span className="eyebrow">HYMN COLLECTION</span>
+              <h2>{activeCollection.collection}</h2>
+              <p>
+                {activeCollection.abbreviation} ·{' '}
+                {activeCollection.hymns.length.toLocaleString()} hymns
+              </p>
+            </div>
+
+            <div className="section-heading collection-heading">
+              <h2>All Hymns</h2>
+              <span>{filteredHymns.length} hymns</span>
+            </div>
+
+            {filteredHymns.length > 0 ? (
+              <div className="hymn-list">
+                {filteredHymns.map((hymn, index) => (
+                  <button
+                    className="hymn-list-item"
+                    key={`${hymn.number}-${index}`}
+                    onClick={() => openHymn({
+                      ...hymn,
+                      collection: activeCollection.abbreviation,
+                      collectionName: activeCollection.collection
+                    })}
+                  >
+                    <span className="hymn-number">{hymn.number}</span>
+                    <span className="hymn-title">{hymn.title}</span>
+                    <span className="hymn-arrow">›</span>
+                  </button>
+                ))}
+              </div>
+            ) : (
+              <div className="empty-state">
+                <h3>No hymns found</h3>
+                <p>Try another search phrase.</p>
+              </div>
+            )}
+          </section>
+        )}
+
+        {/* FAVOURITES */}
+        {!isSearching && !selectedHymn && activeTab === 'Favourites' && (
+          <section className="favourites-page">
+            <div className="page-intro favourites-intro">
+              <span className="eyebrow">YOUR PERSONAL COLLECTION</span>
+              <h2>Favourite Hymns</h2>
+              <p>
+                The hymns you have saved for easy access.
+              </p>
+            </div>
+
+            <div className="favourite-summary">
+              <span className="favourite-summary-icon">♡</span>
+              <div>
+                <strong>{favourites.length}</strong>
+                <small>Saved hymns</small>
+              </div>
+            </div>
+
+            {favourites.length > 0 ? (
+              <div className="hymn-list favourites-list">
+                {favourites.map((hymn, index) => (
+                  <button
+                    className="hymn-list-item"
+                    key={`${hymn.collection}-${hymn.number}-${index}`}
+                    onClick={() => openHymn(hymn)}
+                  >
+                    <span className="hymn-number">{hymn.number}</span>
+                    <span className="hymn-title">
+                      {hymn.title}
+                      <small>{hymn.collection}</small>
+                    </span>
+                    <span className="hymn-arrow">›</span>
+                  </button>
+                ))}
+              </div>
+            ) : (
+              <div className="empty-state">
+                <div className="empty-icon">♡</div>
+                <h3>No favourites yet</h3>
+                <p>
+                  Open a hymn and tap Add to Favourites
+                  to save it here.
+                </p>
+                <button
+                  className="empty-action"
+                  onClick={() => changeTab('Library')}
+                >
+                  Explore hymn library
+                </button>
+              </div>
+            )}
+          </section>
+        )}
+
+        {/* SETTINGS */}
+        {!isSearching && !selectedHymn && activeTab === 'Settings' && (
+          <section className="settings-page">
+            <div className="page-intro settings-intro">
+              <span className="eyebrow">APPLICATION</span>
+              <h2>Settings</h2>
+              <p>
+                Information about GO Hymnal.
+              </p>
+            </div>
+
+            <div className="settings-brand-card">
+              <div className="settings-brand-icon">🎵</div>
+              <h3>GO HYMNAL</h3>
+              <p>Hymns for worship and devotion</p>
+              <span>Version 1.0.0</span>
+            </div>
+
+            <div className="settings-group theme-settings-group">
+                <span className="settings-group-title">PREFERENCES</span>
+
+                <button
+                  type="button"
+                  className="settings-row theme-trigger"
+                  onClick={() => setShowThemeOptions(!showThemeOptions)}
+                >
+                  <span className="settings-row-icon">🎨</span>
+                  <span className="theme-trigger-label">
+                    <strong>Theme</strong>
+                    <small>Choose your app appearance</small>
+                  </span>
+                  <span className="theme-current">
+                    {themePreference === 'system'
+                      ? 'System Default'
+                      : themePreference === 'light' ? 'Light' : 'Dark'}
+                  </span>
+                  <span className="theme-chevron">
+                    {showThemeOptions ? '⌃' : '›'}
+                  </span>
+                </button>
+
+                {showThemeOptions && (
+                  <div className="theme-options">
+                    {[
+                      { value: 'light', label: 'Light', icon: '☀' },
+                      { value: 'dark', label: 'Dark', icon: '☾' },
+                      { value: 'system', label: 'System Default', icon: '📱' }
+                    ].map(option => (
+                      <button
+                        type="button"
+                        key={option.value}
+                        className={`theme-option ${themePreference === option.value ? 'selected' : ''}`}
+                        onClick={() => {
+                          setThemePreference(option.value)
+                          setShowThemeOptions(false)
+                        }}
+                      >
+                        <span className="theme-option-icon">{option.icon}</span>
+                        <span>{option.label}</span>
+                        <span className="theme-check">
+                          {themePreference === option.value ? '✓' : ''}
+                        </span>
+                      </button>
+                    ))}
+                  </div>
+                )}
+              </div>
+
+              <div className="settings-group">
+              <span className="settings-group-title">
+                ABOUT THE APPLICATION
+              </span>
+
+              <div className="settings-row">
+                <span className="settings-row-icon">📚</span>
+                <span>
+                  <strong>Hymn Collections</strong>
+                  <small>RCH, SS&S, Igbo and Efik</small>
+                </span>
+              </div>
+
+              <div className="settings-row">
+                <span className="settings-row-icon">🏢</span>
+                <span>
+                  <strong>Publisher</strong>
+                  <small>OGMS GLOBAL TECHNOLOGIES LTD</small>
+                </span>
+              </div>
+
+              <div className="settings-row">
+                <span className="settings-row-icon">ℹ</span>
+                <span>
+                  <strong>App Version</strong>
+                  <small>1.0.0</small>
+                </span>
+              </div>
+            </div>
+
+            <div className="settings-footer">
+              GO Hymnal · Hymns for worship and devotion
+              <span className="copyright-notice">
+                © 2026 - OGMS GLOBAL TECHNOLOGIES LTD.
+              </span>
+            </div>
+          </section>
+        )}
+
+      </main>
+
+      {/* REFERENCE BOTTOM NAVIGATION */}
+      <nav className="bottom-nav gh-bottom-nav">
+        <button className={`nav-item ${activeTab === 'Home' ? 'active' : ''}`} onClick={() => { changeTab('Home'); setSearch('') }}>
+          <span>⌂</span>Home
+        </button>
+        <button className={`nav-item ${activeTab === 'Favourites' ? 'active' : ''}`} onClick={() => { changeTab('Favourites'); setSearch('') }}>
+          <span>♡</span>Favourites
+        </button>
+        <button className={`nav-item ${activeTab === 'Premium' && premiumSection === 'Playlist' ? 'active' : ''}`} onClick={() => openPremium('Playlist')}>
+          <span>☷</span>Playlist
+        </button>
+        <button className={`nav-item ${activeTab === 'Settings' ? 'active' : ''}`} onClick={() => { changeTab('Settings'); setSearch('') }}>
+          <span>⚙</span>Settings
+        </button>
+      </nav>
+    </div>
+  )
+}
+
+export default App

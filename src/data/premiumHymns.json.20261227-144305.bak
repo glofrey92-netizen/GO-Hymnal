@@ -1,0 +1,235 @@
+{
+  "groups": [
+    {
+      "id": "classic",
+      "name": "Classic Hymns",
+      "description": "Historic English-language hymns.",
+      "hymns": [
+        {
+          "title": "Holy God, We Praise Thy Name",
+          "year": 1774,
+          "author": "Ignaz Franz",
+          "translator": "Clarence A. Walworth",
+          "translationYear": 1858,
+          "composer": null,
+          "tune": "GROSSER GOTT (TE DEUM)",
+          "meter": null,
+          "category": "Classic Hymn",
+          "language": "English",
+          "source": "Open Hymnal Project: https://openhymnal.org/alllyrics.html",
+          "copyrightStatus": "Public domain",
+          "verificationNotes": "Historical text attributed to Ignaz Franz (1774), translated by Clarence A. Walworth (1858). Open Hymnal Project identifies the text and music as public domain. Tune attribution: Te Deum / Grosser Gott.",
+          "verses": [
+            "Holy God, we praise Thy Name; Lord of all, we bow before Thee! All on earth Thy scepter claim, All in Heaven above adore Thee; Infinite Thy vast domain, Everlasting is Thy reign.",
+            "Hark! the loud celestial hymn Angel choirs above are raising, Cherubim and seraphim, In unceasing chorus praising; Fill the heavens with sweet accord: Holy, holy, holy, Lord.",
+            "Lo! the apostolic train Join the sacred Name to hallow; Prophets swell the loud refrain, And the white-robed martyrs follow; And from morn to set of sun, Through the Church the song goes on.",
+            "Holy Father, Holy Son, Holy Spirit, Three we name Thee; While in essence only One, Undivided God we claim Thee; And adoring bend the knee, While we own the mystery."
+          ],
+          "chorus": null,
+          "number": "PH 1"
+        },
+        {
+          "title": "I Sing the Mighty Power of God",
+          "year": 1709,
+          "author": "Isaac Watts",
+          "translator": null,
+          "translationYear": null,
+          "composer": null,
+          "tune": "ELLACOMBE",
+          "meter": null,
+          "category": "Classic Hymn",
+          "language": "English",
+          "source": "Open Hymnal Project: https://openhymnal.org/alllyrics.html",
+          "copyrightStatus": "Public domain",
+          "verificationNotes": "Text by Isaac Watts (1709). Open Hymnal Project identifies the text and the historical ELLACOMBE music as public domain. The historical tune source is the Württemberg court chapel hymnal (1784); composer not established.",
+          "verses": [
+            "I sing the mighty power of God, That made the mountains rise; That spread the flowing seas abroad, And built the lofty skies. I sing the wisdom that ordained The sun to rule the day: The moon shines full at His command, And all the stars obey.",
+            "I sing the goodness of the Lord, That filled the earth with food: He formed the creatures with His word, And then pronounced them good. Lord, how Thy wonders are displayed, Where'er I turn my eye; If I survey the ground I tread, Or gaze upon the sky.",
+            "There's not a plant or flower below, But makes Thy glories known; And clouds arise and tempests blow, By order from Thy throne. Creatures that borrow life from Thee Are subject to Thy care: There's not a place where we can flee, But God is present there."
+          ],
+          "chorus": null,
+          "number": "PH 2"
+        },
+        {
+          "title": "Comfort, Comfort Ye My People",
+          "year": 1671,
+          "author": "Johann Olearius",
+          "translator": "Catherine Winkworth",
+          "translationYear": 1862,
+          "composer": null,
+          "tune": "FREU DICH SEHR, O MEINE SEELE",
+          "meter": null,
+          "category": "Classic Hymn",
+          "language": "English",
+          "source": "Open Hymnal Project: https://openhymnal.org/alllyrics.html",
+          "copyrightStatus": "Public domain",
+          "verificationNotes": "Original German text by Johann Olearius (1671), translated by Catherine Winkworth (1862). Historical tune from the Geneva Psalter (1551). Open Hymnal Project identifies text and music as public domain.",
+          "verses": [
+            "Comfort, comfort ye My people, Speak ye peace, thus saith our God; Comfort those who sit in darkness, Mourning 'neath their sorrow's load; Speak ye to Jerusalem Of the peace that waits for them; Tell her that her sins I cover, And her warfare now is over.",
+            "For the herald's voice is crying In the desert far and near, Bidding all men to repentance, Since the kingdom now is here. O that warning cry obey! Now prepare for God a way! Let the valleys rise to meet Him, And the hills bow down to greet Him.",
+            "Yea, her sins our God will pardon, Blotting out each dark misdeed; All that well deserved His anger He will no more see nor heed. She has suffered many a day, Now her griefs have passed away, God will change her pining sadness Into ever springing gladness.",
+            "Make ye straight what long was crooked, Make the rougher places plain: Let your hearts be true and humble, As befits His holy reign, For the glory of the Lord O'er the earth is shed abroad, And all flesh shall see the token That His Word is never broken."
+          ],
+          "chorus": null,
+          "number": "PH 3"
+        },
+        {
+          "title": "Creator of the Stars of Night",
+          "year": null,
+          "compositionPeriod": "7th century",
+          "author": "Anonymous",
+          "translator": "John Mason Neale",
+          "translationYear": 1852,
+          "composer": null,
+          "tune": "CONDITOR ALME SIDERUM",
+          "meter": null,
+          "category": "Classic Hymn",
+          "language": "English",
+          "source": "Open Hymnal Project: https://openhymnal.org/alllyrics.html",
+          "copyrightStatus": "Public domain",
+          "verificationNotes": "Anonymous Latin hymn from the seventh century, translated by John Mason Neale (1852). Historical tune is the Proper Sarum Melody. Open Hymnal Project identifies the text and music as public domain. Exact original composition year and tune composer are unknown.",
+          "verses": [
+            "Creator of the stars of night, Thy people's everlasting light, Jesu, Redeemer, save us all, And hear Thy servants when they call.",
+            "Thou, grieving that the ancient curse Should doom to death a universe, Hast found the medicine, full of grace, To save and heal a ruined race.",
+            "Thou cam'st the Bridegroom of the bride, As drew the world to evening tide; Proceeding from a virgin shrine, The spotless Victim all divine.",
+            "At whose dread name, majestic now, All knees must bend, all hearts must bow; All things celestial Thee shall own, And things terrestrial, Lord alone.",
+            "O Thou whose coming is with dread To judge and doom the quick and dead, Preserve us while we dwell below, From every insult of the foe.",
+            "To God the Father, God the Son, And God the Spirit, Three in One, Laud, honor, might, and glory be, From age to age eternally."
+          ],
+          "chorus": null,
+          "number": "PH 4"
+        },
+        {
+          "number": "PH 9",
+          "title": "He Leadeth Me",
+          "year": 1862,
+          "compositionPeriod": "1862",
+          "author": "Joseph H. Gilmore",
+          "translator": null,
+          "translationYear": null,
+          "composer": "William B. Bradbury",
+          "tune": "AUGHTON",
+          "meter": "L.M. with refrain",
+          "category": "Classic Hymn",
+          "language": "English",
+          "source": "The Hymnal (Protestant Episcopal Church), 1916, Hymn 245: https://www.hymnary.org/hymn/EH1916/245",
+          "copyrightStatus": "Public domain in Nigeria; historical text and tune.",
+          "verificationNotes": "Text by Joseph H. Gilmore (1862); tune AUGHTON by William B. Bradbury (1864). The four verses and refrain follow the 1916 historical hymnal source. Later arrangements and recordings are not included.",
+          "verses": [
+            "He leadeth me! O blessed thought! O words with heavenly comfort fraught! Whate'er I do, where'er I be, Still 'tis God's hand that leadeth me.",
+            "Sometimes mid scenes of deepest gloom, Sometimes where Eden's bowers bloom, By waters calm, o'er troubled sea, Still 'tis His hand that leadeth me.",
+            "Lord, I would clasp Thy hand in mine, Nor ever murmur nor repine; Content, whatever lot I see, Since 'tis my God that leadeth me.",
+            "And when my task on earth is done, When, by Thy grace, the victory's won, E'en death's cold wave I will not flee, Since God through Jordan leadeth me."
+          ],
+          "chorus": "He leadeth me! He leadeth me! By His own hand He leadeth me! His faithful follower I would be, For by His hand He leadeth me."
+        }
+      ]
+    },
+    {
+      "id": "african",
+      "name": "African Hymns",
+      "description": "Older African Christian hymns with verifiable rights.",
+      "hymns": [
+        {
+          "title": "Nkosi Sikelel' iAfrika",
+          "year": 1897,
+          "author": "Enoch Mankayi Sontonga",
+          "translator": null,
+          "translationYear": null,
+          "composer": "Enoch Mankayi Sontonga (traditional attribution; melody history has been debated)",
+          "tune": "NKOSI SIKELEL' IAFRIKA",
+          "meter": null,
+          "category": "African Hymn",
+          "language": "isiXhosa",
+          "source": "Historical Xhosa text: Wikisource, https://wikisource.org/wiki/Nkosi_Sikelel%27_iAfrika ; historical authorship: City of Johannesburg, https://joburg.org.za/about-the-city/history/enoch-sontonga/ ; historical background: South African Government, https://www.gov.za/about-sa/national-anthem-0",
+          "copyrightStatus": "Public domain — original historical contribution",
+          "verificationNotes": "The original first stanza and chorus are attributed to Enoch Mankayi Sontonga, composed in 1897. The seven additional Xhosa stanzas were later written by Samuel Mqhayi and are not included in this entry. Sontonga died in 1905. The original contribution is beyond the Nigerian Copyright Act 2022 section 19 term of 70 years after the end of the author's death year. This entry does not include later arrangements, translations or recordings. The melody's historical relationship to the Welsh hymn Aberystwyth has been debated.",
+          "verses": [
+            "Nkosi, sikelel' iAfrika\nMalupakam' upondo lwayo;\nYiva imitandazo yetu"
+          ],
+          "chorus": "Yihla Moya, yihla Moya\nYihla Moya Oyingcwele",
+          "number": "PH 5"
+        },
+        {
+          "title": "Ulo Thixo oMkhulu",
+          "year": null,
+          "author": "Ntsikana Gaba",
+          "translator": null,
+          "translationYear": null,
+          "composer": "Ntsikana Gaba (traditional Xhosa chant)",
+          "tune": "Original Xhosa chant; later Bokwe arrangement not included",
+          "meter": null,
+          "category": "African Hymn",
+          "language": "isiXhosa",
+          "source": "John Brownlee's 1827 transcription, reproduced in Jeff Opland, 'Nineteenth-century Xhosa literature', Kronos 30 (2004), pp. 31–32. https://www.scielo.org.za/pdf/kronos/v30n1/02.pdf",
+          "copyrightStatus": "Public domain — original historical text",
+          "verificationNotes": "Attributed to Ntsikana Gaba (c. 1760–1821). The exact composition date is unknown. The text was first transcribed by John Brownlee after Ntsikana's death and published in the 1827 appendix to George Thompson's Travels and Adventures in Southern Africa. This entry preserves the historical transcription and spelling reproduced by Jeff Opland. It does not include a modern English translation or John Knox Bokwe's later musical transcription and arrangement. Ntsikana died in 1821; the original text is outside Nigeria's ordinary 70-years-after-death copyright term under section 19 of the Copyright Act 2022.",
+          "verses": [
+            "Ulin guba inkulu siambata tina,\nUlodali bom’ uadali pezula,\nUmdala uadala idala izula,\nYebinza inquinquis zixeliela:\nUTIKA umkula gozizulinè,\nYebinza inquinquis nozilimele.\nUmze uakonana subizièle.",
+            "Umkokeli ua sikokeli tina,\nUenze infama senza ga bomì;\nImali inkula subizièle,\nWena wena q’aba inyaniza,\nWena wena kaka linyaniza,\nWena wena klati linyaniza;\nUlodali bom’ uadali pezula,\nUmdala uadala idala izula."
+          ],
+          "chorus": null,
+          "number": "PH 6"
+        },
+        {
+          "title": "Jesu Olugbala, Mo F’ori Fun",
+          "year": null,
+          "author": "Rev. Josiah Jesse Ransome-Kuti",
+          "translator": null,
+          "translationYear": null,
+          "composer": "Not separately identified in the 1926 source; historical attribution of the hymn is to J. J. Ransome-Kuti",
+          "tune": "Unidentified Yoruba native air; original musical score included in the 1926 publication",
+          "meter": null,
+          "category": "African Hymn",
+          "language": "Yoruba",
+          "source": "Stephen S. Farrow, Faith, Fancies and Fetich, or Yoruba Paganism (London: SPCK, 1926), Appendix C, Orin 4. https://bibliotecaorigen.com/fe-fantasias-y-fetiche/apendice-c-lirica-cristiana-yoruba ; original publication: https://archive.org/details/faithfanciesfeti00farr",
+          "copyrightStatus": "Public domain — historical original text and composition",
+          "verificationNotes": "The historical Yoruba transcription contains eleven verses in two parts. The recurring chorus is repeated after each verse. Farrow's 1926 publication identifies the collection of Yoruba Christian lyrics as arising mainly through the work of Rev. J. J. Ransome-Kuti and describes the songs as using native Yoruba airs. The individual melody composer is not separately identified in this entry. The publication includes the musical score. Ransome-Kuti died in 1930; the original contribution is beyond the ordinary Nigerian Copyright Act 2022 section 19 life-plus-70-year term. Modern translations, arrangements, editions and sound recordings are not included.",
+          "verses": [
+            "Jesu Olugbala mo f’ori fun,\nJesu Olugbala mo f’okan fun,\nA! k’emi ma ba kugba e jare.",
+            "O seun fun mi po!\nO seun fun mi po!\nO w’aiye nitori mi.",
+            "O seun fun mi po!\nO seun fun mi po!\nO jya nitori mi.",
+            "O seun fun mi po!\nO seun fun mi po!\nO ku nitori mi.",
+            "O seun fun mi po!\nO seun fun mi po!\nO s’etutu nitori mi.",
+            "O seun fun mi po!\nO seun fun mi po!\nO mbebe nitori mi.",
+            "Sango, Sango ko le gba ni la,\nSango, Sango ko le gba ni la;\nOya, Oya ko l’agbara o.",
+            "Orisa nla ko l’o da wa o,\nOrisa nla ko l’o da wa o;\nYemaja ko le bimo.",
+            "Gbogbo orisa l’o diti o,\nGbogbo orisa l’o diti o;\nIrunmale ko le gba ni la.",
+            "Olorun seun tan o,\nOlorun seun tan o;\nO da ni, O si gba ni.",
+            "E wa, e je k’a sin Olorun,\nE wa, e je k’a sin Olorun;\nE ko orisa nyin danu."
+          ],
+          "chorus": "Jesu Olugbala mo f’ori fun,\nJesu Olugbala mo f’okan fun,\nA! k’emi ma ba kugba e jare.",
+          "number": "PH 7"
+        },
+        {
+          "number": "PH 8",
+          "title": "Dalibom kaNtsikana",
+          "year": null,
+          "author": "Ntsikana Gaba",
+          "translator": null,
+          "translationYear": null,
+          "composer": "Ntsikana Gaba (traditional Xhosa chant; historical attribution)",
+          "tune": "Traditional Xhosa chant; musical notation transcribed and published by John Knox Bokwe in 1914",
+          "meter": null,
+          "category": "African Hymn",
+          "language": "isiXhosa",
+          "source": "John Knox Bokwe, Ntsikana: The Story of an African Convert (Lovedale, 1914), Chapter VII, “Dalibom” ka-Ntsikana. Digitised copy: https://repository.up.ac.za/bitstream/handle/2263/16748/002_p001-049.pdf?sequence=3",
+          "copyrightStatus": "Public domain — historical Xhosa chant and 1914 published transcription, subject to the applicable term for Bokwe's contribution.",
+          "verificationNotes": "The three Xhosa lines and musical notation are reproduced in Bokwe's 1914 historical publication. Bokwe identifies Dalibom as a chant Ntsikana used to settle the assembly after the Bell. The source supplies an English gloss: the Life-Creator, who calls the people to rise and has ascended. Bokwe is credited as transcriber and publisher, not as the original composer. No additional verses or chorus have been invented. Modern arrangements and recordings are excluded.",
+          "verses": [
+            "He! Nanko-k’u Dalibom, wase-s’kolweni.",
+            "He! Nanko-k’u Dalibom, os’bize-sihleli.",
+            "He! Nanko-k’u Dalibom, wasinga pezulu."
+          ],
+          "chorus": null
+        }
+      ]
+    },
+    {
+      "id": "global",
+      "name": "Global Hymns",
+      "description": "Public-domain hymns from other Christian traditions and languages.",
+      "hymns": []
+    }
+  ]
+}

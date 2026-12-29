@@ -38,7 +38,7 @@ function HymnDetails({ hymn, onBack, isFavourite, onToggleFavourite }) {
       </button>
 
       <div className="hymn-heading">
-        <span>HYMN {hymn.number}</span>
+        <span>{hymn.collection === 'Premium' ? `PH ${hymn.number}` : `HYMN ${hymn.number}`}</span>
         <div className="hymn-title-row">
           <h2>{hymn.title}</h2>
           <button

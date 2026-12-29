@@ -1,0 +1,150 @@
+{
+  "groups": [
+    {
+      "id": "classic",
+      "name": "Classic Hymns",
+      "description": "Historic English-language hymns.",
+      "hymns": [
+        {
+          "title": "A Mighty Fortress Is Our God",
+          "author": "Martin Luther; English translation by Frederick Henry Hedge",
+          "year": "1529",
+          "composer": "Martin Luther",
+          "tune": "EIN' FESTE BURG",
+          "meter": "8.7.8.7.6.6.6.6.7",
+          "category": "Faith and assurance",
+          "language": "English",
+          "source": "https://hymnary.org/hymn/NCH1929/309",
+          "copyrightStatus": "Historical public-domain text and tune",
+          "verificationNotes": "The selected English text is the historical translation associated with F. H. Hedge (1805–1890). The source hymnal identifies the text and tune as public domain. The original German hymn is by Martin Luther. Modern adaptations and arrangements are not included.",
+          "verses": [
+            "A mighty fortress is our God,\nA bulwark never failing;\nOur helper He, amid the flood\nOf mortal ills prevailing.\nFor still our ancient foe\nDoth seek to work us woe;\nHis craft and pow'r are great,\nAnd, armed with cruel hate,\nOn earth is not his equal.",
+            "Did we in our own strength confide,\nOur striving would be losing;\nWere not the right Man on our side,\nThe Man of God's own choosing.\nDost ask who that may be?\nChrist, Jesus, it is He;\nLord Sabaoth His Name,\nFrom age to age the same,\nAnd He must win the battle.",
+            "And tho' this world, with devils filled,\nShould threaten to undo us,\nWe will not fear, for God hath willed\nHis truth to triumph through us.\nThe prince of darkness grim,\nWe tremble not for him;\nHis rage we can endure,\nFor lo! his doom is sure:\nOne little word shall fell him.",
+            "That word above all earthly pow'rs--\nNo thanks to them--abideth;\nThe Spirit and the gifts are ours\nThro' Him who with us sideth.\nLet goods and kindred go,\nThis mortal life also;\nThe body they may kill;\nGod's truth abideth still,\nHis Kingdom is forever."
+          ],
+          "number": 1,
+          "chorus": null
+        },
+        {
+          "title": "Come, Thou Fount of Every Blessing",
+          "author": "Robert Robinson; alteration by Martin Madan",
+          "year": "1758",
+          "composer": "Tune composer not established in the cited source",
+          "tune": "NETTLETON",
+          "meter": "8.7.8.7 D",
+          "category": "Grace and devotion",
+          "language": "English",
+          "source": "https://hymnary.org/text/come_thou_fount_of_every_blessing",
+          "copyrightStatus": "Public-domain text",
+          "verificationNotes": "Hymnary identifies Robert Robinson's 1758 text, Martin Madan's 1760 alteration and the NETTLETON tune. The text is marked public domain. The tune is identified by name; no unsupported composer attribution is made.",
+          "verses": [
+            "Come, thou Fount of every blessing;\ntune my heart to sing thy grace;\nstreams of mercy, never ceasing,\ncall for songs of loudest praise.\nTeach me some melodious sonnet,\nsung by flaming tongues above;\npraise the mount! I'm fixed upon it,\nmount of God's unchanging love!",
+            "Here I raise my Ebenezer;\nhither by thy help I'm come;\nand I hope, by thy good pleasure,\nsafely to arrive at home.\nJesus sought me when a stranger,\nwandering from the fold of God;\nhe, to rescue me from danger,\ninterposed his precious blood.",
+            "O to grace how great a debtor\ndaily I'm constrained to be!\nLet that grace now, like a fetter,\nbind my wandering heart to thee.\nProne to wander, Lord, I feel it,\nprone to leave the God I love;\nhere's my heart; O take and seal it;\nseal it for thy courts above."
+          ],
+          "number": 2,
+          "chorus": null
+        },
+        {
+          "title": "For the Beauty of the Earth",
+          "author": "Folliott Sandford Pierpoint",
+          "year": "1864",
+          "composer": "Conrad Kocher",
+          "tune": "DIX",
+          "meter": "7.7.7.7.7.7",
+          "category": "Creation and thanksgiving",
+          "language": "English",
+          "source": "https://hymnary.org/media/fetch/136686",
+          "copyrightStatus": "Public-domain text and historic tune",
+          "verificationNotes": "The source identifies Pierpoint's 1864 text and Kocher's DIX tune. The historical text is presented as public domain. The selected six-stanza historical text is retained; modern adaptations are excluded.",
+          "verses": [
+            "For the beauty of the earth,\nfor the glory of the skies,\nfor the love which from our birth\nover and around us lies;\nLord of all, to thee we raise\nthis our hymn of grateful praise.",
+            "For the beauty of each hour,\nof the day and of the night,\nhill and vale, and tree and flower,\nsun and moon, and stars of light;\nLord of all, to thee we raise\nthis our hymn of grateful praise.",
+            "For the joy of ear and eye,\nfor the heart and mind's delight,\nfor the mystic harmony,\nlinking sense to sound and sight;\nLord of all, to thee we raise\nthis our hymn of grateful praise.",
+            "For the joy of human love,\nbrother, sister, parent, child,\nfriends on earth and friends above,\nfor all gentle thoughts and mild;\nLord of all, to thee we raise\nthis our hymn of grateful praise.",
+            "For thy church, that evermore\nlifteth holy hands above,\noffering up on every shore\nher pure sacrifice of love;\nLord of all, to thee we raise\nthis our hymn of grateful praise.",
+            "For thyself, best Gift Divine,\nto the world so freely given,\nfor that great, great love of thine,\npeace on earth, and joy in heaven;\nLord of all, to thee we raise\nthis our hymn of grateful praise."
+          ],
+          "number": 3,
+          "chorus": null
+        },
+        {
+          "title": "Holy, Holy, Holy! Lord God Almighty",
+          "author": "Reginald Heber",
+          "year": "1826",
+          "composer": "John Bacchus Dykes",
+          "tune": "NICAEA",
+          "meter": "11.12.11.10",
+          "category": "Trinity and worship",
+          "language": "English",
+          "source": "https://hymnary.org/hymn/HOoS1901/116",
+          "copyrightStatus": "Public-domain text and tune",
+          "verificationNotes": "The 1901 Hymnal and Order of Service identifies Heber (1783–1826) as author and Dykes (1823–1876) as composer of NICAEA. The historical source marks the text and tune public domain.",
+          "verses": [
+            "Holy, Holy, Holy, Lord God Almighty!\nEarly in the morning our song shall rise to Thee;\nHoly, Holy, Holy! merciful and mighty;\nGod in Three Persons, Blessed Trinity!",
+            "Holy, Holy, Holy! all the saints adore Thee,\nCasting down their golden crowns around the glassy sea;\nCherubim and Seraphim falling down before Thee,\nWhich wert, and art, and evermore shalt be.",
+            "Holy, Holy, Holy! though the darkness hide Thee,\nThough the eye of sinful man Thy glory may not see,\nOnly Thou art holy; there is none beside Thee\nPerfect in power, in love, and in purity.",
+            "Holy, Holy, Holy, Lord God Almighty!\nAll Thy works shall praise Thy Name, in earth and sky, and sea;\nHoly, Holy, Holy! merciful and mighty,\nGod in three Persons, blessed Trinity!"
+          ],
+          "number": 4,
+          "chorus": null
+        },
+        {
+          "title": "Immortal, Invisible, God Only Wise",
+          "author": "Walter Chalmers Smith",
+          "year": "1867",
+          "composer": "Traditional Welsh melody",
+          "tune": "ST. DENIO",
+          "meter": "11.11.11.11",
+          "category": "Praise and the nature of God",
+          "language": "English",
+          "source": "https://hymnary.org/text/immortal_invisible_god_only_wise",
+          "copyrightStatus": "Public-domain historical text; traditional tune",
+          "verificationNotes": "Hymnary identifies Walter C. Smith's 1867 text and marks it public domain. Smith died in 1908. ST. DENIO is a historic Welsh tune; no individual composer is asserted here.",
+          "verses": [
+            "Immortal, invisible, God only wise,\nin light inaccessible hid from our eyes,\nmost blessed, most glorious, the Ancient of Days,\nalmighty, victorious, thy great name we praise.",
+            "Unresting, unhasting, and silent as light,\nnor wanting, nor wasting, thou rulest in might;\nthy justice like mountains high soaring above\nthy clouds, which are fountains of goodness and love.",
+            "To all life thou givest, to both great and small;\nin all life thou livest, the true life of all;\nwe blossom and flourish as leaves on the tree,\nand wither and perish but naught changeth thee.",
+            "Great Father of glory, pure Father of light,\nthine angels adore thee, all veiling their sight;\nall praise we would render, O help us to see\n'tis only the splendor of light hideth thee."
+          ],
+          "number": 5,
+          "chorus": null
+        },
+        {
+          "title": "When I Survey the Wondrous Cross",
+          "author": "Isaac Watts",
+          "year": "1707",
+          "composer": "Lowell Mason",
+          "tune": "HAMBURG",
+          "meter": "8.8.8.8",
+          "category": "The cross and redemption",
+          "language": "English",
+          "source": "https://hymnary.org/media/fetch/137217",
+          "copyrightStatus": "Public-domain text and historic tune",
+          "verificationNotes": "Hymnary identifies Isaac Watts's 1707 text and Lowell Mason's 1824 tune. The source explicitly identifies the hymn as public domain. This record uses the four-stanza historical text shown in the source.",
+          "verses": [
+            "When I survey the wondrous cross\non which the Prince of Glory died;\nmy richest gain I count but loss,\nand pour contempt on all my pride.",
+            "Forbid it, Lord, that I should boast,\nsave in the death of Christ, my God;\nall the vain things that charm me most,\nI sacrifice them to his blood.",
+            "See, from his head, his hands, his feet,\nsorrow and love flow mingled down.\nDid e'er such love and sorrow meet,\nor thorns compose so rich a crown.",
+            "Were the whole realm of nature mine,\nthat were a present far too small;\nlove so amazing, so divine,\ndemands my soul, my life, my all."
+          ],
+          "number": 6,
+          "chorus": null
+        }
+      ]
+    },
+    {
+      "id": "african",
+      "name": "African Hymns",
+      "description": "Older African Christian hymns with verifiable rights.",
+      "hymns": []
+    },
+    {
+      "id": "global",
+      "name": "Global Hymns",
+      "description": "Public-domain hymns from other Christian traditions and languages.",
+      "hymns": []
+    }
+  ]
+}
