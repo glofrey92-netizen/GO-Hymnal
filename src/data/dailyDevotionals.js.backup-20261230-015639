@@ -1,0 +1,236 @@
+const dailyDevotionals = [
+  {
+    id: 'new-song-of-praise',
+    date: '12-29',
+    title: 'A New Song of Praise',
+    theme: 'Worship and Thanksgiving',
+    passage: {
+      book: 'Psalms',
+      chapter: 96,
+      startVerse: 1,
+      endVerse: 4,
+      reference: 'Psalm 96:1–4'
+    },
+    keyVerse: {
+      verse: 1,
+      reference: 'Psalm 96:1',
+      text: 'Sing to Yahweh a new song! Sing to Yahweh, all the earth.'
+    },
+    reflection:
+      'Praise is more than a song we sing during worship. It is a response to who God is and to the goodness we receive from him. The psalm calls the whole earth to sing a new song, reminding us that God’s worth is never exhausted by yesterday’s praise. Even when circumstances are difficult, we can remember his faithfulness and approach him with gratitude. A grateful heart does not deny life’s struggles; it recognises that God remains worthy of our trust in every season.',
+    encouragement:
+      'Take a moment today to name one thing for which you are grateful. Let your gratitude shape how you speak, work and relate with others.',
+    prayer:
+      'Faithful God, give me a grateful heart. May my words and actions honour you today. Teach me to praise you in every season. Amen.',
+    hymn: {
+      collection: 'RCH',
+      number: 1,
+      title: 'Holy, holy, holy, Lord God Almighty!'
+    }
+  },
+  {
+    id: 'begin-with-gratitude',
+    date: '01-01',
+    title: 'Begin with Gratitude',
+    theme: 'Thanksgiving and Renewal',
+    passage: {
+      book: 'Lamentations',
+      chapter: 3,
+      startVerse: 22,
+      endVerse: 23,
+      reference: 'Lamentations 3:22–23'
+    },
+    keyVerse: {
+      verse: 23,
+      reference: 'Lamentations 3:23',
+      text: 'They are new every morning; great is your faithfulness.'
+    },
+    reflection:
+      'A new year often brings expectations, plans and questions about what lies ahead. Yet our confidence does not rest on knowing everything the future holds. The prophet speaks of God’s compassion and faithfulness in the midst of suffering. His words remind us that our lives are sustained by mercy we did not create and cannot earn. Each new day is an opportunity to receive God’s grace afresh and to live in gratitude. We can face the year with hope because God remains faithful, even when our circumstances change.',
+    encouragement:
+      'Begin this year by acknowledging God’s faithfulness. Let gratitude, rather than fear about the future, shape your attitude and decisions.',
+    prayer:
+      'Faithful God, thank you for your compassion and mercy. As I begin this year, help me to trust your faithfulness and live each day with gratitude. Amen.',
+    hymn: {
+      collection: 'RCH',
+      number: 29,
+      title: 'Now thank we all our God'
+    }
+  },
+  {
+    id: 'make-your-days-count',
+    date: '01-02',
+    title: 'Make Your Days Count',
+    theme: 'Wisdom and Purpose',
+    passage: {
+      book: 'Psalms',
+      chapter: 90,
+      startVerse: 12,
+      endVerse: 12,
+      reference: 'Psalm 90:12'
+    },
+    keyVerse: {
+      verse: 12,
+      reference: 'Psalm 90:12',
+      text: 'So teach us to number our days, that we may gain a heart of wisdom.'
+    },
+    reflection:
+      'Life is a gift, but our days are limited. The psalmist does not ask merely for a longer life; he asks for wisdom to use the days given to him well. Wisdom helps us recognise what deserves our attention and what should not control our lives. We can easily become occupied with things that have little lasting value while neglecting our responsibilities to God and to others. A meaningful life is not measured only by achievements, possessions or recognition, but also by faithfulness, love and the good we do.',
+    encouragement:
+      'Consider how you are using your time. Give attention today to what is truly important: your relationship with God, your responsibilities and the people entrusted to your care.',
+    prayer:
+      'Lord, teach me to use my days wisely. Help me to value what matters and to live with purpose, faithfulness and love. Amen.',
+    hymn: {
+      collection: 'RCH',
+      number: 19,
+      title: 'O Lord of heaven and earth and sea'
+    }
+  },
+  {
+    id: 'take-your-concerns-to-god',
+    date: '01-03',
+    title: 'Take Your Concerns to God',
+    theme: 'Prayer and Peace',
+    passage: {
+      book: 'Philippians',
+      chapter: 4,
+      startVerse: 6,
+      endVerse: 7,
+      reference: 'Philippians 4:6–7'
+    },
+    keyVerse: {
+      verse: 7,
+      reference: 'Philippians 4:7',
+      text: 'And the peace of God, which surpasses all understanding, will guard your hearts and your thoughts in Christ Jesus.'
+    },
+    reflection:
+      'Anxiety can make tomorrow’s problems feel as though they must all be solved today. Paul directs believers towards prayer, not because life is free from difficulty, but because God invites us to bring our concerns before him. Prayer is not an attempt to control every outcome. It is an expression of dependence on the God who hears us. His peace may not remove every challenge immediately, but it guards the heart and mind in Christ. We can therefore face difficult situations without allowing fear to have the final word.',
+    encouragement:
+      'Identify one concern weighing on your mind and bring it honestly before God in prayer. Then take the next responsible step without surrendering to fear.',
+    prayer:
+      'God of peace, receive my worries and teach me to depend on you. Guard my heart and thoughts in Christ Jesus, and help me to act with faith and wisdom. Amen.',
+    hymn: {
+      collection: 'SS&S',
+      number: 14,
+      title: 'Begone, unbelief'
+    }
+  },
+  {
+    id: 'trust-beyond-understanding',
+    date: '01-04',
+    title: 'Trust Beyond What You Understand',
+    theme: 'Trust and Guidance',
+    passage: {
+      book: 'Proverbs',
+      chapter: 3,
+      startVerse: 5,
+      endVerse: 6,
+      reference: 'Proverbs 3:5–6'
+    },
+    keyVerse: {
+      verse: 5,
+      reference: 'Proverbs 3:5',
+      text: "Trust in Yahweh with all your heart, and don't lean on your own understanding."
+    },
+    reflection:
+      'We often want a complete explanation before we are willing to move forward. Yet faith sometimes requires us to acknowledge that our understanding is limited. The wisdom of Proverbs calls us to trust God wholeheartedly and recognise him in all our ways. This does not mean abandoning careful thought or responsible planning. It means refusing to make our own judgement the highest authority. As we seek God’s wisdom, we learn to make decisions shaped by his will, guided by truth and marked by humility.',
+    encouragement:
+      'Before making an important decision today, pause to seek God’s wisdom. Consider whether your choices reflect his truth, and be willing to correct your course.',
+    prayer:
+      'Lord, my understanding is limited, but your wisdom is perfect. Guide my decisions and help me to trust you in every area of my life. Amen.',
+    hymn: {
+      collection: 'SS&S',
+      number: 19,
+      title: 'In some way or other'
+    }
+  },
+  {
+    id: 'saved-by-grace',
+    date: '01-05',
+    title: 'Saved by Grace',
+    theme: 'Salvation and Grace',
+    passage: {
+      book: 'Ephesians',
+      chapter: 2,
+      startVerse: 8,
+      endVerse: 10,
+      reference: 'Ephesians 2:8–10'
+    },
+    keyVerse: {
+      verse: 8,
+      reference: 'Ephesians 2:8',
+      text: 'for by grace you have been saved through faith, and that not of yourselves; it is the gift of God,'
+    },
+    reflection:
+      'The Christian life begins with God’s grace, not human achievement. Paul reminds us that salvation is God’s gift, received through faith, and not a reward for good works. This truth leaves no room for boasting or looking down on others. Yet grace does not make good works unimportant. We are created in Christ Jesus for a life of good works that God has prepared for us. Our service, generosity and obedience are therefore not attempts to earn salvation; they are responses to the grace we have received.',
+    encouragement:
+      'Let gratitude for God’s grace shape how you treat others. Do one good thing today, not to earn God’s favour, but as a response to his gift.',
+    prayer:
+      'Gracious God, thank you for the gift of salvation in Christ. Keep me humble and grateful, and help me to live out the good works you have prepared for me. Amen.',
+    hymn: {
+      collection: 'SS&S',
+      number: 8,
+      title: "Grace ! 'tis a charming sound,"
+    }
+  },
+  {
+    id: 'trust-god-for-todays-needs',
+    date: '01-06',
+    title: "Trust God for Today's Needs",
+    theme: 'Providence and Contentment',
+    passage: {
+      book: 'Matthew',
+      chapter: 6,
+      startVerse: 31,
+      endVerse: 34,
+      reference: 'Matthew 6:31–34'
+    },
+    keyVerse: {
+      verse: 33,
+      reference: 'Matthew 6:33',
+      text: "But seek first God's Kingdom, and his righteousness; and all these things will be given to you as well."
+    },
+    reflection:
+      'Concerns about food, clothing, work and family responsibilities are part of everyday life. Jesus does not dismiss these needs. He reminds us that our heavenly Father knows what we need and calls us to put God’s kingdom and righteousness first. Worry can consume our attention and prevent us from living faithfully in the present. Trust does not mean neglecting our duties; it means carrying them out without allowing fear to rule us. We can plan responsibly for tomorrow while remaining faithful to God today.',
+    encouragement:
+      'Attend to today’s responsibilities and place your future in God’s hands. Let your priorities reflect his kingdom and righteousness.',
+    prayer:
+      'Heavenly Father, you know what I need. Help me to seek your kingdom first, fulfil my responsibilities faithfully and trust you with tomorrow. Amen.',
+    hymn: {
+      collection: 'SS&S',
+      number: 10,
+      title: 'Day by day the manna fell ;'
+    }
+  },
+  {
+    id: 'your-help-comes-from-the-lord',
+    date: '01-07',
+    title: 'Your Help Comes from the Lord',
+    theme: 'Help and Protection',
+    passage: {
+      book: 'Psalms',
+      chapter: 121,
+      startVerse: 1,
+      endVerse: 4,
+      reference: 'Psalm 121:1–4'
+    },
+    keyVerse: {
+      verse: 2,
+      reference: 'Psalm 121:2',
+      text: 'My help comes from Yahweh, who made heaven and earth.'
+    },
+    reflection:
+      'There are seasons when the demands of life make us feel overwhelmed. The psalmist looks beyond the hills and declares that his help comes from the Lord, the Maker of heaven and earth. His confidence rests not in human strength or favourable circumstances, but in God’s faithful care. The Lord who watches over his people does not become tired or distracted. This assurance does not promise a life without hardship, but it reminds us that we are never beyond God’s attention. We can continue our journey with courage and trust.',
+    encouragement:
+      'When you face a difficult task or uncertain situation today, remember where your help comes from. Ask for God’s strength and seek appropriate support from others.',
+    prayer:
+      'Lord, Maker of heaven and earth, you are my help and keeper. Strengthen me in difficult moments and teach me to walk each day with confidence in your care. Amen.',
+    hymn: {
+      collection: 'RCH',
+      number: 30,
+      title: 'Though troubles assail and dangers affright'
+    }
+  }
+]
+
+export default dailyDevotionals

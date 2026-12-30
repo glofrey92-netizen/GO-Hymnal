@@ -1,0 +1,32 @@
+const dailyDevotionals = [
+  {
+    id: 'new-song-of-praise',
+    title: 'A New Song of Praise',
+    theme: 'Worship and Thanksgiving',
+    passage: {
+      book: 'Psalms',
+      chapter: 96,
+      startVerse: 1,
+      endVerse: 4,
+      reference: 'Psalm 96:1–4'
+    },
+    keyVerse: {
+      verse: 1,
+      reference: 'Psalm 96:1',
+      text: 'Sing to Yahweh a new song! Sing to Yahweh, all the earth.'
+    },
+    reflection:
+      'Praise is more than a song we sing during worship. It is a response to who God is and to the goodness we receive from him. The psalm calls the whole earth to sing a new song, reminding us that God’s worth is never exhausted by yesterday’s praise. Even when circumstances are difficult, we can remember his faithfulness and approach him with gratitude. A grateful heart does not deny life’s struggles; it recognises that God remains worthy of our trust in every season.',
+    encouragement:
+      'Take a moment today to name one thing for which you are grateful. Let your gratitude shape how you speak, work and relate with others.',
+    prayer:
+      'Faithful God, give me a grateful heart. May my words and actions honour you today. Teach me to praise you in every season. Amen.',
+    hymn: {
+      collection: 'RCH',
+      number: 1,
+      title: 'Holy, holy, holy, Lord God Almighty!'
+    }
+  }
+]
+
+export default dailyDevotionals

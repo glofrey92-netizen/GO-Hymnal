@@ -4415,3 +4415,755 @@ html, body, #root {
 [data-theme="dark"] .acknowledgment-card .acknowledgment-publisher {
   border-top-color: #394252;
 }
+
+/* GO HYMNAL MY NOTES: enlarge only the note-writing area. */
+#root .gh-notebook-form #premium-note-input {
+  height: 220px !important;
+  min-height: 220px !important;
+  box-sizing: border-box;
+}
+
+
+/* GO HYMNAL MY NOTES: visible, selectable hymn and Bible suggestions */
+#root .gh-notebook-form .gh-notebook-reference-help {
+  display: block;
+  margin: -5px 0 9px;
+  color: var(--text-secondary, #718096);
+  font-size: 11px;
+  line-height: 1.5;
+}
+
+#root .gh-notebook-form .gh-notebook-suggestions {
+  display: block !important;
+  position: relative;
+  z-index: 20;
+  width: 100%;
+  max-height: 260px;
+  flex: 0 0 auto;
+  overflow-y: auto;
+  overflow-x: hidden;
+  box-sizing: border-box;
+  margin: 5px 0 14px;
+  padding: 0;
+  visibility: visible !important;
+  opacity: 1 !important;
+  pointer-events: auto;
+  border: 1px solid var(--border-color, #cbd5e1);
+  border-radius: 11px;
+  background: var(--card-bg, #ffffff);
+  box-shadow: 0 8px 22px rgba(0,0,0,.12);
+}
+
+#root .gh-notebook-form .gh-notebook-suggestions > button {
+  display: flex !important;
+  width: 100%;
+  min-height: 58px;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: center;
+  gap: 4px;
+  box-sizing: border-box;
+  margin: 0;
+  padding: 11px 13px;
+  border: 0;
+  border-bottom: 1px solid var(--border-color, #e2e8f0);
+  border-radius: 0;
+  background: var(--card-bg, #ffffff) !important;
+  color: var(--text-primary, #172033) !important;
+  text-align: left;
+  white-space: normal;
+  cursor: pointer;
+  visibility: visible !important;
+  opacity: 1 !important;
+}
+
+#root .gh-notebook-form .gh-notebook-suggestions > button:last-child {
+  border-bottom: 0;
+}
+
+#root .gh-notebook-form .gh-notebook-suggestions > button strong {
+  display: block;
+  color: var(--text-primary, #172033) !important;
+  font-size: 13px;
+  font-weight: 700;
+}
+
+#root .gh-notebook-form .gh-notebook-suggestions > button span,
+#root .gh-notebook-form .gh-notebook-suggestions > button small {
+  display: block;
+  color: var(--text-secondary, #718096) !important;
+  font-size: 11px;
+}
+
+#root .gh-notebook-form .gh-notebook-suggestions > button:active {
+  background: rgba(49, 91, 154, .12) !important;
+}
+
+[data-theme="dark"] #root .gh-notebook-form .gh-notebook-suggestions,
+[data-theme="dark"] #root .gh-notebook-form .gh-notebook-suggestions > button {
+  background: #202a3b !important;
+  border-color: rgba(255,255,255,.16);
+  color: #f1f5ff !important;
+}
+
+[data-theme="dark"] #root .gh-notebook-form .gh-notebook-suggestions > button strong {
+  color: #f1f5ff !important;
+}
+
+[data-theme="dark"] #root .gh-notebook-form .gh-notebook-suggestions > button span,
+[data-theme="dark"] #root .gh-notebook-form .gh-notebook-suggestions > button small {
+  color: #c1ccdc !important;
+}
+
+
+/* GO HYMNAL MY NOTES: independently scrollable Bible passage */
+.gh-notebook-bible-screen {
+  display: flex;
+  flex-direction: column;
+  min-height: 0;
+  overflow: hidden;
+}
+
+.gh-notebook-bible-screen > .gh-premium-tool-heading {
+  flex: 0 0 auto;
+}
+
+.gh-notebook-bible-screen > .gh-notebook-bible-text {
+  flex: 1 1 auto;
+  min-height: 0;
+  overflow-y: auto;
+  overflow-x: hidden;
+  overscroll-behavior: contain;
+  -webkit-overflow-scrolling: touch;
+  padding: 0 2px 28px;
+  scrollbar-width: thin;
+}
+
+/* DAILY DEVOTIONAL */
+.gh-tile-devotional {
+  background: linear-gradient(145deg, #315b9b, #172d65);
+}
+.gh-devotional-page {
+  min-height: 0;
+}
+.gh-devotional-content {
+  min-height: 0;
+  overflow-y: auto;
+  overflow-x: hidden;
+  padding: 0 1px 28px;
+  -webkit-overflow-scrolling: touch;
+  overscroll-behavior: contain;
+}
+.gh-devotional-hero {
+  position: relative;
+  overflow: hidden;
+  padding: 25px 21px 22px;
+  border-radius: 19px;
+  color: white;
+  background:
+    radial-gradient(circle at 85% 15%, #ffffff20, transparent 34%),
+    linear-gradient(145deg, #254f8d, #142b60);
+  box-shadow: 0 7px 20px #14294b20;
+}
+.gh-devotional-hero-label,
+.gh-devotional-eyebrow {
+  display: block;
+  color: #b18a37;
+  font-size: 9px;
+  font-weight: 900;
+  letter-spacing: 1.25px;
+}
+.gh-devotional-hero-label {
+  color: #e9d59e;
+}
+.gh-devotional-hero-symbol {
+  margin: 19px 0 8px;
+  color: #e9d59e;
+  font-size: 27px;
+}
+.gh-devotional-hero h1 {
+  max-width: 290px;
+  margin: 0;
+  color: white;
+  font-size: 27px;
+  line-height: 1.18;
+  font-weight: 850;
+}
+.gh-devotional-hero > p {
+  margin: 11px 0 15px;
+  color: #ffffffc9;
+  font-size: 11px;
+}
+.gh-devotional-theme {
+  display: inline-block;
+  padding: 6px 10px;
+  border: 1px solid #ffffff35;
+  border-radius: 20px;
+  color: white;
+  font-size: 10px;
+}
+.gh-devotional-section {
+  padding: 21px 3px 5px;
+}
+.gh-devotional-section > p,
+.gh-devotional-encouragement > p {
+  margin: 10px 0 0;
+  color: var(--text-primary, #263653);
+  font-size: 13px;
+  line-height: 1.75;
+}
+.gh-devotional-scripture-link {
+  display: flex;
+  width: 100%;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+  margin-top: 10px;
+  padding: 14px;
+  border: 1px solid #315b9b30;
+  border-radius: 12px;
+  background: #315b9b0c;
+  color: var(--text-primary, #172d65);
+  text-align: left;
+  font-weight: 800;
+}
+.gh-devotional-scripture-link span:last-child {
+  color: #315b9b;
+  font-size: 10px;
+  white-space: nowrap;
+}
+.gh-devotional-key-verse {
+  margin-top: 19px;
+  padding: 17px;
+  border-left: 3px solid #c49b48;
+  border-radius: 0 12px 12px 0;
+  background: #c49b4812;
+}
+.gh-devotional-key-verse button {
+  display: block;
+  width: 100%;
+  margin: 10px 0;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  color: var(--text-primary, #172d65);
+  text-align: left;
+  font-size: 15px;
+  line-height: 1.65;
+  font-weight: 700;
+}
+.gh-devotional-key-verse > strong {
+  color: #a27a2f;
+  font-size: 11px;
+}
+.gh-devotional-encouragement {
+  margin-top: 19px;
+  padding: 16px;
+  border-radius: 13px;
+  background: #15996712;
+  border: 1px solid #15996725;
+}
+.gh-devotional-hymn {
+  display: grid;
+  grid-template-columns: 35px minmax(0, 1fr);
+  gap: 10px;
+  align-items: center;
+  margin-top: 22px;
+  padding: 15px;
+  border-radius: 14px;
+  background: var(--surface-secondary, #f1f4f9);
+}
+.gh-devotional-hymn > .gh-devotional-eyebrow,
+.gh-devotional-hymn > button {
+  grid-column: 1 / -1;
+}
+.gh-devotional-hymn-icon {
+  display: grid;
+  place-items: center;
+  width: 35px;
+  height: 35px;
+  border-radius: 10px;
+  background: #315b9b;
+  color: white;
+  font-size: 21px;
+}
+.gh-devotional-hymn strong,
+.gh-devotional-hymn small {
+  display: block;
+  color: var(--text-primary, #172d65);
+  font-size: 12px;
+}
+.gh-devotional-hymn small {
+  margin-top: 5px;
+  color: var(--text-secondary, #78859a);
+  font-size: 10px;
+}
+.gh-devotional-hymn > button {
+  padding: 11px;
+  border: 0;
+  border-radius: 9px;
+  background: #315b9b;
+  color: white;
+  font-size: 11px;
+  font-weight: 800;
+}
+.gh-devotional-footer {
+  padding: 20px 0 5px;
+  color: var(--text-secondary, #78859a);
+  text-align: center;
+  font-size: 9px;
+}
+.gh-devotional-bible-reference {
+  padding: 13px;
+  border-radius: 11px;
+  background: #315b9b12;
+  color: var(--text-primary, #172d65);
+  font-weight: 800;
+}
+.gh-devotional-bible-reference small {
+  display: block;
+  margin-top: 5px;
+  color: var(--text-secondary, #78859a);
+  font-size: 10px;
+  font-weight: 500;
+}
+.gh-devotional-bible-text {
+  min-height: 0;
+  overflow-y: auto;
+  padding: 12px 3px 30px;
+  -webkit-overflow-scrolling: touch;
+  overscroll-behavior: contain;
+}
+.gh-devotional-bible-text p {
+  margin: 0 0 15px;
+  color: var(--text-primary, #263653);
+  font-size: 15px;
+  line-height: 1.85;
+}
+.gh-devotional-bible-text strong {
+  margin-right: 5px;
+  color: #b18a37;
+  font-size: 11px;
+}
+.gh-devotional-focused-verse {
+  padding: 9px;
+  border-radius: 8px;
+  background: #c49b4820;
+}
+.gh-devotional-message {
+  padding: 18px 4px;
+  color: var(--text-secondary, #78859a);
+  font-size: 13px;
+}
+
+
+/* DAILY DEVOTIONAL DATE NAVIGATION */
+.gh-devotional-date-navigation {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr) auto;
+  align-items: center;
+  gap: 7px;
+  margin: 0 0 15px;
+}
+.gh-devotional-date-navigation strong {
+  color: var(--text-primary, #263653);
+  font-size: 10px;
+  text-align: center;
+}
+.gh-devotional-date-navigation button,
+.gh-devotional-unavailable button {
+  padding: 9px 10px;
+  border: 1px solid #315b9b30;
+  border-radius: 9px;
+  background: #315b9b0d;
+  color: var(--text-primary, #263653);
+  font-size: 10px;
+  font-weight: 750;
+}
+.gh-devotional-unavailable {
+  padding: 35px 20px;
+  border: 1px solid var(--border-color, #dce3ed);
+  border-radius: 15px;
+  text-align: center;
+  background: var(--surface-secondary, #f1f4f9);
+}
+.gh-devotional-unavailable h3 {
+  color: var(--text-primary, #263653);
+  font-size: 17px;
+}
+.gh-devotional-unavailable p {
+  color: var(--text-secondary, #78859a);
+  font-size: 12px;
+  line-height: 1.6;
+}
+.gh-devotional-unavailable button {
+  margin-top: 12px;
+  background: #315b9b;
+  color: white;
+}
+.gh-devotional-page .gh-feature-back[aria-hidden="true"] {
+  cursor: default;
+}
+
+
+/* DAILY DEVOTIONAL: NESTED HYMN READER */
+.gh-devotional-hymn-screen {
+  min-width: 0;
+}
+
+.gh-devotional-hymn-screen .hymn-details {
+  min-width: 0;
+  padding-bottom: 32px;
+}
+
+:root[data-theme="dark"] .gh-devotional-hymn-screen .back-button {
+  color: #dce6ff;
+}
+
+/* GO HYMNAL: FIX DAILY DEVOTIONAL SCREEN SCROLLING */
+.app:has(.gh-devotional-page) {
+  height: 100dvh;
+  min-height: 0;
+  overflow: hidden;
+  padding-bottom: 0;
+}
+
+.app:has(.gh-devotional-page) > main.content {
+  position: fixed;
+  top: 62px;
+  bottom: calc(68px + env(safe-area-inset-bottom));
+  left: 50%;
+  transform: translateX(-50%);
+  width: 100%;
+  max-width: 600px;
+  min-height: 0;
+  box-sizing: border-box;
+  overflow-y: auto;
+  overflow-x: hidden;
+  -webkit-overflow-scrolling: touch;
+  overscroll-behavior-y: contain;
+  padding: 18px 20px 30px;
+}
+
+.app:has(.gh-devotional-page) .gh-devotional-page {
+  min-height: 100%;
+  height: auto;
+  overflow: visible;
+}
+
+.app:has(.gh-devotional-page) .gh-devotional-content {
+  height: auto;
+  min-height: 0;
+  overflow: visible;
+}
+
+
+
+/* ===== DAILY DEVOTIONAL: PINNED HEADER AND INDEPENDENT READING SCROLL ===== */
+.app:has(.gh-devotional-page) > main.content {
+  overflow: hidden !important;
+  padding: 10px 16px 12px !important;
+}
+
+.app:has(.gh-devotional-main-screen) .gh-devotional-main-screen {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  min-height: 0;
+  overflow: hidden;
+  padding: 0;
+}
+
+.gh-devotional-fixed {
+  flex: 0 0 auto;
+  min-height: 0;
+  padding: 0 2px 10px;
+  background: var(--background, #f5f7fc);
+  z-index: 2;
+}
+
+.gh-devotional-page-heading {
+  display: flex;
+  align-items: center;
+  margin: 0 0 8px;
+  padding: 0;
+}
+
+.gh-devotional-page-heading h2 {
+  margin: 1px 0 0;
+  color: var(--text-primary, #172d65);
+  font-size: 22px;
+  line-height: 1.15;
+  font-weight: 850;
+}
+
+.gh-devotional-page-heading .gh-feature-eyebrow {
+  font-size: 9px;
+}
+
+.gh-devotional-main-screen .gh-devotional-date-navigation {
+  margin: 0 0 9px;
+}
+
+.gh-devotional-main-screen .gh-devotional-hero {
+  padding: 12px 16px 13px;
+  border-radius: 14px;
+}
+
+.gh-devotional-main-screen .gh-devotional-hero-label {
+  font-size: 8px;
+}
+
+.gh-devotional-main-screen .gh-devotional-hero h1 {
+  max-width: none;
+  font-size: 20px;
+  line-height: 1.15;
+}
+
+.gh-devotional-main-screen .gh-devotional-hero > p {
+  margin: 5px 0 7px;
+  font-size: 10px;
+}
+
+.gh-devotional-main-screen .gh-devotional-theme {
+  padding: 4px 8px;
+  font-size: 9px;
+}
+
+.gh-devotional-scroll {
+  flex: 1 1 auto;
+  min-height: 0;
+  overflow-y: auto;
+  overflow-x: hidden;
+  padding: 0 2px 28px;
+  -webkit-overflow-scrolling: touch;
+  overscroll-behavior-y: contain;
+  scrollbar-width: thin;
+}
+
+.gh-devotional-main-screen .gh-devotional-scroll .gh-devotional-section:first-child {
+  padding-top: 8px;
+}
+
+.gh-devotional-main-screen .gh-devotional-scroll > :last-child {
+  margin-bottom: 12px;
+}
+
+.gh-devotional-bible-screen {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  min-height: 0 !important;
+  overflow: hidden !important;
+  padding: 0;
+}
+
+.gh-devotional-bible-screen .gh-feature-page-heading,
+.gh-devotional-bible-reference {
+  flex: 0 0 auto;
+}
+
+.gh-devotional-bible-screen .gh-devotional-bible-text {
+  flex: 1 1 auto;
+  min-height: 0;
+  overflow-y: auto;
+  overflow-x: hidden;
+  padding: 12px 3px 30px;
+  -webkit-overflow-scrolling: touch;
+  overscroll-behavior-y: contain;
+}
+
+.gh-devotional-presentation-screen {
+  width: 100%;
+  min-width: 0;
+  min-height: 100%;
+  padding: 0;
+}
+
+.gh-devotional-presentation-screen .wp-presentation {
+  min-height: 100%;
+  height: auto;
+}
+
+.gh-devotional-presentation-screen .wp-presentation-body {
+  min-height: 0;
+}
+
+.gh-devotional-presentation-screen .wp-presentation-controls {
+  padding-bottom: 24px;
+}
+
+@media (max-height: 700px) {
+  .gh-devotional-main-screen .gh-devotional-hero {
+    padding-top: 9px;
+    padding-bottom: 10px;
+  }
+  .gh-devotional-main-screen .gh-devotional-page-heading h2 {
+    font-size: 20px;
+  }
+}
+
+/* GO HYMNAL: INDEPENDENT DEVOTIONAL SCRIPTURE SCROLL FIX */
+.app:has(.gh-devotional-bible-text) > main.content {
+  display: flex;
+  flex-direction: column;
+  min-height: 0;
+  overflow: hidden;
+}
+
+.app:has(.gh-devotional-bible-text) .gh-devotional-page {
+  display: flex;
+  flex: 1 1 auto;
+  flex-direction: column;
+  width: 100%;
+  height: 100%;
+  min-height: 0;
+  box-sizing: border-box;
+  overflow: hidden;
+}
+
+.app:has(.gh-devotional-bible-text) .gh-feature-page-heading,
+.app:has(.gh-devotional-bible-text) .gh-devotional-bible-reference {
+  flex: 0 0 auto;
+}
+
+.app:has(.gh-devotional-bible-text) .gh-devotional-bible-text {
+  display: block;
+  flex: 1 1 auto;
+  width: 100%;
+  min-height: 0;
+  max-height: none;
+  box-sizing: border-box;
+  overflow-x: hidden;
+  overflow-y: auto;
+  -webkit-overflow-scrolling: touch;
+  overscroll-behavior-y: contain;
+  touch-action: pan-y;
+  padding: 12px 3px calc(30px + env(safe-area-inset-bottom));
+}
+
+
+/* GO HYMNAL: DEVOTIONAL DATE PICKER AND SAVED DEVOTIONALS */
+.gh-devotional-date-picker {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 0;
+  max-width: 100%;
+  padding: 8px 5px;
+  border-radius: 10px;
+  color: var(--text-color, #20345e);
+  font-weight: 800;
+  text-align: center;
+  cursor: pointer;
+}
+.gh-devotional-date-picker input {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  opacity: 0.015;
+  cursor: pointer;
+  color-scheme: light;
+}
+.gh-devotional-calendar-symbol {
+  display: inline-block;
+  margin-left: 4px;
+  color: #b18a37;
+  font-size: 17px;
+}
+.gh-devotional-favourite-button {
+  position: absolute;
+  top: 9px;
+  right: 12px;
+  z-index: 2;
+  width: 34px;
+  height: 34px;
+  border: 1px solid #ffffff66;
+  border-radius: 50%;
+  background: #ffffff18;
+  color: #fff;
+  font-size: 22px;
+  line-height: 1;
+}
+.gh-devotional-favourite-button.is-favourite {
+  color: #ffd3dc;
+  background: #ffffff25;
+}
+.gh-devotional-main-screen .gh-devotional-hero {
+  position: relative;
+  padding-right: 52px;
+}
+.gh-devotional-favourites-section {
+  margin-top: 28px;
+  padding-top: 20px;
+  border-top: 1px solid var(--border-color, #dce2ec);
+}
+.gh-devotional-favourites-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 12px;
+}
+.gh-devotional-favourites-heading h3 {
+  margin: 4px 0 0;
+  color: var(--text-color, #20345e);
+  font-size: 19px;
+}
+.gh-devotional-favourites-heading > strong {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 30px;
+  height: 30px;
+  padding: 0 8px;
+  border-radius: 20px;
+  background: var(--card-bg, #edf1f8);
+}
+.gh-saved-devotional-row {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  margin-bottom: 8px;
+  border: 1px solid var(--border-color, #e0e5ed);
+  border-radius: 12px;
+  background: var(--card-bg, #fff);
+}
+.gh-saved-devotional-open {
+  display: flex;
+  flex: 1 1 auto;
+  align-items: center;
+  gap: 12px;
+  min-width: 0;
+  padding: 13px;
+  border: 0;
+  background: transparent;
+  color: inherit;
+  text-align: left;
+}
+.gh-saved-devotional-icon {
+  color: #b34a66;
+  font-size: 20px;
+}
+.gh-saved-devotional-open .hymn-title {
+  flex: 1 1 auto;
+  min-width: 0;
+}
+.gh-saved-devotional-open small {
+  display: block;
+  margin-top: 3px;
+  opacity: .7;
+}
+.gh-saved-devotional-remove {
+  flex: 0 0 38px;
+  height: 42px;
+  border: 0;
+  background: transparent;
+  color: var(--text-color, #20345e);
+  font-size: 24px;
+}
+.gh-devotional-favourites-empty {
+  padding: 18px 12px;
+}

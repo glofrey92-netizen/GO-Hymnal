@@ -71,11 +71,20 @@ function parseBibleReference(value) {
 }
 
 function getHymnText(hymn) {
+  const verses = Array.isArray(hymn.verses)
+    ? hymn.verses
+    : [hymn.verses]
+  const choruses = Array.isArray(hymn.choruses)
+    ? hymn.choruses
+    : [hymn.choruses]
+
   return [
     hymn.number,
+    hymn.collection,
+    hymn.collectionName,
     hymn.title,
-    ...(hymn.verses || []),
-    ...(hymn.choruses || []),
+    ...verses,
+    ...choruses,
     hymn.chorus,
     hymn.refrain
   ].filter(Boolean).join(' ').toLowerCase()
@@ -278,10 +287,7 @@ function PremiumNotes({
       setAttachedReferences(previous => [...previous, reference])
     }
 
-    setReferenceInput(reference.type === 'hymn'
-      ? `${reference.collection || ''} ${reference.number} ${reference.title || ''}`.trim()
-      : reference.reference
-    )
+    setReferenceInput('')
     setSuggestionsOpen(false)
   }
 
@@ -293,8 +299,13 @@ function PremiumNotes({
 
   const query = referenceInput.trim().toLowerCase()
 
+  const isNumberQuery = /^\d+$/.test(query)
   const hymnSuggestions = query.length >= 1
-    ? hymns.filter(hymn => getHymnText(hymn).includes(query)).slice(0, 7)
+    ? hymns.filter(hymn =>
+        isNumberQuery
+          ? String(hymn.number) === query
+          : getHymnText(hymn).includes(query)
+      ).slice(0, 7)
     : []
 
   const parsedBible = parseBibleReference(referenceInput)
@@ -792,7 +803,7 @@ const makeNoteImagePages = (note, format) => {
     )
 
     return (
-      <div className="gh-premium-tool gh-notebook">
+      <div className="gh-premium-tool gh-notebook gh-notebook-bible-screen">
 
         <div className="gh-premium-tool-heading">
           <span>OFFLINE BIBLE</span>
@@ -960,6 +971,9 @@ const makeNoteImagePages = (note, format) => {
           <label htmlFor="premium-note-reference">
             Hymn or Bible reference (optional)
           </label>
+          <small className="gh-notebook-reference-help">
+            Search and select a hymn or Bible passage. You can add more than one.
+          </small>
           <input
             id="premium-note-reference"
             value={referenceInput}

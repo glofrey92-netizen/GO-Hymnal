@@ -4,7 +4,7 @@ const MIN_FONT_SIZE = 12
 const MAX_FONT_SIZE = 28
 const DEFAULT_FONT_SIZE = 16
 
-function HymnDetails({ hymn, onBack, isFavourite, onToggleFavourite }) {
+function HymnDetails({ hymn, onBack, isFavourite, onToggleFavourite, backLabel = 'Back to collection' }) {
   const [fontSize, setFontSize] = useState(() => {
     const saved = Number(localStorage.getItem('go-hymnal-font-size'))
     return saved >= MIN_FONT_SIZE && saved <= MAX_FONT_SIZE
@@ -34,7 +34,7 @@ function HymnDetails({ hymn, onBack, isFavourite, onToggleFavourite }) {
   return (
     <div className="hymn-details">
       <button className="back-button" onClick={onBack}>
-        ← Back to collection
+        ← {backLabel}
       </button>
 
       <div className="hymn-heading">

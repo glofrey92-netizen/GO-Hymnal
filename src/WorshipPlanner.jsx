@@ -105,7 +105,7 @@ function getStanzas(hymn) {
   }))
 }
 
-function HymnPresentation({ hymn, onClose }) {
+export function HymnPresentation({ hymn, onClose, closeLabel = 'Return to Programme' }) {
   const [index, setIndex] = useState(0)
   const stanzas = getStanzas(hymn)
   const stanza = stanzas[index]
@@ -118,7 +118,7 @@ function HymnPresentation({ hymn, onClose }) {
     <div className="wp-presentation">
       <div className="wp-presentation-top">
         <span>HYMN PRESENTATION</span>
-        <button onClick={onClose}>Return to Programme</button>
+        <button onClick={onClose}>{closeLabel}</button>
       </div>
       <div className="wp-presentation-body">
         <span className="wp-presentation-book">

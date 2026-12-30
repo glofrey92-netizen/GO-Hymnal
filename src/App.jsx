@@ -6,10 +6,33 @@ import HymnDetails from './HymnDetails.jsx'
 import WorshipPlanner from './WorshipPlanner.jsx'
 import PremiumNotes from './PremiumNotes.jsx'
 import PremiumHymns from './PremiumHymns.jsx'
+import DailyDevotional from './DailyDevotional.jsx'
 
 function App() {
   const [activeTab, setActiveTab] = useState('Home')
   const [menuOpen, setMenuOpen] = useState(false)
+  const menuPanelRef = useRef(null)
+  const menuButtonRef = useRef(null)
+
+  // Close the navigation menu when the user taps outside it.
+  useEffect(() => {
+    if (!menuOpen) return
+
+    const handleOutsideTap = (event) => {
+      if (
+        !menuPanelRef.current?.contains(event.target) &&
+        !menuButtonRef.current?.contains(event.target)
+      ) {
+        setMenuOpen(false)
+      }
+    }
+
+    document.addEventListener('pointerdown', handleOutsideTap)
+
+    return () => {
+      document.removeEventListener('pointerdown', handleOutsideTap)
+    }
+  }, [menuOpen])
   const [premiumSection, setPremiumSection] = useState('Home')
   const [noteDraft, setNoteDraft] = useState('')
   const [noteTitleDraft, setNoteTitleDraft] = useState('')
@@ -69,6 +92,15 @@ function App() {
     }
   })
 
+  const [devotionalFavourites, setDevotionalFavourites] = useState(() => {
+    try {
+      return JSON.parse(localStorage.getItem('go-hymnal-devotional-favourites')) || []
+    } catch {
+      return []
+    }
+  })
+  const [devotionalInitialDate, setDevotionalInitialDate] = useState('')
+
   // Theme preference and Android system appearance
   useEffect(() => {
     localStorage.setItem('go-hymnal-theme', themePreference)
@@ -98,6 +130,7 @@ function App() {
   const plannerBackRef = useRef(null)
   const notesBackRef = useRef(null)
   const premiumHymnsBackRef = useRef(null)
+  const devotionalBackRef = useRef(null)
   const restoringRef = useRef(false)
   const currentPageRef = useRef({ activeTab, selectedHymn, search, premiumSection, selectedPlaylistId })
 
@@ -119,6 +152,8 @@ function App() {
   }, [activeTab, selectedHymn, search, premiumSection, selectedPlaylistId])
 
   const goBack = () => {
+    if (activeTab === 'Devotional' && devotionalBackRef.current?.()) return
+
     if (
       activeTab === 'Premium' &&
       premiumSection === 'Hymns' &&
@@ -198,6 +233,23 @@ function App() {
       : [...favourites, hymn]
 
     saveFavourites(updated)
+  }
+
+  const isDevotionalFavourite = (dateKey) =>
+    devotionalFavourites.some(item => item.date === dateKey)
+
+  const toggleDevotionalFavourite = (dateKey, title) => {
+    const updated = isDevotionalFavourite(dateKey)
+      ? devotionalFavourites.filter(item => item.date !== dateKey)
+      : [...devotionalFavourites, { date: dateKey, title }]
+    setDevotionalFavourites(updated)
+    localStorage.setItem('go-hymnal-devotional-favourites', JSON.stringify(updated))
+  }
+
+  const openSavedDevotional = (dateKey) => {
+    setDevotionalInitialDate(dateKey)
+    setSearch('')
+    changeTab('Devotional')
   }
 
   // Collections
@@ -601,7 +653,7 @@ function App() {
 
       {/* GO HYMNAL DASHBOARD HEADER */}
       <header className="gh-topbar">
-        <button className="gh-menu-button" onClick={() => setMenuOpen(!menuOpen)} aria-label="Open menu">
+        <button ref={menuButtonRef} className="gh-menu-button" onClick={() => setMenuOpen(!menuOpen)} aria-label="Toggle navigation menu" aria-expanded={menuOpen}>
           <span></span><span></span><span></span>
         </button>
         <div className="gh-brand-title">GO <strong>HYMNAL</strong></div>
@@ -609,7 +661,7 @@ function App() {
       </header>
 
       {menuOpen && (
-        <div className="gh-menu-panel">
+        <div ref={menuPanelRef} className="gh-menu-panel">
           <button onClick={() => { changeTab('Home'); setSearch(''); setMenuOpen(false) }}>⌂ <span>Home</span></button>
           <button onClick={() => { changeTab('Library'); setSearch(''); setMenuOpen(false) }}>♫ <span>Browse Hymns</span></button>
           <button onClick={() => { changeTab('Favourites'); setSearch(''); setMenuOpen(false) }}>♡ <span>Favourites</span></button>
@@ -617,7 +669,7 @@ function App() {
         </div>
       )}
 
-      {!['Home', 'Premium', 'Settings', 'Notes', 'Planner', 'Acknowledgment'].includes(activeTab) && (
+      {!['Home', 'Premium', 'Settings', 'Notes', 'Planner', 'Devotional', 'Acknowledgment'].includes(activeTab) && (
         <div className="gh-search-area">
           <span>⌕</span>
           <input
@@ -751,6 +803,11 @@ function App() {
                 
               </button>
 
+              <button className="gh-dashboard-tile gh-tile-devotional" onClick={() => changeTab('Devotional')}>
+                <span className="gh-dashboard-icon" role="img" aria-label="Bible">📖</span>
+                <strong>Daily Devotional</strong>
+                <small>Scripture and encouragement</small>
+              </button>
               <button className="gh-dashboard-tile gh-tile-slate" onClick={() => changeTab('Settings')}>
                 <span className="gh-dashboard-icon">⚙</span>
                 <strong>Settings</strong>
@@ -1048,6 +1105,37 @@ function App() {
                 </button>
               </div>
             )}
+
+
+            <div className="gh-devotional-favourites-section">
+              <div className="gh-devotional-favourites-heading">
+                <div>
+                  <span className="eyebrow">YOUR DAILY READINGS</span>
+                  <h3>Devotional Favourites</h3>
+                </div>
+                <strong>{devotionalFavourites.length}</strong>
+              </div>
+              {devotionalFavourites.length ? (
+                <div className="hymn-list favourites-list">
+                  {devotionalFavourites.map(item => (
+                    <div className="gh-saved-devotional-row" key={item.date}>
+                      <button type="button" className="gh-saved-devotional-open" onClick={() => openSavedDevotional(item.date)}>
+                        <span className="gh-saved-devotional-icon">♥</span>
+                        <span className="hymn-title">{item.title}<small>Devotional · {item.date}</small></span>
+                        <span className="hymn-arrow">›</span>
+                      </button>
+                      <button type="button" className="gh-saved-devotional-remove" aria-label="Remove devotional favourite" onClick={() => toggleDevotionalFavourite(item.date, item.title)}>×</button>
+                    </div>
+                  ))}
+                </div>
+              ) : (
+                <div className="empty-state gh-devotional-favourites-empty">
+                  <div className="empty-icon">♡</div>
+                  <h3>No favourite devotionals yet</h3>
+                  <p>Open a daily devotional and tap the heart to save it here.</p>
+                </div>
+              )}
+            </div>
           </section>
         )}
 
@@ -1151,7 +1239,6 @@ function App() {
                 <span className="settings-row-icon">✦</span>
                 <span>
                   <strong>Acknowledgements</strong>
-                  <small>Sources, Contributors, and Copyright Information</small>
                 </span>
                 <span className="settings-row-arrow">›</span>
               </button>
@@ -1167,6 +1254,18 @@ function App() {
         )}
 
       
+        {!isSearching && !selectedHymn && activeTab === 'Devotional' && (
+          <DailyDevotional
+            hymns={allHymns}
+            isFavourite={isFavourite}
+            onToggleFavourite={toggleFavourite}
+            isDevotionalFavourite={isDevotionalFavourite}
+            onToggleDevotionalFavourite={toggleDevotionalFavourite}
+            initialDateKey={devotionalInitialDate}
+            registerBackHandler={handler => { devotionalBackRef.current = handler }}
+          />
+        )}
+
         {!isSearching && !selectedHymn && activeTab === 'Notes' && (
           <section className="gh-feature-page">
             <div className="gh-feature-page-heading">
