@@ -22,3 +22,18 @@ dist-ssr
 *.njsproj
 *.sln
 *.sw?
+
+# Private deployment credentials
+.env
+.env.*
+!.env.example
+**/google-services.json
+
+# Local integration backups
+.integration-backup-*/
+*.backup-*
+*.before-*
+*.pre-*
+
+# Historical local backup files
+*backup-*

@@ -1,0 +1,8 @@
+name = "go-hymnal-membership"
+main = "worker.mjs"
+compatibility_date = "2027-01-02"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "go-hymnal-memberships"
+database_id = "e67b2893-6637-4108-93b5-f5083df12767"

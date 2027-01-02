@@ -1,5 +1,6 @@
 import { useState, useEffect, useRef } from 'react'
 import { App as CapacitorApp } from '@capacitor/app'
+import { FirebaseAuthentication } from '@capacitor-firebase/authentication'
 import './App.css'
 import collections from './data/collections.js'
 import HymnDetails from './HymnDetails.jsx'
@@ -7,9 +8,53 @@ import WorshipPlanner from './WorshipPlanner.jsx'
 import PremiumNotes from './PremiumNotes.jsx'
 import PremiumHymns from './PremiumHymns.jsx'
 import DailyDevotional from './DailyDevotional.jsx'
+import Account from './Account.jsx'
+import { readUserStorage, writeUserStorage, migrateLegacyUserStorage } from './userStorage.js'
 
 function App() {
   const [activeTab, setActiveTab] = useState('Home')
+  const [authUser, setAuthUser] = useState(null)
+  const [authChecking, setAuthChecking] = useState(true)
+  const [personalDataUserId, setPersonalDataUserId] = useState(null)
+
+  useEffect(() => {
+    let mounted = true
+    let listener
+    let authEventReceived = false
+
+    FirebaseAuthentication.addListener(
+      'authStateChange',
+      change => {
+        authEventReceived = true
+        if (mounted) {
+          setAuthUser(change?.user || null)
+          setAuthChecking(false)
+        }
+      }
+    ).then(handle => {
+      listener = handle
+      if (!mounted) listener?.remove()
+    }).catch(() => {})
+
+    FirebaseAuthentication.getCurrentUser()
+      .then(result => {
+        if (mounted && !authEventReceived) {
+          setAuthUser(result?.user || null)
+        }
+        if (mounted) setAuthChecking(false)
+      })
+      .catch(() => {
+        if (mounted) {
+          if (!authEventReceived) setAuthUser(null)
+          setAuthChecking(false)
+        }
+      })
+
+    return () => {
+      mounted = false
+      listener?.remove()
+    }
+  }, [])
   const [menuOpen, setMenuOpen] = useState(false)
   const menuPanelRef = useRef(null)
   const menuButtonRef = useRef(null)
@@ -51,21 +96,9 @@ function App() {
   const [presentationIndex, setPresentationIndex] = useState(0)
   const [presentationMode, setPresentationMode] = useState(false)
 
-  const [premiumNotes, setPremiumNotes] = useState(() => {
-    try {
-      return JSON.parse(localStorage.getItem('go-hymnal-premium-notes')) || []
-    } catch {
-      return []
-    }
-  })
+  const [premiumNotes, setPremiumNotes] = useState([])
 
-  const [servicePlaylists, setServicePlaylists] = useState(() => {
-    try {
-      return JSON.parse(localStorage.getItem('go-hymnal-service-playlists')) || []
-    } catch {
-      return []
-    }
-  })
+  const [servicePlaylists, setServicePlaylists] = useState([])
   const [themePreference, setThemePreference] = useState(() =>
     localStorage.getItem('go-hymnal-theme') || 'system'
   )
@@ -76,29 +109,40 @@ function App() {
   const [search, setSearch] = useState('')
   const [selectedHymn, setSelectedHymn] = useState(null)
 
-  const [recentHymns, setRecentHymns] = useState(() => {
-    try {
-      return JSON.parse(localStorage.getItem('go-hymnal-recent')) || []
-    } catch {
-      return []
-    }
-  })
+  const [recentHymns, setRecentHymns] = useState([])
 
-  const [favourites, setFavourites] = useState(() => {
-    try {
-      return JSON.parse(localStorage.getItem('go-hymnal-favourites')) || []
-    } catch {
-      return []
-    }
-  })
+  const [favourites, setFavourites] = useState([])
 
-  const [devotionalFavourites, setDevotionalFavourites] = useState(() => {
-    try {
-      return JSON.parse(localStorage.getItem('go-hymnal-devotional-favourites')) || []
-    } catch {
-      return []
+  const [devotionalFavourites, setDevotionalFavourites] = useState([])
+
+  // Load personal data only from the namespace owned by the current Firebase UID.
+  // The render gate below prevents the previous account's state being displayed
+  // while a different account's data is being loaded.
+  useEffect(() => {
+    const uid = authUser?.uid || null
+    setPersonalDataUserId(null)
+
+    if (!uid) {
+      setPremiumNotes([])
+      setServicePlaylists([])
+      setRecentHymns([])
+      setFavourites([])
+      setDevotionalFavourites([])
+      return
     }
-  })
+
+    // Recover old device data only for its verified original owner.
+    migrateLegacyUserStorage(uid, authUser?.email)
+
+    setPremiumNotes(readUserStorage(uid, 'go-hymnal-premium-notes', []))
+    setServicePlaylists(readUserStorage(uid, 'go-hymnal-service-playlists', []))
+    setRecentHymns(readUserStorage(uid, 'go-hymnal-recent', []))
+    setFavourites(readUserStorage(uid, 'go-hymnal-favourites', []))
+    setDevotionalFavourites(readUserStorage(uid, 'go-hymnal-devotional-favourites', []))
+
+    setPersonalDataUserId(uid)
+  }, [authUser?.uid])
+
   const [devotionalInitialDate, setDevotionalInitialDate] = useState('')
 
   // Theme preference and Android system appearance
@@ -171,6 +215,12 @@ function App() {
       plannerBackRef.current?.()
     ) return
 
+    if (activeTab === 'Account') {
+      setActiveTab('Home')
+      setSearch('')
+      return
+    }
+
     const previous = historyRef.current.pop()
 
     if (previous) {
@@ -214,8 +264,9 @@ function App() {
 
   // Favourites
   const saveFavourites = (updated) => {
+    if (!authUser?.uid || personalDataUserId !== authUser.uid) return
     setFavourites(updated)
-    localStorage.setItem('go-hymnal-favourites', JSON.stringify(updated))
+    writeUserStorage(authUser.uid, 'go-hymnal-favourites', updated)
   }
 
   const isFavourite = (hymn) =>
@@ -242,8 +293,9 @@ function App() {
     const updated = isDevotionalFavourite(dateKey)
       ? devotionalFavourites.filter(item => item.date !== dateKey)
       : [...devotionalFavourites, { date: dateKey, title }]
+    if (!authUser?.uid || personalDataUserId !== authUser.uid) return
     setDevotionalFavourites(updated)
-    localStorage.setItem('go-hymnal-devotional-favourites', JSON.stringify(updated))
+    writeUserStorage(authUser.uid, 'go-hymnal-devotional-favourites', updated)
   }
 
   const openSavedDevotional = (dateKey) => {
@@ -325,8 +377,9 @@ function App() {
       )
     ].slice(0, 8)
 
+    if (!authUser?.uid || personalDataUserId !== authUser.uid) return
     setRecentHymns(updated)
-    localStorage.setItem('go-hymnal-recent', JSON.stringify(updated))
+    writeUserStorage(authUser.uid, 'go-hymnal-recent', updated)
 
     setSearch('')
     setActiveTab(item.collection)
@@ -354,8 +407,9 @@ function App() {
   }
 
   const savePremiumNotes = (updated) => {
+    if (!authUser?.uid || personalDataUserId !== authUser.uid) return
     setPremiumNotes(updated)
-    localStorage.setItem('go-hymnal-premium-notes', JSON.stringify(updated))
+    writeUserStorage(authUser.uid, 'go-hymnal-premium-notes', updated)
   }
 
   const openPremiumNoteEditor = (note = null) => {
@@ -423,8 +477,9 @@ function App() {
   }
 
   const saveServicePlaylists = (updated) => {
+    if (!authUser?.uid || personalDataUserId !== authUser.uid) return
     setServicePlaylists(updated)
-    localStorage.setItem('go-hymnal-service-playlists', JSON.stringify(updated))
+    writeUserStorage(authUser.uid, 'go-hymnal-service-playlists', updated)
   }
 
   const getPlaylistItems = (playlist) => {
@@ -634,6 +689,34 @@ function App() {
   }
 
 
+  if (authChecking) {
+    return (
+      <section className="gh-account-page gh-account-auth-launch">
+        <div className="gh-account-card">
+          <div className="gh-account-symbol">♬</div>
+          <h3>GO Hymnal</h3>
+          <p className="gh-account-description">Checking your account...</p>
+        </div>
+      </section>
+    )
+  }
+
+  if (!authUser) {
+    return <Account authOnly />
+  }
+
+  if (personalDataUserId !== authUser.uid) {
+    return (
+      <section className="gh-account-page gh-account-auth-launch">
+        <div className="gh-account-card">
+          <div className="gh-account-symbol">♬</div>
+          <h3>GO Hymnal</h3>
+          <p className="gh-account-description">Loading your personal data...</p>
+        </div>
+      </section>
+    )
+  }
+
   return (
     <div
       className="app"
@@ -669,7 +752,7 @@ function App() {
         </div>
       )}
 
-      {!['Home', 'Premium', 'Settings', 'Notes', 'Planner', 'Devotional', 'Acknowledgment'].includes(activeTab) && (
+      {!['Home', 'Premium', 'Settings', 'Notes', 'Planner', 'Devotional', 'Acknowledgment', 'Account'].includes(activeTab) && (
         <div className="gh-search-area">
           <span>⌕</span>
           <input
@@ -813,6 +896,11 @@ function App() {
                 <strong>Settings</strong>
                 <small>Personalise your app</small>
               </button>
+              <button className="gh-dashboard-tile gh-tile-account" onClick={() => changeTab('Account')}>
+                <span className="gh-dashboard-icon">♙</span>
+                <strong>My Account</strong>
+                <small>View your profile and membership</small>
+              </button>
             </div>
 
             <div className="gh-dashboard-offline">
@@ -876,9 +964,6 @@ function App() {
                   <button onClick={() => setPremiumSection('Downloads')}>
                     <span>⇩</span><strong>Downloads</strong><small>Manage offline resources</small>
                   </button>
-                  <button onClick={() => setPremiumSection('Account')}>
-                    <span>♛</span><strong>My Account</strong><small>Membership and subscription</small>
-                  </button>
                 </div>
 
                 <div className="gh-premium-info">
@@ -889,6 +974,8 @@ function App() {
 
             {premiumSection === 'Notes' && (
               <PremiumNotes
+                key={authUser.uid}
+                userId={authUser.uid}
                 hymns={allHymns}
                 registerBackHandler={handler => { notesBackRef.current = handler }}
                 isFavourite={isFavourite}
@@ -896,6 +983,8 @@ function App() {
               />
             )}
             {premiumSection === 'Playlist' && <WorshipPlanner
+              key={authUser.uid}
+              userId={authUser.uid}
               hymns={allHymns}
               registerBackHandler={handler => { plannerBackRef.current = handler }}
             />}
@@ -935,18 +1024,6 @@ function App() {
               </div>
             )}
 
-            {premiumSection === 'Account' && (
-              <div className="gh-premium-tool">
-                <div className="gh-premium-tool-heading">
-                  <span>GO HYMNAL MEMBERSHIP</span>
-                  <h2>My Premium Account</h2>
-                  <p>Manage your Premium membership and subscription.</p>
-                </div>
-                <div className="gh-premium-empty">
-                  Premium membership and payment activation have not yet been connected. Your account and subscription options will appear here when payment integration is ready.
-                </div>
-              </div>
-            )}
           </section>
         )}
 
@@ -1254,6 +1331,10 @@ function App() {
         )}
 
       
+        {!isSearching && !selectedHymn && activeTab === 'Account' && (
+          <Account onBack={() => changeTab('Home')} />
+        )}
+
         {!isSearching && !selectedHymn && activeTab === 'Devotional' && (
           <DailyDevotional
             hymns={allHymns}
@@ -1276,6 +1357,8 @@ function App() {
               </div>
             </div>
             <PremiumNotes
+              key={authUser.uid}
+              userId={authUser.uid}
               hymns={allHymns}
               registerBackHandler={handler => { notesBackRef.current = handler }}
               isFavourite={isFavourite}
@@ -1286,14 +1369,9 @@ function App() {
 
         {!isSearching && !selectedHymn && activeTab === 'Planner' && (
           <section className="gh-feature-page">
-            <div className="gh-feature-page-heading">
-              <button className="gh-feature-back" onClick={() => changeTab('Home')} aria-label="Back to Home">←</button>
-              <div>
-                <span className="gh-feature-eyebrow">WORSHIP PREPARATION</span>
-                <h2>Worship Planner</h2>
-              </div>
-            </div>
             <WorshipPlanner
+              key={authUser.uid}
+              userId={authUser.uid}
               hymns={allHymns}
               registerBackHandler={handler => { plannerBackRef.current = handler }}
             />

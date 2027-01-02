@@ -5,14 +5,15 @@ import { Share } from '@capacitor/share'
 import { jsPDF } from 'jspdf'
 import HymnDetails from './HymnDetails.jsx'
 import webBibleBooks from './data/webBibleBooks.json'
+import { readUserStorage, writeUserStorage, removeUserStorage } from './userStorage.js'
 
 const STORAGE_KEY = 'go-hymnal-premium-notes'
 const DRAFT_KEY = 'go-hymnal-premium-notes-draft'
 const bibleBookLoaders = import.meta.glob('./data/webBible/books/*.json')
 
-function loadNotes() {
+function loadNotes(userId) {
   try {
-    const saved = JSON.parse(localStorage.getItem(STORAGE_KEY))
+    const saved = readUserStorage(userId, STORAGE_KEY, [])
     return Array.isArray(saved) ? saved.map(note => ({
       ...note,
       title: note.title || 'Untitled note',
@@ -107,9 +108,10 @@ function PremiumNotes({
   hymns = [],
   registerBackHandler,
   isFavourite,
-  onToggleFavourite
+  onToggleFavourite,
+  userId
 }) {
-  const [notes, setNotes] = useState(loadNotes)
+  const [notes, setNotes] = useState(() => loadNotes(userId))
   const [screen, setScreen] = useState('list')
   const [selectedNoteId, setSelectedNoteId] = useState(null)
   const [editingId, setEditingId] = useState(null)
@@ -149,7 +151,7 @@ function PremiumNotes({
 
   const saveNotes = updated => {
     setNotes(updated)
-    localStorage.setItem(STORAGE_KEY, JSON.stringify(updated))
+    writeUserStorage(userId, STORAGE_KEY, updated)
   }
 
   // Preserve an unfinished note between app sessions.
@@ -158,10 +160,10 @@ function PremiumNotes({
 
     const timer = setTimeout(() => {
       try {
-        localStorage.setItem(DRAFT_KEY, JSON.stringify({
+        writeUserStorage(userId, DRAFT_KEY, {
           title, subtitle, content, category, customCategory, tagsInput,
           referenceInput, attachedReferences, editingId
-        }))
+        })
         setDraftSaved(true)
       } catch {
         setDraftSaved(false)
@@ -186,7 +188,7 @@ function PremiumNotes({
     setAttachedReferences([])
 
     try {
-      const draft = JSON.parse(localStorage.getItem(DRAFT_KEY))
+      const draft = readUserStorage(userId, DRAFT_KEY, null)
       if (draft && draft.editingId == null) {
         setTitle(draft.title || '')
         setSubtitle(draft.subtitle || '')
@@ -249,7 +251,7 @@ function PremiumNotes({
         : [record, ...notes]
     )
 
-    localStorage.removeItem(DRAFT_KEY)
+    removeUserStorage(userId, DRAFT_KEY)
     setSelectedNoteId(record.id)
     setScreen('detail')
     setNotice('Note saved successfully.')

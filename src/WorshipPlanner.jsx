@@ -5,6 +5,7 @@ import { Capacitor } from '@capacitor/core'
 import { Filesystem, Directory } from '@capacitor/filesystem'
 import { Share } from '@capacitor/share'
 import webBibleBooks from './data/webBibleBooks.json'
+import { readUserStorage, writeUserStorage } from './userStorage.js'
 
 const bibleBookLoaders = import.meta.glob('./data/webBible/books/*.json')
 
@@ -70,9 +71,11 @@ const makeSlots = () => Object.fromEntries(
 
 const makeId = () => `${Date.now()}-${Math.random().toString(36).slice(2, 8)}`
 
-const readProgrammes = () => {
+const readProgrammes = (userId) => {
   try {
-    const saved = JSON.parse(localStorage.getItem(STORAGE_KEY)) || []
+    const saved = readUserStorage(userId, STORAGE_KEY, [])
+    if (!Array.isArray(saved)) return []
+
     return saved.map(programme => ({
       ...programme,
       ministers: Array.isArray(programme.ministers)
@@ -333,8 +336,8 @@ function BiblePresentation({ reference, onClose }) {
   )
 }
 
-export default function WorshipPlanner({ hymns = [], registerBackHandler }) {
-  const [programmes, setProgrammes] = useState(readProgrammes)
+export default function WorshipPlanner({ hymns = [], registerBackHandler, userId }) {
+  const [programmes, setProgrammes] = useState(() => readProgrammes(userId))
   const [selectedId, setSelectedId] = useState(null)
   const [editing, setEditing] = useState(false)
   const [draftProgramme, setDraftProgramme] = useState(null)
@@ -349,8 +352,9 @@ export default function WorshipPlanner({ hymns = [], registerBackHandler }) {
   const previewRef = useRef(null)
 
   useEffect(() => {
-    localStorage.setItem(STORAGE_KEY, JSON.stringify(programmes))
-  }, [programmes])
+    if (!userId) return
+    writeUserStorage(userId, STORAGE_KEY, programmes)
+  }, [userId, programmes])
 
   const current = editing
     ? draftProgramme
@@ -986,11 +990,6 @@ export default function WorshipPlanner({ hymns = [], registerBackHandler }) {
 
   return (
     <div className="wp-root">
-      <button className="wp-back" onClick={() => {
-        setSelectedId(null)
-        setSelectedSlot(null)
-      }}>← All Programmes</button>
-
       <header className="wp-work-heading">
         <span>WORSHIP SERVICE</span>
         <h2>{current.title}</h2>
